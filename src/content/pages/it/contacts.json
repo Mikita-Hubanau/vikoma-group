@@ -1,17 +1,17 @@
 {
-  "title": "Contattaci",
+  "title": "Contattateci",
   "lead": "",
   "form": {
-    "title": "Raccontaci la tua esigenza",
-    "lead": "Ingresso in un mercato, ricerca di partner, investimenti, acquisti in Italia. Ti contatteremo per discutere i prossimi passi. Se il progetto non rientra nelle nostre competenze, te lo diremo con sincerità.",
+    "title": "Raccontateci del vostro progetto",
+    "lead": "Ingresso in un mercato, ricerca di partner, investimenti, acquisti in Italia. Vi contatteremo per discutere i prossimi passi. Se il progetto non rientra nelle nostre competenze, ve lo diremo con sincerità.",
     "name": "Nome",
     "email": "Email",
     "phone": "Telefono",
     "message": "Messaggio",
     "requiredNote": "Tutti i campi sono obbligatori. È richiesto il consenso al trattamento dei dati.",
-    "consent": "Ho letto l’informativa e acconsento al trattamento dei dati di questo modulo per esaminare la mia richiesta e ricevere una risposta.",
+    "consent": "Ho letto l’informativa e acconsento al trattamento dei dati di questo modulo affinché VIKUB possa esaminare la mia richiesta e rispondermi.",
     "privacyLink": "Informativa sul trattamento dei dati personali",
-    "submit": "Invia la richiesta",
+    "submit": "Inviate la richiesta",
     "sending": "Invio in corso…",
     "success": "Messaggio ricevuto. Risponderemo entro 24 ore.",
     "error": "Impossibile inviare il messaggio. Il testo rimane nel modulo. Riprovate più tardi.",
@@ -21,12 +21,12 @@
     "unavailable": "Il modulo non è ancora collegato. L’invio dei messaggi è temporaneamente indisponibile.",
     "followUp": "",
     "company": "Azienda",
-    "service": "Come possiamo aiutarti?",
-    "servicePlaceholder": "Seleziona un’opzione",
-    "directEmail": "Puoi anche scriverci via email:",
+    "service": "Come possiamo aiutarvi?",
+    "servicePlaceholder": "Selezionate un’opzione",
+    "directEmail": "Potete anche scriverci via email:",
     "services": [
       "Ingresso nel mercato bielorusso",
-      "Ingresso nel mercato russo / UEE",
+      "Ingresso nei mercati della Russia e degli altri Paesi dell’UEE",
       "Ricerca di partner commerciali",
       "Investimenti in Bielorussia / UEE",
       "Ricerca di un fornitore / produttore in Italia",
@@ -55,7 +55,7 @@
         "title": "2. Dati trattati",
         "paragraphs": [
           "Modulo di contatto del sito: nome, email, telefono, azienda, argomento selezionato e messaggio. Sono inoltre trattati lingua del modulo, tipo di richiesta, indicazione del consenso, data e ora dell’invio, indirizzo IP e informazioni sul browser. Le richieste sono registrate in un log sul server e trasmesse a VIKUB tramite email.",
-          "L’iscrizione al seminario non avviene sul sito, ma sulla pagina di registrazione di Zoom, che richiede nome, cognome, indirizzo email, nome dell’azienda e settore di interesse. Questi dati sono raccolti da Zoom per conto di VIKUB e resi disponibili all’organizzatore; collegandosi alla riunione, Zoom tratta anche le informazioni tecniche descritte nella sezione 7.",
+          "L’iscrizione al seminario non avviene sul sito, ma sulla pagina di registrazione di Zoom, che richiede nome, cognome, indirizzo email, nome dell’azienda e settore di interesse. Questi dati sono raccolti da Zoom per conto di VIKUB e resi disponibili all’organizzatore; quando il partecipante si collega alla riunione, Zoom tratta anche le informazioni tecniche descritte nella sezione 7.",
           "Non inserire nel messaggio né nei campi di iscrizione password, dati di pagamento, informazioni sanitarie o altri dati sensibili non necessari alla richiesta."
         ]
       },
@@ -88,15 +88,15 @@
         "paragraphs": [
           "Richieste, iscrizioni e relativa corrispondenza sono conservate per non oltre 6 mesi dalla ricezione della rispettiva richiesta o iscrizione. I dati sono eliminati prima se la finalità è stata raggiunta e l’ulteriore conservazione non è necessaria, oppure a seguito di una fondata richiesta di cancellazione o di revoca del consenso, in assenza di un’altra base giuridica.",
           "La registrazione del seminario è conservata per non oltre 12 mesi dalla data dell’evento, dopodiché è cancellata insieme alle copie gestite da VIKUB. I log tecnici controllati da VIKUB sono conservati per il tempo necessario alla sicurezza, comunque non oltre 6 mesi dalla registrazione. Alla scadenza, i dati e le relative copie gestite da VIKUB devono essere cancellati o anonimizzati in modo irreversibile.",
-          "La conservazione ulteriore riguarda solo le informazioni specificamente necessarie per obblighi di legge o per accertare, esercitare o difendere un diritto, per la durata dell’obbligo o della controversia. Se dalla richiesta deriva un contratto, i documenti contrattuali e contabili necessari sono trattati separatamente secondo i requisiti applicabili. Il periodo VIKUB non determina i tempi dei trattamenti autonomi delle piattaforme esterne."
+          "La conservazione ulteriore riguarda solo le informazioni specificamente necessarie per obblighi di legge o per accertare, esercitare o difendere un diritto, per la durata dell’obbligo o della controversia. Se dalla richiesta deriva un contratto, i documenti contrattuali e contabili necessari sono trattati separatamente secondo i requisiti applicabili. I periodi di conservazione applicati da VIKUB non determinano quelli previsti dalle piattaforme esterne per i trattamenti svolti in autonomia."
         ]
       },
       {
         "title": "7. Seminario su Zoom",
         "paragraphs": [
           "Il seminario si svolge su Zoom. L’iscrizione e l’invio del link di accesso avvengono sul lato Zoom: il link viene inviato all’indirizzo email indicato in fase di iscrizione.",
-          "Collegandosi alla riunione, Zoom tratta i dati necessari al funzionamento della piattaforma: nome del partecipante, informazioni dell’account se utilizzato, indirizzo IP, dati del dispositivo e della connessione, nonché audio, video, chat e materiali condivisi quando si utilizzano tali funzioni. Il nome e i contenuti condivisi nella riunione possono essere visibili agli altri partecipanti.",
-          "Il seminario viene registrato. L’avvio della registrazione è comunicato all’inizio della riunione e Zoom mostra l’apposito indicatore. La presenza nella registrazione è volontaria: per non comparire è sufficiente non attivare videocamera e microfono, non scrivere in chat e non condividere lo schermo; le domande possono essere inviate in anticipo a info@vikub.com. L’iscrizione non costituisce un consenso separato alla pubblicazione della propria immagine e della propria voce; se l’organizzatore deciderà di pubblicare la registrazione al di fuori della cerchia dei partecipanti, ne informerà preventivamente e individuerà una base giuridica appropriata.",
+          "Quando il partecipante si collega alla riunione, Zoom tratta i dati necessari al funzionamento della piattaforma: nome del partecipante, informazioni dell’account se utilizzato, indirizzo IP, dati del dispositivo e della connessione, nonché audio, video, chat e materiali condivisi quando si utilizzano tali funzioni. Il nome e i contenuti condivisi nella riunione possono essere visibili agli altri partecipanti.",
+          "Il seminario viene registrato. L’avvio della registrazione è comunicato all’inizio della riunione e Zoom mostra l’apposito indicatore. La presenza nella registrazione è volontaria: per non comparire è sufficiente non attivare videocamera e microfono, non scrivere in chat e non condividere lo schermo; le domande possono essere inviate in anticipo a info@vikub.com. L’iscrizione non costituisce un consenso separato alla pubblicazione della propria immagine e della propria voce; se l’organizzatore deciderà di pubblicare la registrazione al di fuori della cerchia dei partecipanti, informerà preventivamente gli interessati e individuerà una base giuridica appropriata.",
           "Il trattamento della piattaforma dipende dal tipo di account e dalle condizioni del servizio. Informativa sulla privacy di Zoom: www.zoom.com/en/trust/privacy/privacy-statement/."
         ]
       },

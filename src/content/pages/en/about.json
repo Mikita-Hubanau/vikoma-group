@@ -1,9 +1,9 @@
 {
-  "title": "An international consulting hub for entering the markets of Belarus and the EAEU",
+  "title": "International consulting for market entry in Belarus and the wider EAEU",
   "lead": "We help Italian businesses understand markets, find partners and assess risks — before making a decision.",
   "mission": {
     "title": "Why VIKUB",
-    "text": "VIKUB is not an acronym. It is our names and our lives: we are a family, an Italian and a Belarusian, living in both countries. We do not study markets only through reports — we work in them every day."
+    "text": "VIKUB combines our names and reflects our story. We are a family, one Italian and one Belarusian, and we live in both countries. We know these markets through our daily work."
   },
   "team": {
     "title": "Our team",
@@ -12,14 +12,14 @@
         "name": "Mario Ubaldi",
         "initials": "MU",
         "role": "Italy · Business consultant",
-        "about": "For 30 years, we have helped companies grow through financing, grants and internationalisation. Languages: Italian, English, French and Portuguese.",
+        "about": "For 30 years, we have helped companies grow through financing, grants and international expansion. Languages: Italian, English, French and Portuguese.",
         "photo": "/media/team/mario-ubaldi.jpg"
       },
       {
         "name": "Viktoryia Hubanava",
         "initials": "VH",
         "role": "International business communications expert",
-        "about": "For 17 years, I have built partnerships between Europe and Belarus. Trade fairs, business missions and negotiations with embassies and public authorities. Russian, English; currently learning Italian.",
+        "about": "For 17 years, I have built partnerships between Europe and Belarus. Trade fairs, business missions and negotiations with embassies and public authorities. I speak Russian and English and am currently learning Italian.",
         "photo": "/media/team/viktoryia-hubanava.jpg"
       },
       {
@@ -78,13 +78,13 @@
   },
   "seo": {
     "title": "About us — VIKUB",
-    "description": "We build practical bridges between Italian manufacturers and Belarusian markets. Official status, an international team and real experience."
+    "description": "We help Italian manufacturers enter the Belarusian market. Official status, an international team and real experience."
   },
   "experts": {
     "eyebrow": "Professional network",
-    "title": "Trusted experts — for your task",
+    "title": "Trusted specialists for your project",
     "text": "We do not keep lawyers and accountants on staff, but have a network of reliable specialists whom we bring in as needed. You pay only for what you actually use.",
     "people": []
   },
-  "subtitle": "We build practical bridges between Italian manufacturers and Belarusian markets. Official status, an international team and real experience."
+  "subtitle": "We help Italian manufacturers enter the Belarusian market. Official status, an international team and real experience."
 }

@@ -1,15 +1,15 @@
 {
   "seo": {
     "title": "VIKUB — Market entry in Belarus and the EAEU for Italian businesses",
-    "description": "We seek out and find sales markets, partners and investment opportunities for you in Belarus and the EAEU."
+    "description": "We identify markets, partners and investment opportunities for your business in Belarus and the wider EAEU."
   },
   "hero": {
     "eyebrow": "Italy · Belarus · EAEU",
     "titleLines": [
-      "Bringing Italian businesses",
-      "to the markets of Belarus, Russia and the EAEU"
+      "Helping Italian businesses enter markets",
+      "in Belarus, Russia and other EAEU countries"
     ],
-    "lead": "We seek out and find sales markets, partners and investment opportunities for you in Belarus and the EAEU.",
+    "lead": "We identify markets, partners and investment opportunities for your business in Belarus and the wider EAEU.",
     "cta": {
       "label": "Learn more",
       "page": "services"
@@ -42,7 +42,7 @@
       {
         "icon": "chart",
         "title": "Investing in Belarus — a way into the EAEU",
-        "text": "We help Italian companies invest in Belarus and use it as a base to enter the Eurasian Economic Union market (over 180 million people).",
+        "text": "We help Italian companies invest in Belarus and use it as a base to enter the Eurasian Economic Union market. The EAEU had around 186 million residents on 1 January 2025, according to the Eurasian Economic Commission.",
         "anchor": "market-research",
         "items": [
           "Assess the prospects and risks of each project.",
@@ -50,12 +50,12 @@
           "Arrange direct contact with key stakeholders."
         ],
         "partnerId": "naip",
-        "partnerLabel": "NAIP (official representation in Italy)"
+        "partnerLabel": "NAIP"
       },
       {
         "icon": "store",
         "title": "Retail in Belarus and Russia",
-        "text": "We bring Italian products into retail networks in both countries. We handle buyer searches, negotiations, logistics and certification — from the first contact to shipment.",
+        "text": "We bring Italian products into retail networks in both countries. We find buyers and handle negotiations, logistics and certification from initial contact to shipment.",
         "anchor": "retail",
         "items": [
           "Find wholesale customers and retail chains.",
@@ -63,7 +63,7 @@
           "Handle certification and documentation."
         ],
         "partnerId": "retail",
-        "partnerLabel": "«СДЕЛКИ В ПЛЮС» (20+ chains and 60+ wholesalers)"
+        "partnerLabel": "«СДЕЛКИ В ПЛЮС» (contacts with over 20 retail chains and 60 wholesale buyers)"
       }
     ],
     "itemsLabel": "What we do:"
@@ -84,13 +84,13 @@
   "seminar": {
     "eyebrow": "Online · Free",
     "title": "Join our online seminar on {date}",
-    "archiveTitle": "Recording of the seminar on {date}",
-    "text": "A free online seminar for Italian manufacturers: actual needs of Belarusian businesses, the investment climate, sanctions and tax issues, logistics and certification.",
+    "archiveTitle": "Webinar on {date}",
+    "text": "A free online seminar for Italian manufacturers on the current needs of Belarusian businesses, the investment climate, sanctions and tax issues, logistics and certification.",
     "cta": {
       "label": "Details and registration",
       "page": "events"
     },
-    "archiveCta": "Watch the recording"
+    "archiveCta": "Watch excerpts from the webinar"
   },
   "partners": {
     "title": "Our partners",

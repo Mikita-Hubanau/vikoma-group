@@ -95,7 +95,7 @@ export const ui: Record<Locale, Dictionary> = {
     addressPending: "Indirizzo della sede da confermare",
     socialNetworks: "Social network",
     privacySettings: "Impostazioni di analisi",
-    privacy: "Utilizzo dei dati",
+    privacy: "Informativa sul trattamento dei dati personali",
     nav: {
       home: 'Home',
       services: 'Servizi',
@@ -107,7 +107,7 @@ export const ui: Record<Locale, Dictionary> = {
     skipToContent: 'Vai al contenuto',
     language: 'Lingua del sito',
     discussProject: 'Parliamo del progetto',
-    discussProjectShort: 'Scrivici',
+    discussProjectShort: 'Scriveteci',
     writeUs: 'Scriveteci',
     contactTitle: 'Parliamo del vostro progetto',
     contactLead:
@@ -138,7 +138,7 @@ export const ui: Record<Locale, Dictionary> = {
     addressPending: "Office address to be confirmed",
     socialNetworks: "Social networks",
     privacySettings: "Analytics settings",
-    privacy: "Data use",
+    privacy: "Privacy notice",
     nav: {
       home: 'Home',
       services: 'Services',

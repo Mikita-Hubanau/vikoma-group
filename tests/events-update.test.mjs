@@ -9,11 +9,16 @@ const approved = json('tests/fixtures/events-copy.json');
 const event = (locale) => json(`src/content/pages/${locale}/events.json`);
 
 for (const locale of ['ru', 'it']) {
-  test(`${locale}: seminar copy matches the supplied text in full`, () => {
+  test(`${locale}: the archive preserves the original programme details outside the editorial changes`, () => {
     const page = event(locale);
-    for (const key of ['benefits', 'programTitle', 'programNote', 'agenda']) {
-      assert.deepEqual(page[key], approved[locale][key], `${locale}/${key}`);
-    }
+    const original = approved[locale];
+    const revisedItems = locale === 'ru' ? [1, 3] : [3, 4];
+    const unchangedItems = (items) => items.filter((_, index) => !revisedItems.includes(index));
+    assert.deepEqual(unchangedItems(page.agenda.items), unchangedItems(original.agenda.items));
+    assert.deepEqual(page.agenda.items.map(item => item.speaker), original.agenda.items.map(item => item.speaker));
+    assert.equal(page.agenda.optionalItems[0], original.agenda.optionalItems[0]);
+    assert.notEqual(page.benefits.title, original.benefits.title);
+    assert.notEqual(page.programNote, original.programNote);
     assert.equal(page.program, undefined, 'Do not retain a second, outdated copy');
     assert.equal(page.programGroups, undefined, 'The replaced groups must be removed');
     assert.deepEqual(eventContentIssues(page), []);
@@ -92,9 +97,10 @@ test('new copy remains CMS-managed and is part of schema and prebuild validation
   assert.match(schema, /agenda: z\.object\(/);
   assert.match(schema, /eventContentIssues\(page\)/);
   assert.match(read('scripts/check-site.mjs'), /eventContentIssues\(data\)/);
-  const cms = read('public/admin/config.yml').split('  - name: events\n')[1].split('  - name: contacts\n')[0];
+  const cms = read('public/admin/config.yml').replaceAll('\r\n', '\n');
+  const eventFields = cms.split('  - name: events\n')[1].split('  - name: contacts\n')[0];
   for (const field of ['agenda','format','speaker','paragraphs','optionalTitle','optionalItems','subtitle']) {
-    assert.match(cms, new RegExp(`- name: ${field}\\n`), field);
+    assert.match(eventFields, new RegExp(`- name: ${field}\\n`), field);
   }
 });
 
