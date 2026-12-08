@@ -3,7 +3,7 @@ title: Retail in Belarus and Russia
 order: 2
 anchor: retail
 icon: store
-partner: «СДЕЛКИ В ПЛЮС» (20+ retail chains and 60+ wholesale customers)
+partner: «СДЕЛКИ В ПЛЮС» (contacts with more than 20 retail chains and 60 wholesale buyers)
 partnerId: retail
 archived: false
 items:

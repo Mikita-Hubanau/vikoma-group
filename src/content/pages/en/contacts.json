@@ -2,15 +2,15 @@
   "title": "Get in touch",
   "lead": "",
   "form": {
-    "title": "Tell us about your task",
-    "lead": "Market entry, finding partners, investments or sourcing in Italy. We will get in touch to discuss the next steps. If the project is outside our expertise, we will say so honestly.",
+    "title": "Tell us about your project",
+    "lead": "We can help with market entry, finding partners, investment or sourcing in Italy. We will get in touch to discuss the next steps. If the project is outside our expertise, we will say so honestly.",
     "name": "Name",
     "email": "Email",
     "phone": "Phone",
     "message": "Message",
     "requiredNote": "All fields are required. Consent to data processing is also required.",
     "consent": "I have read the privacy information and consent to processing the data in this form to assess and answer my enquiry.",
-    "privacyLink": "Personal data processing",
+    "privacyLink": "Privacy notice",
     "submit": "Send enquiry",
     "sending": "Sending…",
     "success": "Your message has been accepted. We will reply within 24 hours.",
@@ -26,7 +26,7 @@
     "directEmail": "You can also contact us by email:",
     "services": [
       "Entering the Belarusian market",
-      "Entering the Russian / EAEU market",
+      "Entering markets in Russia and other EAEU countries",
       "Finding trading partners",
       "Investments in Belarus / EAEU",
       "Finding a supplier / manufacturer in Italy",
@@ -37,7 +37,7 @@
     "responseNote": "We usually reply within 24 hours."
   },
   "privacy": {
-    "title": "Personal data processing",
+    "title": "Privacy notice",
     "text": "Notice about data supplied through the VIKUB enquiry form on this website and through seminar registration on Zoom, under Article 13 of Regulation (EU) 2016/679 (GDPR) and the Italian Personal Data Protection Code (Legislative Decree 196/2003, as amended). Version dated 9 September 2026.",
     "policyLabel": "Privacy policy",
     "policyUrl": "",
@@ -54,7 +54,7 @@
       {
         "title": "2. Data processed",
         "paragraphs": [
-          "Enquiry form on this website: name, email, phone, company, selected topic and message. It also processes the form language, request type, consent indication, submission date and time, IP address and browser information. Submissions are recorded in a server log and sent to VIKUB by email.",
+          "Enquiry form on this website: name, email, phone, company, selected topic and message. VIKUB also processes the form language, the type of enquiry and whether consent was given, submission date and time, IP address and browser information. Submissions are recorded in a server log and sent to VIKUB by email.",
           "Seminar registration does not take place on this website but on the Zoom registration page, which asks for first name, last name, email address, company name and sector of interest. Zoom collects this data on VIKUB’s behalf and makes it available to the host; when you join the meeting, Zoom also processes the technical information described in section 7.",
           "Do not include passwords, payment details, health information or other sensitive data unnecessary for your request, either in the message or in the registration fields."
         ]
@@ -87,14 +87,14 @@
         "title": "6. Retention period",
         "paragraphs": [
           "Enquiries, registrations and related correspondence are kept for no more than 6 months from receipt of the corresponding enquiry or registration. Data is deleted earlier where the purpose has been achieved and further retention is unnecessary, or following a justified erasure request or withdrawal of consent if no other lawful basis applies.",
-          "The seminar recording is kept for no more than 12 months from the event date, after which it is deleted along with the copies VIKUB manages. Technical logs controlled by VIKUB are kept only as long as security requires, and no longer than 6 months from recording. At expiry, the data and copies managed by VIKUB must be deleted or irreversibly anonymised.",
+          "The seminar recording is kept for no more than 12 months from the event date, after which it is deleted along with the copies VIKUB manages. Technical logs controlled by VIKUB are kept only as long as security requires, and no longer than six months from the date each log entry is created. At expiry, the data and copies managed by VIKUB must be deleted or irreversibly anonymised.",
           "Longer retention is limited to specific information needed to comply with law or establish, exercise or defend legal claims, for the duration of the relevant obligation or dispute. If an enquiry leads to a contract, necessary contractual and accounting records are handled separately under applicable requirements. VIKUB’s period does not determine retention for external platforms’ independent processing."
         ]
       },
       {
         "title": "7. Seminar on Zoom",
         "paragraphs": [
-          "The seminar takes place on Zoom. Registration and delivery of the joining link happen on Zoom’s side: the link is sent to the email address given at registration.",
+          "The seminar takes place on Zoom. Zoom handles registration and sends the joining link to the email address provided at registration.",
           "When you join, Zoom processes data needed to operate the platform: participant name, account information if an account is used, IP address, device and connection information, and audio, video, chat and shared materials when you use those features. Your name and material shared in the meeting may be visible to other participants.",
           "The seminar is recorded. The start of recording is announced at the beginning of the meeting and Zoom displays its recording indicator. Appearing in the recording is voluntary: to stay out of it, keep your camera and microphone off, do not write in the chat and do not share your screen — you can send questions in advance to info@vikub.com. Registration is not separate consent to publishing your image or voice; if the organiser decides to publish the recording beyond the circle of participants, advance information will be given and an appropriate lawful basis identified.",
           "Platform processing depends on the account type and service terms. Zoom’s privacy statement: www.zoom.com/en/trust/privacy/privacy-statement/."

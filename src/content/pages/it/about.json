@@ -1,9 +1,9 @@
 {
-  "title": "Un hub di consulenza internazionale per accedere ai mercati di Bielorussia e UEE",
+  "title": "Consulenza internazionale per accedere ai mercati della Bielorussia e degli altri Paesi dell’UEE",
   "lead": "Aiutiamo le imprese italiane a comprendere i mercati, trovare partner e valutare i rischi — prima di prendere una decisione.",
   "mission": {
     "title": "Perché VIKUB",
-    "text": "VIKUB non è un acronimo. Sono i nostri nomi e le nostre vite: siamo una famiglia, un italiano e una bielorussa, e viviamo in entrambi i Paesi. Non studiamo i mercati soltanto attraverso i report: li viviamo ogni giorno."
+    "text": "Il nome VIKUB racchiude i nostri nomi e racconta la nostra storia. Siamo una famiglia, un italiano e una bielorussa, e viviamo in entrambi i Paesi. Conosciamo questi mercati attraverso il lavoro quotidiano."
   },
   "team": {
     "title": "Il team",
@@ -12,14 +12,14 @@
         "name": "Mario Ubaldi",
         "initials": "MU",
         "role": "Italia · Consulente aziendale",
-        "about": "Da 30 anni aiutiamo le imprese a crescere: finanziamenti, contributi e internazionalizzazione. Lingue: italiano, inglese, francese e portoghese.",
+        "about": "Da 30 anni aiutiamo le imprese a crescere attraverso finanziamenti, contributi e percorsi di internazionalizzazione. Lingue: italiano, inglese, francese e portoghese.",
         "photo": "/media/team/mario-ubaldi.jpg"
       },
       {
         "name": "Viktoryia Hubanava",
         "initials": "VH",
         "role": "Esperta di comunicazione aziendale internazionale",
-        "about": "Da 17 anni costruisco partnership tra Europa e Bielorussia. Fiere, missioni imprenditoriali, trattative con ambasciate e istituzioni pubbliche. Russo, inglese; sto studiando italiano.",
+        "about": "Da 17 anni costruisco partnership tra Europa e Bielorussia. Fiere, missioni imprenditoriali, trattative con ambasciate e istituzioni pubbliche. Parlo russo e inglese e sto studiando l’italiano.",
         "photo": "/media/team/viktoryia-hubanava.jpg"
       },
       {
@@ -33,7 +33,7 @@
   },
   "status": {
     "title": "Status ufficiale",
-    "text": "Rappresentante ufficiale in Italia dell’Agenzia nazionale per gli investimenti e la privatizzazione della Repubblica di Bielorussia (NAIP).",
+    "text": "VIKUB è il rappresentante ufficiale in Italia dell’Agenzia nazionale per gli investimenti e la privatizzazione della Repubblica di Bielorussia (NAIP).",
     "listTitle": "Questo status ci offre:",
     "items": [
       "accesso diretto alle imprese bielorusse e alle loro esigenze concrete",
@@ -48,7 +48,7 @@
     "items": [
       {
         "title": "Status ufficiale",
-        "text": "Rappresentanti della NAIP in Italia: accesso diretto agli strumenti di sostegno pubblico."
+        "text": "VIKUB rappresenta la NAIP in Italia e ha accesso diretto agli strumenti di sostegno pubblico."
       },
       {
         "title": "Tre lingue",
@@ -78,13 +78,13 @@
   },
   "seo": {
     "title": "Chi siamo — VIKUB",
-    "description": "Creiamo ponti operativi tra i produttori italiani e i mercati bielorussi. Rappresentanza ufficiale, un team internazionale, esperienza concreta."
+    "description": "Aiutiamo i produttori italiani a entrare nel mercato bielorusso. Rappresentanza ufficiale, un team internazionale, esperienza concreta."
   },
   "experts": {
     "eyebrow": "Rete professionale",
-    "title": "Esperti verificati — per la vostra esigenza",
+    "title": "Specialisti selezionati per il vostro progetto",
     "text": "Non abbiamo avvocati e contabili in organico, ma una rete di specialisti affidabili che coinvolgiamo quando serve. Pagate soltanto per ciò di cui avete realmente bisogno.",
     "people": []
   },
-  "subtitle": "Creiamo ponti operativi tra i produttori italiani e i mercati bielorussi. Rappresentanza ufficiale, un team internazionale, esperienza concreta."
+  "subtitle": "Aiutiamo i produttori italiani a entrare nel mercato bielorusso. Rappresentanza ufficiale, un team internazionale, esperienza concreta."
 }

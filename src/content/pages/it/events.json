@@ -16,9 +16,9 @@
   "languageNote": "Interpretazione consecutiva professionale",
   "costLabel": "Partecipazione",
   "costValue": "Gratuita",
-  "programTitle": "Programma del seminario",
-  "programNote": "Gli organizzatori si riservano il diritto di apportare modifiche al programma.",
-  "durationLabel": "Durata",
+  "programTitle": "Programma originale del webinar",
+  "programNote": "Il programma riporta gli interventi previsti prima dell’evento.",
+  "durationLabel": "Durata prevista",
   "durationValue": "60–90 minuti",
   "registration": {
     "title": "Iscrizione al seminario",
@@ -28,7 +28,7 @@
     "externalButton": "Iscrizione su Zoom",
     "unavailable": "Le iscrizioni non sono ancora attive. Il modulo sarà disponibile dopo l’attivazione da parte degli organizzatori.",
     "closed": "Le iscrizioni a questo seminario sono chiuse.",
-    "ended": "Il seminario si è concluso. La registrazione è disponibile qui sopra.",
+    "ended": "Il webinar si è concluso. Sono disponibili gli estratti video.",
     "firstName": "Nome",
     "lastName": "Cognome",
     "company": "Azienda",
@@ -46,32 +46,32 @@
   },
   "seo": {
     "title": "Eventi — VIKUB",
-    "description": "VIKUB: seminario online gratuito il 1 ottobre 2026, alle 10:00 (ora italiana). Italiano e russo, con interpretazione consecutiva professionale."
+    "description": "VIKUB: webinar del 1° ottobre 2026, alle 10:00 (ora italiana). Estratti video e programma originale."
   },
   "freeLabel": "Partecipazione gratuita",
   "benefits": {
-    "title": "Cosa otterrete dal seminario?",
-    "subtitle": "In 60–90 minuti — solo contenuti concreti e strumenti operativi.",
+    "title": "Temi affrontati nel webinar",
+    "subtitle": "I punti principali dell’incontro del 1° ottobre 2026.",
     "items": [
       {
         "icon": "store",
-        "title": "Dati aggiornati sul mercato.",
-        "text": "Scoprirete quali nicchie e richieste del business bielorusso sono più promettenti per le aziende italiane nel 2026 (informazioni fornite da NAIP)."
+        "title": "Settori di interesse per le imprese italiane",
+        "text": "I materiali del webinar presentano cinque settori, dalla cosmetica al tessile."
       },
       {
         "icon": "scales",
-        "title": "Protezione legale e comprensione dei rischi.",
-        "text": "Analisi delle restrizioni sanzionatorie con un avvocato italiano e soluzioni legali concrete dai colleghi bielorussi: contratti, questioni societarie, tutela delle transazioni."
+        "title": "Restrizioni e sanzioni dell’Unione europea",
+        "text": "I vincoli da considerare quando si valutano progetti sul mercato bielorusso."
       },
       {
         "icon": "card",
-        "title": "Strumenti finanziari e logistici.",
-        "text": "Approcci pratici all'organizzazione dei pagamenti, pianificazione fiscale e una panoramica delle possibili opzioni per la logistica e la certificazione dei prodotti."
+        "title": "Fattibilità delle operazioni commerciali",
+        "text": "Le verifiche preliminari sui prodotti, sui partner e sulle condizioni del progetto."
       },
       {
         "icon": "chart",
-        "title": "Chiara comprensione dei primi passi e roadmap.",
-        "text": "Possibilità di porre domande ai relatori, ottenere chiarimenti sui temi chiave e capire concretamente come avviare o sviluppare il business in Bielorussia."
+        "title": "Investimenti e localizzazione produttiva",
+        "text": "Le opportunità per avviare una produzione in Bielorussia e gli aspetti da valutare prima di investire."
       }
     ]
   },
@@ -80,7 +80,7 @@
     "paragraphs": []
   },
   "agenda": {
-    "format": "Formato: 60–90 minuti. Focus: strumenti pratici per operare in Bielorussia e gestione dei rischi nel 2026.",
+    "format": "Durata prevista di 60–90 minuti, con un focus sugli strumenti per operare in Bielorussia e sulla gestione dei rischi nel 2026.",
     "items": [
       {
         "title": "Saluti introduttivi",
@@ -108,14 +108,14 @@
         "title": "Fisco e finanza: prassi di pagamento",
         "speaker": "Consulente fiscale e rappresentante di banca",
         "paragraphs": [
-          "Tassazione, accordi internazionali e strumenti operativi per i pagamenti transfrontalieri."
+          "Accordi internazionali e indicazioni pratiche per la pianificazione fiscale e l’organizzazione dei pagamenti transfrontalieri."
         ]
       },
       {
         "title": "Logistica e certificazione",
         "speaker": "Azienda di logistica ed esperto di certificazione",
         "paragraphs": [
-          "Rotte, procedure doganali e requisiti EAEU."
+          "Rotte, procedure doganali e requisiti dell’UEE."
         ]
       },
       {
@@ -126,10 +126,10 @@
         ]
       }
     ],
-    "optionalTitle": "Opzionale (se possibile, non incluso nel tempo principale):",
+    "optionalTitle": "Interventi facoltativi previsti dal programma",
     "optionalItems": [
       "Saluto dell'Ambasciata d'Italia in Bielorussia.",
-      "Success story: esperienza di un'azienda italiana in Bielorussia."
+      "Il caso di un’impresa italiana in Bielorussia."
     ]
   }
 }

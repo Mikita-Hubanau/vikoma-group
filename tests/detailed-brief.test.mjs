@@ -39,8 +39,8 @@ for (const locale of ['ru','it','en']) {
 }
 test('exact Russian copy for revised headings and contacts',()=>{
  const home=json('src/content/pages/ru/home.json');
- assert.equal(home.hero.titleLines.join(' '),'Выход итальянского бизнеса на рынки Беларуси, России и ЕАЭС');
- assert.equal(home.hero.lead,'Ищем и находим для вас рынки сбыта, партнёров и инвестиционные возможности в Беларуси и ЕАЭС.');
+ assert.equal(home.hero.titleLines.join(' '),'Выход итальянского бизнеса на рынки Беларуси, России и других стран ЕАЭС');
+ assert.equal(home.hero.lead,'Помогаем найти рынки сбыта, партнёров и возможности для инвестиций в Беларуси и других странах ЕАЭС.');
  const form=json('src/content/pages/ru/contacts.json').form;
  assert.equal(form.title,'Расскажите о своей задаче');
  assert.equal(form.service,'Чем мы можем помочь?');

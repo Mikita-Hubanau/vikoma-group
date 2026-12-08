@@ -16,18 +16,18 @@
   "languageNote": "Professional consecutive interpretation",
   "costLabel": "Participation",
   "costValue": "Free",
-  "programTitle": "Seminar programme",
-  "programNote": "The programme is subject to change.",
+  "programTitle": "Original webinar programme",
+  "programNote": "This programme reflects the schedule announced before the webinar.",
   "program": [
     "Opening remarks — Mario Ubaldi and Viktoryia Hubanava, VIKUB",
     "Investment climate and incentives in Belarus — NAIP representatives",
     "Specific requests from Belarusian businesses across five sectors — NAIP representatives",
-    "Legal session — sanctions risks (Italian lawyer)",
-    "Tax session — taxation and international agreements (Belarusian tax specialist)",
-    "Logistics and certification — practical aspects of market entry",
-    "Questions and answers"
+    "Sanctions risks and legal considerations for doing business in Belarus, including contract law, corporate matters and transaction safeguards (Italian and Belarusian lawyers)",
+    "Taxation, international agreements and cross-border payments (tax adviser and bank representative)",
+    "Logistics and certification, including routes, customs clearance and EAEU requirements",
+    "Scheduled Q&A"
   ],
-  "durationLabel": "Duration",
+  "durationLabel": "Planned duration",
   "durationValue": "60–90 minutes",
   "registration": {
     "title": "Seminar registration",
@@ -37,7 +37,7 @@
     "externalButton": "Register on Zoom",
     "unavailable": "Registration is not connected yet. The form will become available once the organisers enable it.",
     "closed": "Registration for this seminar is closed.",
-    "ended": "The seminar has ended. The recording is available above.",
+    "ended": "The webinar has ended. Video excerpts are available.",
     "firstName": "First name",
     "lastName": "Last name",
     "company": "Company",
@@ -45,7 +45,7 @@
     "phone": "Phone (optional)",
     "requiredNote": "* Required fields. A phone number is optional.",
     "consent": "I have read the privacy information and consent to processing the data in this form to organise my seminar participation and send event-related administrative messages.",
-    "privacyLink": "Personal data processing",
+    "privacyLink": "Privacy notice",
     "sending": "Sending…",
     "success": "Thank you for registering. The joining link will be sent 3–4 days before the seminar.",
     "error": "Your registration could not be sent. Please check your details and try again.",
@@ -55,31 +55,31 @@
   },
   "seo": {
     "title": "Events — VIKUB",
-    "description": "VIKUB: free online seminar on 1 October 2026 at 10:00 Italian time. Italian and Russian with professional consecutive interpretation."
+    "description": "VIKUB webinar on 1 October 2026 at 10:00 Italian time. Video excerpts and the original programme."
   },
   "freeLabel": "Free participation",
   "benefits": {
-    "title": "What you will gain",
+    "title": "Topics covered in the webinar",
     "items": [
       {
         "icon": "store",
-        "title": "Current demand from Belarusian businesses",
-        "text": "Find out what retail chains and wholesalers are looking for right now."
+        "title": "Sectors of interest to Italian businesses",
+        "text": "The webinar materials present five sectors, from cosmetics to textiles."
       },
       {
         "icon": "scales",
-        "title": "An assessment of legal issues",
-        "text": "Understand which regulatory requirements matter for your project."
+        "title": "EU restrictions and sanctions",
+        "text": "The restrictions to consider when assessing projects in the Belarusian market."
       },
       {
-        "icon": "network",
-        "title": "Answers to your questions",
-        "text": "Ask our experts directly during the live session."
+        "icon": "card",
+        "title": "Assessing the feasibility of transactions",
+        "text": "Preliminary checks on products, partners and project terms."
       },
       {
         "icon": "chart",
-        "title": "A clear first-step plan",
-        "text": "Get a practical recommendation to help you start."
+        "title": "Investment and local production",
+        "text": "Opportunities to set up production in Belarus and what to assess before investing."
       }
     ]
   },
@@ -96,14 +96,14 @@
       ]
     },
     {
-      "title": "Legal and tax matters",
+      "title": "Legal, tax and financial matters",
       "indices": [
         3,
         4
       ]
     },
     {
-      "title": "Logistics, certification and payments",
+      "title": "Logistics and certification",
       "indices": [
         5
       ]

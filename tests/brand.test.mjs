@@ -5,9 +5,9 @@ const text=(p)=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const json=(p)=>JSON.parse(text(p));
 const locales=['it','en','ru'];
 const expectedHeadings={
- it:'L’ingresso delle imprese italiane nei mercati di Bielorussia, Russia e UEE',
- en:'Bringing Italian businesses to the markets of Belarus, Russia and the EAEU',
- ru:'Выход итальянского бизнеса на рынки Беларуси, России и ЕАЭС',
+ it:'L’ingresso delle imprese italiane nei mercati della Bielorussia, della Russia e degli altri Paesi dell’UEE',
+ en:'Helping Italian businesses enter markets in Belarus, Russia and other EAEU countries',
+ ru:'Выход итальянского бизнеса на рынки Беларуси, России и других стран ЕАЭС',
 };
 for(const locale of locales){
  test(`${locale}: simplified hero and contact CTA`,()=>{
@@ -27,7 +27,7 @@ for(const locale of locales){
   assert.doesNotMatch(JSON.stringify(s),/Gozzi|61032/);
   if(locale==='ru'){
    assert.equal(s.partners[0].description,'Государственное агентство по привлечению инвестиций в Беларусь. VIKUB является его официальным представителем в Италии.');
-   assert.equal(s.partners[1].description,'Партнёр VIKUB по выводу производителей в торговые сети Беларуси и России. Работает с розничными сетями и оптовыми каналами, сопровождает переговоры, заключение контрактов и пост-продажное взаимодействие.');
+   assert.equal(s.partners[1].description,'Партнёр VIKUB по выводу производителей в торговые сети Беларуси и России. Работает с розничными сетями и оптовыми каналами, сопровождает переговоры, заключение контрактов и взаимодействие после продажи.');
   }
  });
  test(`${locale}: shortened team and generic expert network`,()=>{
@@ -83,19 +83,19 @@ test('favicon, device icon and sharing image have base-path safe references',()=
  }
  assert.match(base,/slogan:settings\.company\.tagline/);
 });
-test('the revised Russian programme has six approved topics and two optional talks',()=>{
+test('the original Russian programme keeps six main topics and two optional talks',()=>{
  const e=json('src/content/pages/ru/events.json');
  assert.deepEqual(e.agenda.items.map(item=>item.title),[
   'Вступительное слово',
   'Возможности для итальянского бизнеса в Беларуси',
   'Юридический блок: санкционные риски и правовые аспекты работы',
-  'Налоги и финансы: практика платежей',
+  'Налоги, финансы и трансграничные платежи',
   'Логистика и сертификация',
   'Вопросы и ответы']);
  assert.equal(e.agenda.items[0].speaker,'Марио Убальди и Виктория Губанова, VIKUB');
  assert.deepEqual(e.agenda.optionalItems,[
   'Приветственное слово Посольства Италии в Беларуси.',
-  'Success Story: опыт итальянской компании в Беларуси.']);
+  'Пример из практики — опыт итальянской компании в Беларуси.']);
  const seminar=json('src/content/system/seminar.json');
  assert.match(seminar.startAt,/2026-10-01T10:00:00\+02:00/);
 });

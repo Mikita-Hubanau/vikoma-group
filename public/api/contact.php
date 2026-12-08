@@ -68,10 +68,11 @@ const LABELS = [
     'first_name' => 'Имя', 'last_name' => 'Фамилия', 'company' => 'Компания',
 ];
 
-/** Allowed contact topics match the localized site dropdowns. */
+/** Allow current dropdown labels and earlier labels from pages that may still be open. */
 const CONTACT_TOPICS = [
     'it' => [
         'Ingresso nel mercato bielorusso',
+        'Ingresso nei mercati della Russia e degli altri Paesi dell’UEE',
         'Ingresso nel mercato russo / UEE',
         'Ricerca di partner commerciali',
         'Investimenti in Bielorussia / UEE',
@@ -82,6 +83,7 @@ const CONTACT_TOPICS = [
     ],
     'en' => [
         'Entering the Belarusian market',
+        'Entering markets in Russia and other EAEU countries',
         'Entering the Russian / EAEU market',
         'Finding trading partners',
         'Investments in Belarus / EAEU',
@@ -92,10 +94,12 @@ const CONTACT_TOPICS = [
     ],
     'ru' => [
         'Выход на рынок Беларуси',
+        'Выход на рынки России и других стран ЕАЭС',
         'Выход на рынок России / ЕАЭС',
         'Поиск торговых партнёров',
         'Инвестиции в Беларуси / ЕАЭС',
         'Поиск поставщика / производителя в Италии',
+        'Поиск товаров или оборудования в Италии',
         'Поиск товара / оборудования в Италии',
         'Оценка перспектив моего проекта',
         'Другое',

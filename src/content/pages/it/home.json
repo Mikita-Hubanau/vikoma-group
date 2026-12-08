@@ -1,21 +1,21 @@
 {
   "seo": {
     "title": "VIKUB — Accesso ai mercati della Bielorussia e dell’UEE per le imprese italiane",
-    "description": "Cerchiamo e troviamo per voi mercati di sbocco, partner e opportunità di investimento in Bielorussia e nell’UEE."
+    "description": "Individuiamo per voi mercati di sbocco, partner e opportunità di investimento in Bielorussia e negli altri Paesi dell’UEE."
   },
   "hero": {
     "eyebrow": "Italia · Bielorussia · UEE",
     "titleLines": [
       "L’ingresso delle imprese italiane",
-      "nei mercati di Bielorussia, Russia e UEE"
+      "nei mercati della Bielorussia, della Russia e degli altri Paesi dell’UEE"
     ],
-    "lead": "Cerchiamo e troviamo per voi mercati di sbocco, partner e opportunità di investimento in Bielorussia e nell’UEE.",
+    "lead": "Individuiamo per voi mercati di sbocco, partner e opportunità di investimento in Bielorussia e negli altri Paesi dell’UEE.",
     "cta": {
-      "label": "Scopri di più",
+      "label": "Scoprite di più",
       "page": "services"
     },
     "secondaryCta": {
-      "label": "Iscriviti al seminario",
+      "label": "Iscrivetevi al seminario",
       "page": "events"
     },
     "map": {
@@ -42,7 +42,7 @@
       {
         "icon": "chart",
         "title": "Investimenti in Bielorussia — accesso all’UEE",
-        "text": "Aiutiamo le imprese italiane a investire in Bielorussia e, attraverso di essa, ad accedere al mercato dell’Unione Economica Eurasiatica (oltre 180 milioni di persone).",
+        "text": "Aiutiamo le imprese italiane a investire in Bielorussia e a raggiungere il mercato dell’Unione economica eurasiatica, che conta circa 186 milioni di abitanti secondo i dati della Commissione economica eurasiatica al 1° gennaio 2025.",
         "anchor": "market-research",
         "items": [
           "Valutiamo le prospettive e i rischi del singolo progetto.",
@@ -50,7 +50,7 @@
           "Organizziamo contatti diretti con gli interlocutori chiave."
         ],
         "partnerId": "naip",
-        "partnerLabel": "NAIP (rappresentanza ufficiale in Italia)"
+        "partnerLabel": "NAIP"
       },
       {
         "icon": "store",
@@ -63,7 +63,7 @@
           "Gestiamo certificazioni e documentazione."
         ],
         "partnerId": "retail",
-        "partnerLabel": "«СДЕЛКИ В ПЛЮС» (oltre 20 catene e 60 grossisti)"
+        "partnerLabel": "«СДЕЛКИ В ПЛЮС» (contatti con oltre 20 catene e 60 acquirenti all’ingrosso)"
       }
     ],
     "itemsLabel": "Cosa facciamo:"
@@ -74,23 +74,23 @@
     "paragraphs": [
       "VIKUB è un hub di consulenza internazionale.",
       "Siamo marito e moglie, un italiano e una bielorussa. Viviamo e lavoriamo in entrambi i Paesi. Conosciamo dall’interno la cultura imprenditoriale, la legislazione e i mercati di Italia, Bielorussia e UEE.",
-      "Siamo rappresentanti ufficiali della NAIP in Italia."
+      "VIKUB è il rappresentante ufficiale della NAIP in Italia."
     ],
     "cta": {
-      "label": "Scopri chi siamo",
+      "label": "Scoprite chi siamo",
       "page": "about"
     }
   },
   "seminar": {
     "eyebrow": "Online · Gratuito",
     "title": "Vi invitiamo al seminario online del {date}",
-    "archiveTitle": "Registrazione del seminario del {date}",
+    "archiveTitle": "Estratti del webinar del {date}",
     "text": "Un seminario online gratuito per i produttori italiani: esigenze concrete delle imprese bielorusse, clima degli investimenti, rischi sanzionatori e fiscalità, logistica e certificazione.",
     "cta": {
       "label": "Dettagli e iscrizione",
       "page": "events"
     },
-    "archiveCta": "Guarda la registrazione"
+    "archiveCta": "Guardate gli estratti del webinar"
   },
   "partners": {
     "title": "I nostri partner",
@@ -117,18 +117,18 @@
       {
         "icon": "building",
         "title": "Rappresentanza ufficiale",
-        "text": "Rappresentiamo la NAIP, un’agenzia statale: questo ci dà accesso a informazioni verificate e contatti diretti."
+        "text": "VIKUB rappresenta in Italia la NAIP, un’agenzia statale. Questo ci dà accesso a informazioni verificate e contatti diretti."
       },
       {
         "icon": "chart",
         "title": "Approccio integrato",
-        "text": "Affianchiamo il progetto dall’analisi alla realizzazione, coinvolgendo esperti specializzati per ogni esigenza."
+        "text": "Affianchiamo il progetto dall’analisi alla realizzazione, coinvolgendo specialisti in base alle esigenze del progetto."
       }
     ]
   },
   "belarus": {
     "title": "Per le imprese bielorusse",
     "text": "VIKUB aiuta le imprese bielorusse a trovare produttori italiani, attrezzature, tecnologie e partner.",
-    "label": "Invia una richiesta"
+    "label": "Inviate una richiesta"
   }
 }

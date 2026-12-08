@@ -118,7 +118,7 @@ for (const page of PUBLIC_PAGES) {
     await writeFile(join(root, 'duplicate/index.html'), original);
     await rm(join(root, page.output));
     await assert.rejects(checkFullBuild(root, quiet), (error) =>
-      error.message.includes(page.output) && error.message.includes('cannot read required public page'));
+      error.message.includes(join(root, page.output)) && error.message.includes('cannot read required public page'));
   });
 }
 
@@ -158,7 +158,7 @@ const regressions = [
   ['missing optional item', 'ru/meropriyatiya/index.html', (html) => html.replace('<li class="program-optional-item">', '<li>'), /program-optional-item count/],
   ['missing benefits subtitle', 'eventi/index.html', (html) => html.replace(/<p class="feature-section__subtitle">[^<]*<\/p>/, ''), /missing text|feature-section__subtitle count/],
   ['missing programme format', 'ru/meropriyatiya/index.html', (html) => html.replace(/<p class="program-format">[^<]*<\/p>/, ''), /program-format count|missing text/],
-  ['missing optional-time warning', 'ru/meropriyatiya/index.html', (html) => html.replace('Опционально (по возможности, не входит в основное время):', 'Опционально'), /missing text/],
+  ['missing optional programme label', 'ru/meropriyatiya/index.html', (html) => html.replace(/<section class="program-optional"><p>[^<]*<\/p>/, '<section class="program-optional">'), /missing text/],
   ['missing legal paragraph', 'eventi/index.html', (html) => html.replace(/<p>Avvocati bielorussi:.*?<\/p>/, ''), /missing text/],
   ['missing contact detail', 'contatti/index.html', (html) => html.replace('<div class="contact-detail"></div>', ''), /contact-detail count/],
 ];
