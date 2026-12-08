@@ -3,7 +3,7 @@ title: Инвестиции в Беларуси — выход на рынок �
 order: 1
 anchor: market-research
 icon: chart
-partner: НАИП
+partner: НАИП. Официальный представитель агентства в Италии — VIKUB.
 partnerId: naip
 archived: false
 items:

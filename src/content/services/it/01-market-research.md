@@ -3,7 +3,7 @@ title: Investimenti in Bielorussia — accesso al mercato UEE
 order: 1
 anchor: market-research
 icon: chart
-partner: NAIP
+partner: NAIP, rappresentata ufficialmente in Italia da VIKUB
 partnerId: naip
 archived: false
 items:
