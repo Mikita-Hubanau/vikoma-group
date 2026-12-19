@@ -9,14 +9,22 @@ const form = read('../src/components/ContactForm.astro');
 const requiredNames = ['name', 'email', 'phone', 'company', 'service', 'message', 'consent'];
 
 const russianServices = [
-  'Выход на рынок Беларуси',
-  'Выход на рынки России и других стран ЕАЭС',
-  'Поиск торговых партнёров',
-  'Инвестиции в Беларуси / ЕАЭС',
-  'Поиск поставщика / производителя в Италии',
-  'Поиск товаров или оборудования в Италии',
-  'Оценка перспектив моего проекта',
-  'Другое',
+  "Поиск коммерческих партнёров",
+  "Международное развитие бренда",
+  "Поиск производителей в Италии",
+  "Контрактное производство в Беларуси",
+  "Контрактное производство в Италии",
+  "Модернизация производства и поиск оборудования",
+  "Продажи через торговые сети",
+  "Исследование рынка",
+  "Финансирование и государственная поддержка",
+  "Подготовка экономически обоснованного проекта для финансирования",
+  "Инвестиционные возможности",
+  "Развитие бизнеса в Италии",
+  "Технологическое сотрудничество",
+  "Выставки и деловые миссии",
+  "Выход на евразийский рынок, логистика и сертификация",
+  "Другой вопрос"
 ];
 
 test('contacts: exact approved phone numbers, normalized tel targets and email', () => {
@@ -33,14 +41,14 @@ test('contacts: exact approved phone numbers, normalized tel targets and email',
 test('contacts: exact Russian heading, project paragraphs and button text', () => {
   const copy = getContactsCopy('ru');
   assert.equal(copy.title, 'Свяжитесь с нами');
-  assert.equal(copy.form.title, 'Расскажите о своей задаче');
-  assert.equal(copy.form.lead, 'Выход на рынок, поиск партнёров, инвестиции, закупки в Италии. Мы свяжемся с вами и обсудим следующие шаги. Если проект выходит за рамки нашей специализации, мы сразу сообщим об этом.');
+  assert.equal(copy.form.title, 'Расскажите о вашей бизнес-задаче');
+  assert.equal(copy.form.lead, 'Опишите вашу идею, коммерческую потребность или инвестиционную инициативу. Мы рассмотрим ваше обращение и предложим подходящий формат дальнейшего сотрудничества.');
   assert.equal(copy.form.followUp, '');
   assert.equal(copy.form.submit, 'Отправить запрос');
   assert.equal(copy.form.service, 'Чем мы можем помочь?');
 });
 
-test('contacts: the eight Russian request topics match the brief and its ordering', () => {
+test('contacts: the sixteen Russian request topics match the brief and its ordering', () => {
   assert.deepEqual(getContactsCopy('ru').form.services, russianServices);
 });
 
@@ -56,8 +64,8 @@ test('contacts: each existing language has a complete matching copy structure', 
     for (const [name, value] of Object.entries(copy.form)) {
       if (!['services','followUp'].includes(name)) assert.ok(typeof value === 'string' && value.trim(), `${locale}.${name}`);
     }
-    assert.equal(copy.form.services.length, 8);
-    assert.equal(new Set(copy.form.services).size, 8);
+    assert.equal(copy.form.services.length, locale === 'ru' ? 16 : 8);
+    assert.equal(new Set(copy.form.services).size, locale === 'ru' ? 16 : 8);
     assert.ok(copy.form.services.every((item) => typeof item === 'string' && item.trim()));
   }
 });
@@ -89,7 +97,7 @@ test('contacts: social link validation permits HTTPS and rejects invalid or exec
 
 test('contacts: no old lead, city/office rendering or Belarus-specific section in the page view', () => {
   assert.match(view, /<PageHeader\s+title=\{copy\.title\}\s+lead=""/);
-  assert.doesNotMatch(view, /page\.lead|settings\.offices|office\.city|office\.title|office\.note|Для компаний из Беларуси/);
+  assert.doesNotMatch(view, /page\.lead|settings\.offices(?!\[\d\]\.person)|office\.city|office\.title|office\.note|Для компаний из Беларуси/);
   assert.match(view, /tel:\$\{CONTACT_DETAILS\.italy\.tel\}/);
   assert.match(view, /tel:\$\{CONTACT_DETAILS\.belarus\.tel\}/);
   assert.match(view, /mailto:\$\{CONTACT_DETAILS\.email\}/);

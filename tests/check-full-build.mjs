@@ -1,7 +1,7 @@
 /**
  * Check compiled Astro HTML after the build. No additional dependencies.
  *
- * Select the 15 public routes by output path, NOT by data-page alone:
+ * Select the 16 public routes by output path, NOT by data-page alone:
  * BaseLayout also labels the noindex 404 and block-catalogue pages as "home".
  * Scanning every HTML file used to compare their headings with the home H1.
  *
@@ -16,7 +16,7 @@ import { pathToFileURL } from 'node:url';
 const routePaths = {
   it: { home: '', about: 'azienda', services: 'servizi', events: 'eventi', contacts: 'contatti' },
   en: { home: 'en', about: 'en/about', services: 'en/services', events: 'en/events', contacts: 'en/contacts' },
-  ru: { home: 'ru', about: 'ru/o-kompanii', services: 'ru/uslugi', events: 'ru/meropriyatiya', contacts: 'ru/kontakty' },
+  ru: { home: 'ru', italy: 'ru/biznes-v-italii', about: 'ru/o-kompanii', services: 'ru/uslugi', events: 'ru/meropriyatiya', contacts: 'ru/kontakty' },
 };
 
 export const PUBLIC_PAGES = Object.freeze(
@@ -104,19 +104,19 @@ export async function checkFullBuild(directory = 'dist', log = console.log) {
     const hasLead = !['home', 'contacts'].includes(kind);
     expectClass('page-header__lead', hasLead ? 1 : 0);
     if (hasLead) expectText(page.lead, 'page header lead');
-    expectClass('contact-block', kind === 'home' ? 2 : kind === 'contacts' ? 0 : 1);
+    expectClass('contact-block', kind === 'home' && locale !== 'ru' ? 2 : kind === 'contacts' ? 0 : 1);
 
     if (kind === 'home') {
-      expectClass('service-card', 2);
-      expectClass('feature', 4);
-      expectClass('home-belarus', 1);
+      expectClass('service-card', locale === 'ru' ? 4 : 2);
+      expectClass('feature', locale === 'ru' ? 10 : 4);
+      expectClass(locale === 'ru' ? 'home-audience' : 'home-belarus', 1);
       for (const paragraph of page.about.paragraphs) expectText(paragraph);
       expectClass('partner-detail', 2);
       expectText(page.hero.lead);
     }
     if (kind === 'services') {
-      expectClass('service', 2);
-      expectClass('step', 5);
+      expectClass('service', locale === 'ru' ? 4 : 2);
+      expectClass('step', locale === 'ru' ? 6 : 5);
       expectText(page.expertSupport.title);
     }
     if (kind === 'about') {
@@ -172,7 +172,7 @@ export async function checkFullBuild(directory = 'dist', log = console.log) {
         expectClass('program-optional-item', 0);
         for (const topic of page.program) expectText(topic);
       }
-      expectClass('event-free', 2);
+      expectClass('event-free', locale === 'ru' ? 0 : 2);
       expectText(page.durationValue);
       expectText('10:00');
       expectClass('page-header--compact', 1);

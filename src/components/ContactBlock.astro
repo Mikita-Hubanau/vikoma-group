@@ -3,14 +3,16 @@ import type { Locale } from '../i18n/config';
 import { getPage } from '../lib/content';
 import { href } from '../lib/url';
 import ArrowRight from './ArrowRight.astro';
-interface Props { locale: Locale; }
+interface Props { locale: Locale; contact?: {title:string; text:string; label:string}; }
 const { locale } = Astro.props;
 const { data } = await getPage('homePage', locale);
+const contact = Astro.props.contact ?? data.contact;
+const target = href('contacts', locale) + (Astro.props.contact ? '?topic=italy' : '') + (locale === 'ru' ? '#contact-form' : '');
 ---
 <section class="section section--dark grain contact-block">
   <div class="container contact-block__inner">
-    <div><h2>{data.contact.title}</h2><p class="lead">{data.contact.text}</p></div>
-    <a class="btn btn--primary" href={href('contacts', locale)}>{data.contact.label}<ArrowRight /></a>
+    <div><h2>{contact.title}</h2><p class="lead">{contact.text}</p></div>
+    <a class="btn btn--primary" href={target}>{contact.label}<ArrowRight /></a>
   </div>
 </section>
 <style>

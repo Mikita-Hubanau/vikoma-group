@@ -56,8 +56,7 @@ const t = useUI(locale);
 const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url).toString();
 
 // Подсказка поисковикам, что у страницы есть версии на других языках.
-// Каждая публичная страница имеет три эквивалентные языковые версии.
-const alternates = enabledLocales.map((code) => ({
+const alternates = page === 'italy' ? [] : enabledLocales.map((code) => ({
   code,
   url: new URL(href(page, code), Astro.site ?? Astro.url).toString(),
 }));

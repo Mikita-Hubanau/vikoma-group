@@ -5,7 +5,7 @@ anchor: market-research
 icon: chart
 partner: НАИП. Официальный представитель агентства в Италии — VIKUB.
 partnerId: naip
-archived: false
+archived: true
 items:
 - Оцениваем перспективы и риски конкретного проекта.
 - Находим подходящие инвестиционные предложения.

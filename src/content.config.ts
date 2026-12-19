@@ -12,8 +12,8 @@ const seo = z.object({ title: z.string().min(1), description: z.string().min(1),
 const cta = z.object({ label: z.string(), page: z.enum(['home', 'about', 'services', 'events', 'contacts']) }).strict();
 const icon = z.enum(['chart', 'store', 'scales', 'card', 'network', 'building', 'globe', 'check']);
 const textItems = z.object({ title: z.string(), items: z.array(z.object({ title: z.string(), text: z.string() }).strict()) }).strict();
-const featureGrid = z.object({ title: z.string(), items: z.array(z.object({ icon, title: z.string(), text: z.string() }).strict()).length(4) }).strict();
-const process = z.object({ eyebrow: z.string(), title: z.string(), steps: z.array(z.object({ title: z.string(), text: z.string() }).strict()).length(5) }).strict();
+const featureGrid = z.object({ title: z.string(), items: z.array(z.object({ icon, title: z.string(), text: z.string() }).strict()).refine(items => [4,6].includes(items.length)) }).strict();
+const process = z.object({ eyebrow: z.string(), title: z.string(), steps: z.array(z.object({ title: z.string(), text: z.string() }).strict()).min(5).max(6) }).strict();
 const sectionTitle = z.object({ title: z.string(), eyebrow: z.string() }).strict();
 const blankEmail = z.union([z.literal(''), z.string().email()]).default('');
 const httpsLink = z.union([z.literal(''), z.string().url().refine((s) => s.startsWith('https://'), 'Нужна ссылка https://')]).default('');
@@ -38,11 +38,11 @@ const homePage = defineCollection({
   schema: z.object({
     seo,
     hero: z.object({ eyebrow: z.string(), titleLines: z.array(z.string()), lead: z.string(), cta, secondaryCta: cta, map: z.object({ countries: z.array(z.object({ id: z.enum(['italy','belarus','russia']), label: z.string() }).strict()) }).strict() }).strict(),
-    whatWeDo: z.object({ eyebrow: z.string(), title: z.string(), itemsLabel: z.string(), cards: z.array(z.object({ icon, title: z.string(), text: z.string(), anchor: z.string().regex(/^[a-z-]+$/), items: z.array(z.string()).length(3), partnerId: z.enum(['naip','retail']), partnerLabel: z.string() }).strict()).length(2) }).strict(),
+    whatWeDo: z.object({ eyebrow: z.string(), title: z.string(), itemsLabel: z.string(), cards: z.array(z.object({ icon, title: z.string(), text: z.string(), anchor: z.string().regex(/^[a-z-]+$/), items: z.array(z.string()).length(3).optional(), partnerId: z.enum(['naip','retail']).optional(), partnerLabel: z.string().optional() }).strict()).min(2).max(4) }).strict(),
     about: z.object({ eyebrow: z.string(), title: z.string(), paragraphs: z.array(z.string()), cta }).strict(),
     seminar: z.object({ eyebrow: z.string(), title: z.string(), archiveTitle: z.string(), text: z.string(), cta, archiveCta: z.string() }).strict(),
     why: featureGrid,
-    belarus: z.object({ title: z.string(), text: z.string(), label: z.string() }).strict(),
+    belarus: featureGrid.extend({ label: z.string() }).strict().or(z.object({ title: z.string(), text: z.string(), label: z.string() }).strict()),
     partners: sectionTitle,
     contact: z.object({ title: z.string(), text: z.string(), label: z.string() }).strict(),
   }).strict(),
@@ -60,7 +60,7 @@ const aboutPage = defineCollection({
 });
 const servicesPage = defineCollection({
   loader: glob({ pattern: 'pages/*/services.json', base: BASE, generateId: idFromFolder }),
-  schema: z.object({ seo, title: z.string(), lead: z.string(), expertSupport: z.object({ eyebrow: z.string(), title: z.string(), paragraphs: z.array(z.string()).length(2) }).strict(), howWeWork: process }).strict(),
+  schema: z.object({ seo, title: z.string(), lead: z.string(), expertSupport: z.object({ eyebrow: z.string(), title: z.string(), paragraphs: z.array(z.string()).min(2).max(4) }).strict(), howWeWork: process }).strict(),
 });
 const services = defineCollection({
   loader: glob({ pattern: 'services/*/*.md', base: BASE, generateId: idLocaleAndSlug }),
@@ -96,7 +96,7 @@ const contactsPage = defineCollection({
     socialTitle: z.string(), socialPending: z.string(), pendingLabel: z.string(),
     form: z.object({ title: z.string(), lead: z.string(), followUp: z.string(), responseNote: z.string(),
       name: z.string(), email: z.string(), phone: z.string(), company: z.string(), service: z.string(),
-      servicePlaceholder: z.string(), services: z.array(z.string()).length(8), directEmail: z.string(),
+      servicePlaceholder: z.string(), services: z.array(z.string()).refine(items => [8,16].includes(items.length)), directEmail: z.string(),
       message: z.string(), requiredNote: z.string(), consent: z.string(), privacyLink: z.string(),
       submit: z.string(), sending: z.string(), success: z.string(), error: z.string(), uncertain: z.string(),
       rateLimited: z.string(), validationError: z.string(), unavailable: z.string()

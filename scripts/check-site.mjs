@@ -9,7 +9,7 @@ const missing = [];
 const assert = (ok, text) => { if (!ok) problems.push(text); };
 const pageNames = ['home','about','services','events','contacts'];
 const requiredPartners = ['naip','retail'];
-const requiredServices = ['market-research','retail'];
+
 const routes = {
  ru:['ru/index','ru/o-kompanii','ru/uslugi','ru/meropriyatiya','ru/kontakty'],
  it:['index','azienda','servizi','eventi','contatti'],
@@ -39,12 +39,14 @@ try {
  assert(design.showSwitcher===false,'Переключатель макетов должен быть отключён');
 } catch(error) { problems.push(error.message); }
 for (const locale of locales) {
+ const ru = locale === 'ru';
+ const requiredServices = ru ? ['economics','italian-business','belarusian-business','institutional'] : ['market-research','retail'];
  for (let i=0;i<pageNames.length;i++) {
   const name=pageNames[i], file=`src/content/pages/${locale}/${name}.json`;
   assert(existsSync(file),`Нет файла: ${file}`);
   assert(existsSync(`src/pages/${routes[locale][i]}.astro`),`Нет маршрута: ${routes[locale][i]}`);
   if (!existsSync(file)) continue;
-  const data=json(file), reference=json(`src/content/pages/ru/${name}.json`);
+  const data=json(file), reference=json(`src/content/pages/${name==='home' && !ru ? 'it' : 'ru'}/${name}.json`);
   const sharedData=name==='events'?eventSharedFields(data):data;
   const sharedReference=name==='events'?eventSharedFields(reference):reference;
   assert(keys(sharedData)===keys(sharedReference),`Структура перевода расходится: ${file}`);
@@ -52,17 +54,17 @@ for (const locale of locales) {
   assert(!/Vikoma|vikoma\.by|Vikub Group|Young Platform|UniCredit|BPER|Sondrio|Planix|11:00|000-00-00|60 реализованных/i.test(JSON.stringify(data)),`Старая заглушка в ${file}`);
   if (name==='home') {
    assert(!/под ключ|chiavi in mano|turnkey|from start to finish/i.test(data.hero.titleLines.join(' ')),`${locale}: в hero осталось старое обещание`);
-   assert(data.whatWeDo.cards.length===2,`${locale}: на главной нужны 2 услуги`);
-   assert(data.why.items.length===4,`${locale}: нужны 4 преимущества`);
-   assert(data.hero.cta.page==='services' && data.hero.secondaryCta.page==='events',`${locale}: неверные кнопки первого экрана`);
-   assert(data.whatWeDo.cards.every((card)=>requiredServices.includes(card.anchor)),`${locale}: неизвестные ссылки на услуги`);
+   assert(data.whatWeDo.cards.length===requiredServices.length,`${locale}: на главной неверное число услуг`);
+   assert(data.why.items.length===(ru?6:4),`${locale}: неверное число преимуществ`);
+   assert(data.hero.cta.page===(ru?'contacts':'services') && data.hero.secondaryCta.page===(ru?'services':'events'),`${locale}: неверные кнопки первого экрана`);
+   assert(data.whatWeDo.cards.every((card,i)=>requiredServices[i]===card.anchor),`${locale}: неизвестные ссылки на услуги`);
   }
   if (name==='about') assert(data.team.people.length===3,`${locale}: в ТЗ 3 участника команды`);
   if (name==='events') {
    assert(Boolean(data.registration.unavailable),`${locale}: статус регистрации пуст`);
    for (const issue of eventContentIssues(data)) problems.push(`${locale}: ${issue}`);
   }
-  if (name==='services') assert(data.howWeWork.steps.length===5,`${locale}: нужны 5 шагов`);
+  if (name==='services') assert(data.howWeWork.steps.length===(ru?6:5),`${locale}: неверное число шагов`);
  }
  const settings=json(`src/content/settings/${locale}.json`);
  assert(settings.company.name==='VIKUB',`${locale}: неправильное название компании`);
@@ -94,7 +96,7 @@ for (const locale of locales) {
  }
  const files=readdirSync(`src/content/services/${locale}`).filter(f=>f.endsWith('.md')).sort();
  const active=files.filter(file=>!/^archived:\s*true\s*$/m.test(readFileSync(`src/content/services/${locale}/${file}`,'utf8')));
- assert(active.length===2,`${locale}: нужны ровно 2 активные услуги`);
+ assert(active.length===requiredServices.length,`${locale}: неверное число активных услуг`);
  const anchors=active.map(file=>readFileSync(`src/content/services/${locale}/${file}`,'utf8').match(/^anchor:\s*(.+)$/m)?.[1]?.trim());
  assert(anchors.join('|')===requiredServices.join('|'),`${locale}: нарушены порядок или якоря услуг`);
 }
@@ -102,7 +104,7 @@ if (problems.length) {
  console.error('Ошибки сайта:\n'+problems.map(p=>`  • ${p}`).join('\n'));
  process.exit(1);
 }
-console.log(`✓ Структура сайта: ${pageNames.length * locales.length} языковых страниц, 6 активных услуг, ссылки и настройки согласованы.`);
+console.log(`✓ Структура сайта: ${pageNames.length * locales.length + 1} языковых страниц, 8 активных услуг, ссылки и настройки согласованы.`);
 if (missing.length) {
  const text=[...new Set(missing)].map(p=>`  · ${p}`).join('\n');
  if (process.argv.includes('--launch')) { console.error('Перед публичным запуском заполните:\n'+text);process.exit(1); }

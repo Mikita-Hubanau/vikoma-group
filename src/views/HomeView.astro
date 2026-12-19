@@ -19,10 +19,16 @@ const { data: page } = await getPage('homePage', locale);
 <BaseLayout {...page.seo} locale={locale} page="home">
  <Hero locale={locale} {...page.hero} />
  <section class="section home-about"><div class="container about-summary"><div><SectionHead title={page.about.title} /><a class="arrow-link" href={href(page.about.cta.page,locale)}>{page.about.cta.label}<ArrowRight /></a></div><div class="about-summary__text">{page.about.paragraphs.map((paragraph) => <p>{paragraph}</p>)}</div></div></section>
- <ContactBlock locale={locale} />
+ {locale !== 'ru' && <ContactBlock locale={locale} />}
  <WhatWeDo locale={locale} {...page.whatWeDo} />
+ {'items' in page.belarus && (
+   <section class="section section--paper2 home-audience"><div class="container">
+     <FeatureGrid {...page.belarus} />
+     <a class="arrow-link" href={href('contacts',locale) + '#contact-form'}>{page.belarus.label}<ArrowRight /></a>
+   </div></section>
+ )}
  <section class="section home-why"><div class="container"><FeatureGrid {...page.why} /></div></section>
- <section class="section section--paper2 home-belarus"><div class="container belarus-summary"><Icon name="globe" size={38} /><div><h2>{page.belarus.title}</h2><p>{page.belarus.text}</p><a class="arrow-link" href={href('contacts',locale)}>{page.belarus.label}<ArrowRight /></a></div></div></section>
+ {'text' in page.belarus && <section class="section section--paper2 home-belarus"><div class="container belarus-summary"><Icon name="globe" size={38} /><div><h2>{page.belarus.title}</h2><p>{page.belarus.text}</p><a class="arrow-link" href={href('contacts',locale)}>{page.belarus.label}<ArrowRight /></a></div></div></section>}
  <EventTeaser locale={locale} />
  <section class="section section--tight home-partners"><div class="container"><SectionHead {...page.partners} /><PartnerGrid locale={locale} /></div></section>
  <ContactBlock locale={locale} />

@@ -56,6 +56,7 @@ export const ui: Record<Locale, Dictionary> = {
     nav: {
       home: 'Главная',
       services: 'Услуги',
+      italy: 'Бизнес в Италии',
       industries: 'Отрасли',
       events: 'Мероприятия',
       about: 'О нас',
@@ -99,6 +100,7 @@ export const ui: Record<Locale, Dictionary> = {
     nav: {
       home: 'Home',
       services: 'Servizi',
+      italy: 'Business in Italia',
       industries: 'Settori',
       events: 'Eventi',
       about: 'Chi siamo',
@@ -142,6 +144,7 @@ export const ui: Record<Locale, Dictionary> = {
     nav: {
       home: 'Home',
       services: 'Services',
+      italy: 'Business in Italy',
       industries: 'Industries',
       events: 'Events',
       about: 'About us',

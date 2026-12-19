@@ -5,7 +5,7 @@ anchor: retail
 icon: store
 partner: «СДЕЛКИ В ПЛЮС» (контакты с более чем 20 торговыми сетями и 60 оптовыми покупателями)
 partnerId: retail
-archived: false
+archived: true
 items:
 - Находим оптовых покупателей и торговые сети.
 - Сопровождаем сделки на всех этапах.

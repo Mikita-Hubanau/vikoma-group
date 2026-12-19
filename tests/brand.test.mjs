@@ -7,7 +7,7 @@ const locales=['it','en','ru'];
 const expectedHeadings={
  it:'L’ingresso delle imprese italiane nei mercati della Bielorussia, della Russia e degli altri Paesi dell’UEE',
  en:'Helping Italian businesses enter markets in Belarus, Russia and other EAEU countries',
- ru:'Выход итальянского бизнеса на рынки Беларуси, России и других стран ЕАЭС',
+ ru:'Международное развитие бизнеса, инвестиции и финансирование',
 };
 for(const locale of locales){
  test(`${locale}: simplified hero and contact CTA`,()=>{
@@ -26,13 +26,13 @@ for(const locale of locales){
   assert.ok(s.offices.every(o=>o.city && o.note && !o.address));
   assert.doesNotMatch(JSON.stringify(s),/Gozzi|61032/);
   if(locale==='ru'){
-   assert.equal(s.partners[0].description,'Государственное агентство по привлечению инвестиций в Беларусь. VIKUB является его официальным представителем в Италии.');
-   assert.equal(s.partners[1].description,'Партнёр VIKUB по выводу производителей в торговые сети Беларуси и России. Работает с розничными сетями и оптовыми каналами, сопровождает переговоры, заключение контрактов и взаимодействие после продажи.');
+   assert.equal(s.partners[0].description,'Национальное агентство инвестиций и приватизации Республики Беларусь. VIKUB является официальным представителем агентства в Италии и содействует развитию инвестиционных и деловых контактов.');
+   assert.equal(s.partners[1].description,'Партнёр VIKUB по развитию коммерческих проектов и взаимодействию с розничными сетями и оптовыми каналами продаж в Беларуси и России в рамках согласованных направлений сотрудничества.');
   }
  });
  test(`${locale}: shortened team and generic expert network`,()=>{
   const a=json(`src/content/pages/${locale}/about.json`);
-  assert.equal(a.team.people.length,3);assert.match(a.team.people[0].about,/30/);
+  assert.equal(a.team.people.length,3);assert.match(a.team.people[0].about,locale==='ru'?/Более 25 лет/:/30/);
   assert.deepEqual(a.experts.people,[]);assert.ok(a.experts.text.length>100);
   assert.equal(a.status.items.length,4);assert.equal(a.status.retail,'');
   assert.doesNotMatch(JSON.stringify(a),/Planix|клиентскую базу|client base/);
@@ -70,7 +70,7 @@ test('contacts render country-level details, not office cities, notes or address
  assert.match(view,/tel:\$\{CONTACT_DETAILS\.italy\.tel\}/);
  assert.match(view,/tel:\$\{CONTACT_DETAILS\.belarus\.tel\}/);
  assert.match(view,/mailto:\$\{CONTACT_DETAILS\.email\}/);
- assert.doesNotMatch(view,/settings\.offices|office\.(?:city|note|title|address|person)\b|<address\b/);
+ assert.doesNotMatch(view,/settings\.offices(?!\[\d\]\.person)|office\.(?:city|note|title|address|person)\b|<address\b/);
  const form=text('src/components/ContactForm.astro');
  for(const field of ['name','email','phone','company','service','message','consent']) assert.match(form,new RegExp(`name="${field}"`));
  assert.match(form,/configured/);assert.match(form,/disabled=\{!configured\}/);

@@ -54,6 +54,7 @@ const configured = Boolean(contactFormEndpoint);
             <option value="" disabled selected>{t.servicePlaceholder}</option>
             {t.services.map((service) => <option value={service}>{service}</option>)}
           </select>
+          {locale === 'ru' && <small id="topic-detail" aria-hidden="true" hidden></small>}
         </div>
         <div class="form-field form-field--full">
           <label for="contact-message">{t.message} <span aria-hidden="true">*</span></label>
@@ -75,6 +76,26 @@ const configured = Boolean(contactFormEndpoint);
   </form>
   <p class="contact-response-note">{t.responseNote}</p>
 </div>
+ {locale === 'ru' && <script is:inline>
+  {
+    const field = document.getElementById('contact-service');
+    const detail = document.getElementById('topic-detail');
+    if (field && detail) {
+      if (new URLSearchParams(location.search).get('topic') === 'italy' && !field.value) {
+        field.value = 'Развитие бизнеса в Италии';
+      }
+      // Native selects truncate long topic labels on phones.
+      const showTopic = () => {
+        detail.textContent = field.value;
+        detail.hidden = !field.value || field.value.length < 30 || field.clientWidth > 640;
+      };
+      field.addEventListener('change', showTopic);
+      field.form.addEventListener('reset', () => requestAnimationFrame(showTopic));
+      new ResizeObserver(showTopic).observe(field);
+      showTopic();
+    }
+  }
+ </script>}
 <script is:inline type="module" src={asset('/scripts/contact-form.js')}></script>
 <style>
   .contact-response-note { margin-top:1.5rem; font-size:var(--text-sm); color:var(--muted); }

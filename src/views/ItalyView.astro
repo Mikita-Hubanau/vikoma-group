@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import ContactBlock from '../components/ContactBlock.astro';
+import Icon from '../components/Icon.astro';
+import page from '../content/pages/ru/italy.json';
+interface Props { locale: 'ru' }
+const { locale } = Astro.props;
+---
+<BaseLayout {...page.seo} locale={locale} page="italy">
+  <PageHeader title={page.title} lead={page.lead} />
+  <section class="section"><div class="container">
+    <ol class="service-cards">
+      {page.blocks.map((block, i) => <li class="service-card">
+        <div class="service-card__top"><Icon name={block.icon} size={32} /><span aria-hidden="true">{String(i+1).padStart(2,'0')}</span></div>
+        <h2>{block.title}</h2>
+        <ul class="dash-list">{block.items.map(text => <li>{text}</li>)}</ul>
+      </li>)}
+    </ol>
+  </div></section>
+  <ContactBlock locale={locale} contact={page.contact} />
+</BaseLayout>
+<style>
+  .service-cards { display:grid; list-style:none; margin:0; padding:0; }
+  .service-card h2 { font-size:var(--text-xl); margin-bottom:1.5rem; }
+</style>

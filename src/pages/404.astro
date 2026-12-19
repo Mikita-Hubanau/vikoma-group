@@ -47,7 +47,7 @@ const t = useUI(locale);
       <nav class="notfound__nav" aria-label={t.primaryNavigation}>
         <a class="btn btn--primary" href={href('home', locale)}>{t.nav.home}</a>
         {
-          navOrder.filter((key) => key !== 'home').map((key) => (
+          navOrder(locale).filter((key) => key !== 'home').map((key) => (
             <a class="btn btn--ghost" href={href(key, locale)}>
               {t.nav[key]}
             </a>
