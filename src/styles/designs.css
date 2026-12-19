@@ -380,3 +380,6 @@ html#vikub-site[lang=ru] :is(h1,h2,h3,.btn) { overflow-wrap: anywhere; hyphens: 
 @media (max-width: 22rem) {
   html#vikub-site[lang=ru] .nav__list { grid-template-columns: repeat(2,auto); }
 }
+@media (min-width: 66rem) {
+  html#vikub-site[lang=ru] .event-facts { grid-template-columns: 1.1fr .85fr .7fr 1.4fr; }
+}

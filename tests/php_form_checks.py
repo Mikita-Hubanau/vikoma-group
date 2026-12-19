@@ -20,7 +20,7 @@ class PHPFormChecks(unittest.TestCase):
   self.endpoint=self.root/'contact.php';self.endpoint.write_text(source, encoding='utf-8')
  def tearDown(self):self.tmp.cleanup()
  def valid(self,lang='ru'):
-  topic=json.loads((R/f'src/content/pages/{lang}/contacts.json').read_text(encoding='utf-8'))['form']['services'][6]
+  topic=json.loads((R/f'src/content/pages/{lang}/contacts.json').read_text(encoding='utf-8'))['form']['services'][0]
   return dict(form_type='contact_enquiry',language=lang,name='Mario Rossi',email='mario@example.test',phone='+39 328 2303160',company='  Example Srl  ',service=topic,message='Business request',consent='yes')
  def run_endpoint(self,data):
   encoded=base64.b64encode(json.dumps(data,ensure_ascii=False).encode()).decode()
@@ -38,10 +38,15 @@ class PHPFormChecks(unittest.TestCase):
     logs='\n'.join(p.read_text(encoding='utf-8') for p in self.storage.glob('*.jsonl'))
     self.assertIn('Example Srl',logs);self.assertIn(data['service'],logs)
  def test_all_new_contact_fields_are_mandatory(self):
-  for name in ['name','email','phone','company','service','message','consent']:
+  for name in ['name','email','service','message','consent']:
    with self.subTest(field=name):
     data=self.valid();data[name]='   ';status,result=self.run_endpoint(data)
     self.assertEqual(status,422);self.assertFalse(result['ok'])
+ def test_ru_optional_fields(self):
+  for lang in ['ru','it','en']:
+   data=self.valid(lang)
+   del data['phone'],data['company']
+   self.assertEqual(self.run_endpoint(data)[0],200 if lang=='ru' else 422)
  def test_invalid_phones_rejected(self):
   for phone in ['abcdefghi','123456','1234567890123456','39+3282303160']:
    data=self.valid();data['phone']=phone;self.assertEqual(self.run_endpoint(data)[0],422)

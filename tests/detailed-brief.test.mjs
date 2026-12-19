@@ -8,7 +8,7 @@ for (const locale of ['ru','it','en']) {
  const page=name=>json(`src/content/pages/${locale}/${name}.json`);
  test(`${locale}: the brief's section counts and shared call to action`,()=>{
   const home=page('home'),services=page('services'),about=page('about'),events=page('events');
-  assert.equal(home.about.paragraphs.length,locale==='ru'?6:3);
+  assert.equal(home.about.paragraphs.length,locale==='ru'?5:3);
   assert.equal(home.whatWeDo.cards.length,locale==='ru'?4:2);
   assert.ok(home.whatWeDo.cards.every(c=>c.icon && (locale==='ru'?c.anchor:c.items.length===3&&c.partnerId)));
   assert.equal(home.why.items.length,locale==='ru'?6:4);
@@ -41,12 +41,12 @@ for (const locale of ['ru','it','en']) {
 test('exact Russian copy for revised headings and contacts',()=>{
  const home=json('src/content/pages/ru/home.json');
  assert.equal(home.hero.titleLines.join(' '),'Международное развитие бизнеса, инвестиции и финансирование');
- assert.equal(home.hero.lead,'VIKUB — независимая итальянская предпринимательская и консалтинговая структура, объединяющая деловые возможности Италии, Беларуси и других международных рынков.\n\nПомогаем предприятиям находить партнёров, осваивать новые рынки, развивать коммерческие и инвестиционные проекты, оценивать их экономическую целесообразность и возможности финансирования.\n\nОт идеи — к экономически обоснованному решению.');
+ assert.equal(home.hero.lead,"Италия — Беларусь — Евразия. От деловых возможностей к конкретным проектам.\n\nVIKUB — независимая итальянская предпринимательская и консалтинговая структура.\n\nПомогаем предприятиям осваивать новые рынки, находить коммерческих и производственных партнёров, развивать инвестиционные инициативы и готовить экономически обоснованные проекты для финансирования.\n\nОбъединяем профессиональный опыт, практическое знание рынков и международные деловые связи.");
  const form=json('src/content/pages/ru/contacts.json').form;
  assert.equal(form.title,'Расскажите о вашей бизнес-задаче');
- assert.equal(form.service,'Чем мы можем помочь?');
- assert.equal(form.services[6],'Продажи через торговые сети');
- assert.equal(form.responseNote,'Обычно мы отвечаем в течение 24 часов.');
+ assert.equal(form.service,'Тема обращения');
+ assert.equal(form.services[6],'Другое');
+ assert.equal(form.responseNote,'Мы рассмотрим ваше обращение и свяжемся с вами в ближайшее рабочее время.');
 });
 test('home CTA appears immediately after Who and at the bottom',()=>{
  const source=read('src/views/HomeView.astro');

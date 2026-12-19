@@ -173,7 +173,7 @@ export async function checkFullBuild(directory = 'dist', log = console.log) {
         for (const topic of page.program) expectText(topic);
       }
       expectClass('event-free', locale === 'ru' ? 0 : 2);
-      expectText(page.durationValue);
+      if (locale !== 'ru') expectText(page.durationValue);
       expectText('10:00');
       expectClass('page-header--compact', 1);
     }
