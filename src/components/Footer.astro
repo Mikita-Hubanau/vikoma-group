@@ -18,7 +18,7 @@ const { googleAnalyticsId } = getIntegrations();
  <div class="container">
   <div class="site-footer__grid">
    <div class="site-footer__identity"><a class="site-footer__brand" href={href('home', locale)} aria-label={`VIKUB — ${t.nav.home}`}><img src={asset('/brand/vikub-on-dark.svg')} alt="VIKUB" width="1705" height="374" loading="lazy" decoding="async" /></a><p class="site-footer__tagline" lang="en">{settings.company.tagline}</p></div>
-   <nav aria-label={t.sections}><h2 class="site-footer__heading">{t.sections}</h2><ul class="site-footer__list">{navOrder.map((key) => <li><a href={href(key, locale)}>{t.nav[key]}</a></li>)}</ul></nav>
+   <nav aria-label={t.sections}><h2 class="site-footer__heading">{t.sections}</h2><ul class="site-footer__list">{navOrder(locale).map((key) => <li><a href={href(key, locale)}>{t.nav[key]}</a></li>)}</ul></nav>
    <div class="site-footer__reach"><h2 class="site-footer__heading">{t.nav.contacts}</h2><div class="site-footer__contacts">
      <span>{t.email}</span>{email ? <a href={`mailto:${email}`}>{email}</a> : <span class="site-footer__pending">{t.unavailable}</span>}
      <span>{t.phone}</span>{phones.length ? phones.map((p) => <a href={`tel:${p.tel}`}>{p.display}<small> · {p.label}</small></a>) : <span class="site-footer__pending">{t.unavailable}</span>}

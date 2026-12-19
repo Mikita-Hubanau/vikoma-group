@@ -284,7 +284,7 @@ collections:
           widget: string
         - name: page
           label: Страница
-          i18n: duplicate
+          i18n: true
           widget: select
           options: &id001
           - home
@@ -303,7 +303,7 @@ collections:
           widget: string
         - name: page
           label: Страница
-          i18n: duplicate
+          i18n: true
           widget: select
           options: *id001
       - name: map
@@ -345,7 +345,7 @@ collections:
         fields:
         - name: icon
           label: Иконка
-          i18n: duplicate
+          i18n: true
           widget: select
           options: *id002
         - name: title
@@ -358,9 +358,10 @@ collections:
           widget: text
         - name: anchor
           label: Якорь на странице услуг
-          i18n: duplicate
+          i18n: true
           widget: string
         - name: items
+          required: false
           label: Что мы делаем
           widget: list
           i18n: true
@@ -370,19 +371,21 @@ collections:
             widget: text
             i18n: true
         - name: partnerId
+          required: false
           label: Партнёр
           widget: select
-          i18n: duplicate
+          i18n: true
           options:
           - naip
           - retail
         - name: partnerLabel
+          required: false
           label: Подпись партнёра
           widget: string
           i18n: true
         summary: '{{fields.title}}'
         min: 2
-        max: 2
+        max: 4
         allow_add: false
       - name: itemsLabel
         label: Подпись списка
@@ -508,7 +511,7 @@ collections:
         widget: list
         i18n: true
         min: 4
-        max: 4
+        max: 6
         fields:
         - name: icon
           label: Иконка
@@ -531,7 +534,7 @@ collections:
           widget: text
           i18n: true
     - name: belarus
-      label: Для белорусских компаний
+      label: Аудитория
       widget: object
       i18n: true
       fields:
@@ -540,9 +543,38 @@ collections:
         widget: string
         i18n: true
       - name: text
+        required: false
         label: Текст
         widget: text
         i18n: true
+      - name: items
+        required: false
+        label: Карточки
+        widget: list
+        i18n: true
+        min: 4
+        max: 4
+        fields:
+        - name: icon
+          label: Иконка
+          widget: select
+          i18n: true
+          options:
+          - globe
+          - network
+          - building
+          - chart
+          - store
+          - scales
+          - check
+        - name: title
+          label: Заголовок
+          widget: string
+          i18n: true
+        - name: text
+          label: Текст
+          widget: text
+          i18n: true
       - name: label
         label: Кнопка
         widget: string
@@ -729,6 +761,7 @@ collections:
       collapsed: true
     - name: subtitle
       label: Подзаголовок под шапкой
+      required: false
       widget: text
       i18n: true
   - name: services
@@ -793,7 +826,7 @@ collections:
           widget: text
         summary: '{{fields.title}}'
         min: 5
-        max: 5
+        max: 6
         allow_add: false
     - name: expertSupport
       label: Экспертная поддержка
@@ -1467,7 +1500,7 @@ collections:
   - name: archived
     label: Архив — не показывать на сайте
     widget: boolean
-    i18n: duplicate
+    i18n: true
     default: false
   - name: partnerId
     label: Партнёр (для активных услуг)

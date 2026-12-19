@@ -32,7 +32,7 @@ const t = useUI(locale);
             <a
               class="lang__item"
               href={href(page, code)}
-              hreflang={code}
+              hreflang={page === 'italy' && code !== 'ru' ? undefined : code}
               lang={code}
               title={localeFullName[code]}
               aria-current={code === locale ? 'true' : undefined}

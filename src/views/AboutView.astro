@@ -1,4 +1,6 @@
 ---
+import extra from '../data/about-ru.json';
+import Icon from '../components/Icon.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import ContactBlock from '../components/ContactBlock.astro';
@@ -14,14 +16,30 @@ const { data: page } = await getPage('aboutPage',locale);
 ---
 <BaseLayout {...page.seo} locale={locale} page="about">
  <PageHeader title={page.title} lead={page.lead} />
- <section class="section section--tight about-intro"><div class="container"><p class="about-subtitle">{page.subtitle}</p></div></section>
+ {page.subtitle && <section class="section section--tight about-intro"><div class="container"><p class="about-subtitle">{page.subtitle}</p></div></section>}
  <section class="section section--tight"><div class="container mission"><h2>{page.mission.title}</h2><p>{page.mission.text}</p></div></section>
- <section class="section section--paper2"><div class="container"><h2 class="block-heading">{page.team.title}</h2><ul class="team">{page.team.people.map((person) => <li class="person"><div class="person__identity">{person.photo && findImage(person.photo) ? <div class="person__photo"><Photo src={person.photo} alt={person.name} widths={[200,400]} sizes="200px" /></div> : <div class="person__initials" aria-hidden="true">{person.initials}</div>}<div><h3>{person.name}</h3><p class="person__role">{person.role}</p></div></div><p class="person__about">{person.about}</p></li>)}</ul></div></section>
+ <section class="section section--paper2"><div class="container"><h2 class="block-heading">{page.team.title}</h2><ul class="team">{page.team.people.map((person,i) => <li class="person"><div class="person__identity">{person.photo && findImage(person.photo) ? <div class="person__photo"><Photo src={person.photo} alt={person.name} widths={[200,400]} sizes="200px" /></div> : <div class="person__initials" aria-hidden="true">{person.initials}</div>}<div><h3>{person.name}</h3><p class="person__role">{person.role}</p></div></div><p class="person__about">{person.about}</p>
+   {locale === 'ru' && extra.profiles[i] && (
+     <details class="profile">
+       <summary>Полный профиль</summary>
+       <p><strong>{extra.profiles[i].name}</strong></p>
+       {extra.profiles[i].paragraphs.map(text => <p>{text}</p>)}
+     </details>
+   )}
+   {locale === 'ru' && i === 0 && <a class="arrow-link" href="https://www.linkedin.com/in/marioubaldi/" target="_blank" rel="noopener noreferrer"><Icon name="linkedin" size={18} />LinkedIn</a>}
+ </li>)}</ul></div></section>
+ {locale === 'ru' && <section class="section"><div class="container mission">
+   <div><p class="eyebrow">Наша философия</p><h2>{extra.philosophy.title}</h2></div>
+   <div class="prose">{extra.philosophy.paragraphs.map(text => <p>{text}</p>)}</div>
+ </div></section>}
  <section class="section expert-network"><div class="container expert-network__inner"><div><p class="eyebrow">{page.experts.eyebrow}</p><h2>{page.experts.title}</h2></div><p class="expert-network__text">{page.experts.text}</p></div></section>
  <section class="section section--paper2"><div class="container"><SectionHead {...page.partners} /><PartnerGrid locale={locale} /></div></section>
  <ContactBlock locale={locale} />
 </BaseLayout>
 <style>
+ .profile { margin-block:1.25rem; font-size:var(--text-sm); }
+ .profile summary { cursor:pointer; color:var(--accent); font-weight:500; }
+ .profile p { margin-top:1rem; }
  .about-subtitle { font-family:var(--font-serif); font-size:var(--text-xl); max-width:58rem; color:var(--ink); }
  .mission,.expert-network__inner { display:grid; gap:2rem; }
  .mission p { font-size:var(--text-md); max-width:50rem; }

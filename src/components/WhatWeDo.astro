@@ -1,10 +1,11 @@
 ---
 import SectionHead from './SectionHead.astro';
 import Icon from './Icon.astro';
+import ArrowRight from './ArrowRight.astro';
 import PartnerLink from './PartnerLink.astro';
 import type { Locale } from '../i18n/config';
 import { href } from '../lib/url';
-interface Props { locale: Locale; eyebrow: string; title: string; itemsLabel: string; cards: { icon: string; title: string; text: string; anchor: string; items: string[]; partnerId: 'naip'|'retail'; partnerLabel: string }[]; }
+interface Props { locale: Locale; eyebrow: string; title: string; itemsLabel: string; cards: { icon: string; title: string; text: string; anchor: string; items?: string[]; partnerId?: 'naip'|'retail'; partnerLabel?: string }[]; }
 const { locale, eyebrow, title, itemsLabel, cards } = Astro.props;
 ---
 <section class="section home-services">
@@ -13,8 +14,10 @@ const { locale, eyebrow, title, itemsLabel, cards } = Astro.props;
     <div class="service-card__top"><Icon name={card.icon} size={32} /><span aria-hidden="true">{String(i+1).padStart(2,'0')}</span></div>
     <h3><a href={`${href('services', locale)}#${card.anchor}`}>{card.title}</a></h3>
     <p>{card.text}</p>
+    {card.items && card.partnerId ? <>
     <div class="service-card__details"><p class="service-card__label">{itemsLabel}</p><ul class="dash-list">{card.items.map((item) => <li>{item}</li>)}</ul></div>
-    <div class="service-card__partner"><PartnerLink locale={locale} id={card.partnerId} label={card.partnerLabel} /></div>
+    <div class="service-card__partner"><PartnerLink locale={locale} id={card.partnerId} label={card.partnerLabel ?? ''} /></div>
+    </> : <div class="service-card__partner"><a class="arrow-link" href={href('services',locale) + '#' + card.anchor} aria-label={itemsLabel + ' — ' + card.title}>{itemsLabel}<ArrowRight /></a></div>}
   </li>)}</ul>
  </div>
 </section>

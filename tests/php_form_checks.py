@@ -47,13 +47,15 @@ class PHPFormChecks(unittest.TestCase):
    data=self.valid();data['phone']=phone;self.assertEqual(self.run_endpoint(data)[0],422)
  def test_topic_must_match_the_localized_dropdown(self):
   data=self.valid();data['service']='unsupported';self.assertEqual(self.run_endpoint(data)[0],422)
- def test_all_24_dropdown_options_are_accepted(self):
+ def test_all_dropdown_options_are_accepted_and_mailed(self):
   # Reset counters to keep this check focused on the available options.
   for lang in ['it','en','ru']:
    topics=json.loads((R/f'src/content/pages/{lang}/contacts.json').read_text(encoding='utf-8'))['form']['services']
    for topic in topics:
     for p in (self.storage/'ratelimit').glob('*.json'):p.unlink()
     data=self.valid(lang);data['service']=topic;self.assertEqual(self.run_endpoint(data)[0],200,topic)
+    mail=json.loads((self.storage/'captured-mail.json').read_text(encoding='utf-8'))
+    self.assertIn(topic,mail['body'])
  def test_older_open_pages_can_still_send_contact_topics(self):
   previous_topics = [
    ('it', 'Ingresso nel mercato russo / UEE'),
