@@ -9,22 +9,13 @@ const form = read('../src/components/ContactForm.astro');
 const requiredNames = ['name', 'email', 'phone', 'company', 'service', 'message', 'consent'];
 
 const russianServices = [
-  "Поиск коммерческих партнёров",
-  "Международное развитие бренда",
-  "Поиск производителей в Италии",
-  "Контрактное производство в Беларуси",
-  "Контрактное производство в Италии",
-  "Модернизация производства и поиск оборудования",
-  "Продажи через торговые сети",
-  "Исследование рынка",
-  "Финансирование и государственная поддержка",
-  "Подготовка экономически обоснованного проекта для финансирования",
-  "Инвестиционные возможности",
-  "Развитие бизнеса в Италии",
-  "Технологическое сотрудничество",
-  "Выставки и деловые миссии",
-  "Выход на евразийский рынок, логистика и сертификация",
-  "Другой вопрос"
+  "Экономическая экспертиза и финансирование",
+  "Международное развитие итальянского бизнеса",
+  "Международное развитие белорусского бизнеса",
+  "Международные деловые и институциональные связи",
+  "Бизнес в Италии",
+  "Инвестиционное сотрудничество",
+  "Другое"
 ];
 
 test('contacts: exact approved phone numbers, normalized tel targets and email', () => {
@@ -45,10 +36,10 @@ test('contacts: exact Russian heading, project paragraphs and button text', () =
   assert.equal(copy.form.lead, 'Опишите вашу идею, коммерческую потребность или инвестиционную инициативу. Мы рассмотрим ваше обращение и предложим подходящий формат дальнейшего сотрудничества.');
   assert.equal(copy.form.followUp, '');
   assert.equal(copy.form.submit, 'Отправить запрос');
-  assert.equal(copy.form.service, 'Чем мы можем помочь?');
+  assert.equal(copy.form.service, 'Тема обращения');
 });
 
-test('contacts: the sixteen Russian request topics match the brief and its ordering', () => {
+test('contacts: the seven Russian request topics match the brief and its ordering', () => {
   assert.deepEqual(getContactsCopy('ru').form.services, russianServices);
 });
 
@@ -64,8 +55,8 @@ test('contacts: each existing language has a complete matching copy structure', 
     for (const [name, value] of Object.entries(copy.form)) {
       if (!['services','followUp'].includes(name)) assert.ok(typeof value === 'string' && value.trim(), `${locale}.${name}`);
     }
-    assert.equal(copy.form.services.length, locale === 'ru' ? 16 : 8);
-    assert.equal(new Set(copy.form.services).size, locale === 'ru' ? 16 : 8);
+    assert.equal(copy.form.services.length, locale === 'ru' ? 7 : 8);
+    assert.equal(new Set(copy.form.services).size, locale === 'ru' ? 7 : 8);
     assert.ok(copy.form.services.every((item) => typeof item === 'string' && item.trim()));
   }
 });
@@ -103,14 +94,15 @@ test('contacts: no old lead, city/office rendering or Belarus-specific section i
   assert.match(view, /mailto:\$\{CONTACT_DETAILS\.email\}/);
 });
 
-test('contacts: all seven user inputs, including company, phone, topic and consent, are required', () => {
+test('contacts: only phone and company can be optional in Russian', () => {
   const controls = [...form.matchAll(/<(input|select|textarea)\b[^>]*>/g)].map((match) => match[0]);
   const required = controls.filter((tag) => /\brequired(?:\s|\/?>)/.test(tag));
-  assert.equal(required.length, 7);
+  assert.equal(required.length, 5);
   for (const name of requiredNames) {
     const tag = controls.find((item) => item.includes(`name="${name}"`));
     assert.ok(tag, `Missing field ${name}`);
-    assert.match(tag, /\brequired(?:\s|\/?>)/, `${name} must be required`);
+    if (name === "phone" || name === "company") assert.ok(tag.includes("required={locale !== 'ru'}"));
+    else assert.match(tag, /\brequired(?:\s|\/?>)/, `${name} must be required`);
   }
 });
 

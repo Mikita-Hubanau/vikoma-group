@@ -59,7 +59,7 @@ const agenda = page.agenda;
   <div><dt>{page.timeLabel}</dt><dd>{eventTime(locale)}<small>{page.timeNote}</small></dd></div>
   <div><dt>{page.formatLabel}</dt><dd>{page.formatValue}</dd></div>
   <div><dt>{page.languageLabel}</dt><dd>{page.languageValue}<small>{page.languageNote}</small></dd></div>
-  <div><dt>{page.durationLabel}</dt><dd>{page.durationValue}</dd></div>
+   {locale !== 'ru' && <div><dt>{page.durationLabel}</dt><dd>{page.durationValue}</dd></div>}
  </dl></div></section>
  {/* The supplied repository has no audience copy. Preserve it verbatim if supplied
      through the CMS; do not invent audience statements to fill an empty section. */}

@@ -46,7 +46,7 @@ for await (const file of htmlFiles(resolve(process.argv[2] || 'dist'))) {
   const controls = [...form.matchAll(/<(input|select|textarea)\b([^>]*)>/gi)]
     .map((match) => ({ tag: match[1].toLowerCase(), ...attrs(match[2]) }));
   const required = controls.filter((control) => Object.hasOwn(control, 'required'));
-  assert.deepEqual(required.map((control) => control.name), requiredNames, `Required fields/order: ${file}`);
+  assert.deepEqual(required.map((control) => control.name), locale === 'ru' ? requiredNames.filter(n => !['phone','company'].includes(n)) : requiredNames, `Required fields/order: ${file}`);
   assert.equal(controls.find((control) => control.name === 'email').type, 'email');
   assert.equal(controls.find((control) => control.name === 'phone').type, 'tel');
   const consent = controls.find((control) => control.name === 'consent');

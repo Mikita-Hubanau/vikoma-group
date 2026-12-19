@@ -41,12 +41,12 @@ const configured = Boolean(contactFormEndpoint);
           <input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="254" />
         </div>
         <div class="form-field">
-          <label for="contact-phone">{t.phone} <span aria-hidden="true">*</span></label>
-          <input id="contact-phone" name="phone" type="tel" autocomplete="tel" required minlength="7" maxlength="40" pattern="\+?[0-9\s\(\)\.\-]{7,40}" />
+          <label for="contact-phone">{t.phone } {locale !== 'ru' && <span aria-hidden="true">*</span>}</label>
+          <input id="contact-phone" name="phone" type="tel" autocomplete="tel" required={locale !== 'ru'} minlength="7" maxlength="40" pattern="\+?[0-9\s\(\)\.\-]{7,40}" />
         </div>
         <div class="form-field">
-          <label for="contact-company">{t.company} <span aria-hidden="true">*</span></label>
-          <input id="contact-company" name="company" type="text" autocomplete="organization" required maxlength="200" />
+          <label for="contact-company">{t.company } {locale !== 'ru' && <span aria-hidden="true">*</span>}</label>
+          <input id="contact-company" name="company" type="text" autocomplete="organization" required={locale !== 'ru'} maxlength="200" />
         </div>
         <div class="form-field form-field--full">
           <label for="contact-service">{t.service} <span aria-hidden="true">*</span></label>
@@ -82,7 +82,7 @@ const configured = Boolean(contactFormEndpoint);
     const detail = document.getElementById('topic-detail');
     if (field && detail) {
       if (new URLSearchParams(location.search).get('topic') === 'italy' && !field.value) {
-        field.value = 'Развитие бизнеса в Италии';
+        field.value = 'Бизнес в Италии';
       }
       // Native selects truncate long topic labels on phones.
       const showTopic = () => {

@@ -13,7 +13,7 @@ export function validateContactControls(form) {
   for (const name of ['name','company','message','phone']) {
     const control = form.elements.namedItem(name);
     if (!control || typeof control.setCustomValidity !== 'function') continue;
-    const okay = name === 'phone' ? isPhone(control.value) : hasText(control.value);
+    const okay = (control.required === false && !hasText(control.value)) || (name === 'phone' ? isPhone(control.value) : hasText(control.value));
     control.setCustomValidity(okay ? '' : message);
     valid = valid && okay;
   }

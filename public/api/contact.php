@@ -93,6 +93,13 @@ const CONTACT_TOPICS = [
         'Other',
     ],
     'ru' => [
+        'Экономическая экспертиза и финансирование',
+        'Международное развитие итальянского бизнеса',
+        'Международное развитие белорусского бизнеса',
+        'Международные деловые и институциональные связи',
+        'Бизнес в Италии',
+        'Инвестиционное сотрудничество',
+        'Другое',
         'Поиск коммерческих партнёров',
         'Международное развитие бренда',
         'Поиск производителей в Италии',
@@ -216,7 +223,8 @@ foreach (FIELDS[$formType] as $field => $rule) {
     $value = trim($raw);
 
     if ($value === '') {
-        if ($rule['required']) {                                           // 4.2
+        $optional = $formType === 'contact_enquiry' && $language === 'ru' && in_array($field, ['phone','company'], true);
+        if ($rule['required'] && !$optional) {                                           // 4.2
             respond(422, false, "missing field: $field", $wantsJson, $language);
         }
         $values[$field] = '';
@@ -234,7 +242,7 @@ if (!filter_var($values['email'], FILTER_VALIDATE_EMAIL)) {                // 4.
 
 if ($formType === 'contact_enquiry') {
     $digits = preg_replace('/\D/', '', $values['phone']);
-    if (!preg_match('/^\+?[0-9\s().-]+$/D', $values['phone']) || strlen($digits) < 7 || strlen($digits) > 15) {
+    if ($values['phone'] !== '' && (!preg_match('/^\+?[0-9\s().-]+$/D', $values['phone']) || strlen($digits) < 7 || strlen($digits) > 15)) {
         respond(422, false, 'invalid phone', $wantsJson, $language);
     }
     if (!in_array($values['service'], CONTACT_TOPICS[$language], true)) {

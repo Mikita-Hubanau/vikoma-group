@@ -29,7 +29,7 @@ const { data: page } = await getPage('aboutPage',locale);
    {locale === 'ru' && i === 0 && <a class="arrow-link" href="https://www.linkedin.com/in/marioubaldi/" target="_blank" rel="noopener noreferrer"><Icon name="linkedin" size={18} />LinkedIn</a>}
  </li>)}</ul></div></section>
  {locale === 'ru' && <section class="section"><div class="container mission">
-   <div><p class="eyebrow">Наша философия</p><h2>{extra.philosophy.title}</h2></div>
+   <div><h2>{extra.philosophy.title}</h2></div>
    <div class="prose">{extra.philosophy.paragraphs.map(text => <p>{text}</p>)}</div>
  </div></section>}
  <section class="section expert-network"><div class="container expert-network__inner"><div><p class="eyebrow">{page.experts.eyebrow}</p><h2>{page.experts.title}</h2></div><p class="expert-network__text">{page.experts.text}</p></div></section>

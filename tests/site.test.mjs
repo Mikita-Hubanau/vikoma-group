@@ -39,7 +39,7 @@ test('Russian Italy landing page and independent founder profiles', () => {
   assert.equal(page.blocks.length, 4);
   assert.ok(page.blocks.every(block => block.title && block.items.length === 4));
   assert.equal(page.title, 'Развитие бизнеса в Италии');
-  assert.ok(json('../src/content/pages/ru/contacts.json').form.services.includes(page.title));
+  assert.ok(json('../src/content/pages/ru/contacts.json').form.services.includes('Бизнес в Италии'));
   const { profiles } = json('../src/data/about-ru.json');
   assert.equal(profiles.length, 2);
   assert.match(profiles[0].paragraphs.join(' '), /С 1999 года/);

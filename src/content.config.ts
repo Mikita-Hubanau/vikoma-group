@@ -96,7 +96,7 @@ const contactsPage = defineCollection({
     socialTitle: z.string(), socialPending: z.string(), pendingLabel: z.string(),
     form: z.object({ title: z.string(), lead: z.string(), followUp: z.string(), responseNote: z.string(),
       name: z.string(), email: z.string(), phone: z.string(), company: z.string(), service: z.string(),
-      servicePlaceholder: z.string(), services: z.array(z.string()).refine(items => [8,16].includes(items.length)), directEmail: z.string(),
+      servicePlaceholder: z.string(), services: z.array(z.string()).refine(items => [7,8].includes(items.length)), directEmail: z.string(),
       message: z.string(), requiredNote: z.string(), consent: z.string(), privacyLink: z.string(),
       submit: z.string(), sending: z.string(), success: z.string(), error: z.string(), uncertain: z.string(),
       rateLimited: z.string(), validationError: z.string(), unavailable: z.string()
