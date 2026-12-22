@@ -50,7 +50,7 @@ const FIELDS = [
         'email'   => ['required' => true,  'max' => 254],
         'phone'   => ['required' => true,  'max' => 40],
         'company' => ['required' => true,  'max' => 200],
-        'service' => ['required' => true,  'max' => 160],
+        'service' => ['required' => true,  'max' => 256],
         'message' => ['required' => true,  'max' => 5000],
     ],
     'seminar_registration' => [
@@ -71,6 +71,15 @@ const LABELS = [
 /** Allow current dropdown labels and earlier labels from pages that may still be open. */
 const CONTACT_TOPICS = [
     'it' => [
+        'Finanziamento di un progetto in Italia',
+        'Ricerca di acquirenti e distributori',
+        'Cooperazione industriale',
+        'Macchinari e tecnologie italiane',
+        'Sviluppo del marchio sul mercato europeo',
+        'Avvio o acquisizione di un’impresa in Italia',
+        'Progetti di investimento',
+        'Missioni imprenditoriali e partnership internazionali',
+        'Richieste relative alla rappresentanza della NAIP',
         'Ingresso nel mercato bielorusso',
         'Ingresso nei mercati della Russia e degli altri Paesi dell’UEE',
         'Ingresso nel mercato russo / UEE',
@@ -82,6 +91,16 @@ const CONTACT_TOPICS = [
         'Altro',
     ],
     'en' => [
+        'Project funding in Italy',
+        'Finding buyers and distributors',
+        'Industrial cooperation',
+        'Italian equipment and technology',
+        'Brand development in the European market',
+        'Establishing or acquiring a business in Italy',
+        'Investment projects',
+        'Business missions and international partnerships',
+        'NAIP representation enquiries',
+        'Other enquiries',
         'Entering the Belarusian market',
         'Entering markets in Russia and other EAEU countries',
         'Entering the Russian / EAEU market',
@@ -93,6 +112,7 @@ const CONTACT_TOPICS = [
         'Other',
     ],
     'ru' => [
+        'Вопросы, связанные с представительством Национального агентства инвестиций и приватизации Республики Беларусь',
         'Финансирование проекта в Италии',
         'Поиск покупателей и дистрибьюторов',
         'Производственное сотрудничество',

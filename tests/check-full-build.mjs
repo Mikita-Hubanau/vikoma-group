@@ -1,7 +1,7 @@
 /**
  * Check compiled Astro HTML after the build. No additional dependencies.
  *
- * Select the 16 public routes by output path, NOT by data-page alone:
+ * Select the 18 public routes by output path, NOT by data-page alone:
  * BaseLayout also labels the noindex 404 and block-catalogue pages as "home".
  * Scanning every HTML file used to compare their headings with the home H1.
  *
@@ -14,8 +14,8 @@ import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 const routePaths = {
-  it: { home: '', about: 'azienda', services: 'servizi', events: 'eventi', contacts: 'contatti' },
-  en: { home: 'en', about: 'en/about', services: 'en/services', events: 'en/events', contacts: 'en/contacts' },
+  it: { home: '', italy: 'fare-impresa-in-italia', about: 'azienda', services: 'servizi', events: 'eventi', contacts: 'contatti' },
+  en: { home: 'en', italy: 'en/doing-business-in-italy', about: 'en/about', services: 'en/services', events: 'en/events', contacts: 'en/contacts' },
   ru: { home: 'ru', italy: 'ru/biznes-v-italii', about: 'ru/o-kompanii', services: 'ru/uslugi', events: 'ru/meropriyatiya', contacts: 'ru/kontakty' },
 };
 
@@ -96,7 +96,7 @@ export async function checkFullBuild(directory = 'dist', log = console.log) {
     ));
     const headings = [...body.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)];
     assert.equal(headings.length, 1, `${context}: expected exactly one H1`);
-    const expectedHeading = kind === 'home' ? page.hero.titleLines.join(' ') : page.title;
+    const expectedHeading = kind === 'home' ? page.hero.titleLines.join(' ') : kind === 'events' ? {ru:'Мероприятия VIKUB',it:'Eventi VIKUB',en:'VIKUB events'}[locale] : page.title;
     assert.equal(textOf(headings[0][1]), normalize(expectedHeading), `${context}: incorrect H1`);
 
     const expectClass = (name, count) => assert.equal(countClass(body, name), count, `${context}: .${name} count`);
@@ -104,19 +104,19 @@ export async function checkFullBuild(directory = 'dist', log = console.log) {
     const hasLead = !['home', 'contacts'].includes(kind);
     expectClass('page-header__lead', hasLead ? 1 : 0);
     if (hasLead) expectText(page.lead, 'page header lead');
-    expectClass('contact-block', kind === 'home' && locale !== 'ru' ? 2 : kind === 'contacts' ? 0 : 1);
+    expectClass('contact-block', kind === 'contacts' ? 0 : 1);
 
     if (kind === 'home') {
-      expectClass('service-card', locale === 'ru' ? 4 : 2);
-      expectClass('feature', locale === 'ru' ? 12 : 4);
-      expectClass(locale === 'ru' ? 'home-audience' : 'home-belarus', 1);
+      expectClass('service-card', 4);
+      expectClass('feature', 12);
+      expectClass('home-audience', 1);
       for (const paragraph of page.about.paragraphs) expectText(paragraph);
       expectClass('partner-detail', 2);
       expectText(page.hero.lead);
     }
     if (kind === 'services') {
-      expectClass('service', locale === 'ru' ? 4 : 2);
-      expectClass('step', locale === 'ru' ? 6 : 5);
+      expectClass('service', 4);
+      expectClass('step', 6);
       expectText(page.expertSupport.title);
     }
     if (kind === 'about') {
@@ -173,7 +173,7 @@ export async function checkFullBuild(directory = 'dist', log = console.log) {
         for (const topic of page.program) expectText(topic);
       }
       expectClass('event-free', locale === 'ru' ? 0 : 2);
-      if (locale !== 'ru') expectText(page.durationValue);
+      expectText(page.title);
       expectText('10:00');
       expectClass('page-header--compact', 1);
     }

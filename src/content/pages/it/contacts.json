@@ -1,19 +1,19 @@
 {
-  "title": "Contattateci",
+  "title": "Contatti",
   "lead": "",
   "form": {
-    "title": "Raccontateci del vostro progetto",
-    "lead": "Ingresso in un mercato, ricerca di partner, investimenti, acquisti in Italia. Vi contatteremo per discutere i prossimi passi. Se il progetto non rientra nelle nostre competenze, ve lo diremo con sincerità.",
-    "name": "Nome",
-    "email": "Email",
+    "title": "Parliamo delle vostre esigenze aziendali",
+    "lead": "Raccontateci della vostra impresa, del vostro progetto o dei vostri obiettivi di sviluppo internazionale. Valuteremo le vostre esigenze e individueremo le possibili forme di collaborazione.",
+    "name": "Nome e cognome",
+    "email": "E-mail",
     "phone": "Telefono",
     "message": "Messaggio",
     "requiredNote": "Tutti i campi sono obbligatori. È richiesto il consenso al trattamento dei dati.",
     "consent": "Ho letto l’informativa e acconsento al trattamento dei dati di questo modulo affinché VIKUB possa esaminare la mia richiesta e rispondermi.",
-    "privacyLink": "Informativa sul trattamento dei dati personali",
-    "submit": "Inviate la richiesta",
+    "privacyLink": "Informativa sulla privacy",
+    "submit": "Invia la richiesta",
     "sending": "Invio in corso…",
-    "success": "Messaggio ricevuto. Risponderemo entro 24 ore.",
+    "success": "Messaggio ricevuto.",
     "error": "Impossibile inviare il messaggio. Il testo rimane nel modulo. Riprovate più tardi.",
     "uncertain": "Non è stato possibile confermare l’invio. Il messaggio potrebbe essere stato ricevuto; prima di riprovare, verificate i canali di contatto disponibili.",
     "rateLimited": "Troppi tentativi. Riprovate più tardi.",
@@ -21,20 +21,22 @@
     "unavailable": "Il modulo non è ancora collegato. L’invio dei messaggi è temporaneamente indisponibile.",
     "followUp": "",
     "company": "Azienda",
-    "service": "Come possiamo aiutarvi?",
+    "service": "Oggetto della richiesta",
     "servicePlaceholder": "Selezionate un’opzione",
     "directEmail": "Potete anche scriverci via email:",
     "services": [
-      "Ingresso nel mercato bielorusso",
-      "Ingresso nei mercati della Russia e degli altri Paesi dell’UEE",
-      "Ricerca di partner commerciali",
-      "Investimenti in Bielorussia / UEE",
-      "Ricerca di un fornitore / produttore in Italia",
-      "Ricerca di prodotti / attrezzature in Italia",
-      "Valutazione delle prospettive del mio progetto",
+      "Finanziamento di un progetto in Italia",
+      "Ricerca di acquirenti e distributori",
+      "Cooperazione industriale",
+      "Macchinari e tecnologie italiane",
+      "Sviluppo del marchio sul mercato europeo",
+      "Avvio o acquisizione di un’impresa in Italia",
+      "Progetti di investimento",
+      "Missioni imprenditoriali e partnership internazionali",
+      "Richieste relative alla rappresentanza della NAIP",
       "Altro"
     ],
-    "responseNote": "Di solito rispondiamo entro 24 ore."
+    "responseNote": "Esamineremo la vostra richiesta e vi ricontatteremo durante l’orario di lavoro."
   },
   "privacy": {
     "title": "Informativa sul trattamento dei dati personali",
@@ -127,13 +129,13 @@
     ]
   },
   "seo": {
-    "title": "Contatti — VIKUB",
-    "description": "Contattateci. Parliamo del vostro progetto e di come possiamo esservi utili."
+    "title": "Contatti | VIKUB",
+    "description": "Raccontateci della vostra impresa, del vostro progetto o dei vostri obiettivi di sviluppo internazionale. Valuteremo le vostre esigenze e individueremo le possibili forme di collaborazione."
   },
   "contactsLabel": "Contatti",
-  "italy": "Italia",
-  "belarus": "Bielorussia",
-  "email": "Email",
+  "italy": "Referente in Italia — Mario Ubaldi",
+  "belarus": "Referente per la cooperazione con la Bielorussia — Viktoryia Hubanava",
+  "email": "E-mail",
   "socialTitle": "Social network",
   "socialPending": "I link saranno aggiunti dopo la conferma.",
   "pendingLabel": "link non ancora pubblicato"

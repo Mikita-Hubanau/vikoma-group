@@ -5,8 +5,8 @@ const text=(p)=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const json=(p)=>JSON.parse(text(p));
 const locales=['it','en','ru'];
 const expectedHeadings={
- it:'L’ingresso delle imprese italiane nei mercati della Bielorussia, della Russia e degli altri Paesi dell’UEE',
- en:'Helping Italian businesses enter markets in Belarus, Russia and other EAEU countries',
+ it:'Sviluppo internazionale delle imprese, investimenti e finanza agevolata',
+ en:'International business development, investment and funding',
  ru:'Международное развитие бизнеса, инвестиции и финансирование',
 };
 for(const locale of locales){
@@ -32,7 +32,7 @@ for(const locale of locales){
  });
  test(`${locale}: shortened team and generic expert network`,()=>{
   const a=json(`src/content/pages/${locale}/about.json`);
-  assert.equal(a.team.people.length,3);assert.match(a.team.people[0].about,locale==='ru'?/инвестиционного финансирования/:/30/);
+  assert.equal(a.team.people.length,3);assert.match(a.team.people[0].about,locale==='ru'?/инвестиционного финансирования/:/finanziamento|financing/);
   assert.deepEqual(a.experts.people,[]);assert.ok(a.experts.text.length>100);
   assert.equal(a.status.items.length,4);assert.equal(a.status.retail,'');
   assert.doesNotMatch(JSON.stringify(a),/Planix|клиентскую базу|client base/);

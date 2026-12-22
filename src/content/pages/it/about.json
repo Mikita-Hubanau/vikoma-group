@@ -1,32 +1,32 @@
 {
-  "title": "Consulenza internazionale per accedere ai mercati della Bielorussia e degli altri Paesi dell’UEE",
-  "lead": "Aiutiamo le imprese italiane a comprendere i mercati, trovare partner e valutare i rischi — prima di prendere una decisione.",
+  "title": "Chi siamo",
+  "lead": "VIKUB nasce dall’esperienza professionale, imprenditoriale e manageriale di Mario Ubaldi e Viktoryia Hubanava. I fondatori uniscono competenze complementari nella valutazione economico-finanziaria, nella finanza agevolata, nello sviluppo internazionale delle imprese e nella comunicazione d’impresa.",
   "mission": {
-    "title": "Perché VIKUB",
-    "text": "Il nome VIKUB racchiude i nostri nomi e racconta la nostra storia. Siamo una famiglia, un italiano e una bielorussa, e viviamo in entrambi i Paesi. Conosciamo questi mercati attraverso il lavoro quotidiano."
+    "title": "La nascita di VIKUB",
+    "text": "VIKUB è stata fondata nel 2026 da Mario Ubaldi e Viktoryia Hubanava, sulla base di una consolidata esperienza professionale, imprenditoriale e manageriale. L’integrazione di competenze complementari nella valutazione economico-finanziaria, nella finanza agevolata, nello sviluppo internazionale delle imprese e nella comunicazione d’impresa ha dato origine a una realtà imprenditoriale e di consulenza italiana indipendente, orientata alla cooperazione economica tra Italia, Bielorussia e altri Paesi dell’Eurasia."
   },
   "team": {
-    "title": "Il team",
+    "title": "I fondatori e il team",
     "people": [
       {
         "name": "Mario Ubaldi",
         "initials": "MU",
-        "role": "Italia · Consulente aziendale",
-        "about": "Da 30 anni aiutiamo le imprese a crescere attraverso finanziamenti, contributi e percorsi di internazionalizzazione. Lingue: italiano, inglese, francese e portoghese.",
+        "role": "Co-fondatore di VIKUB.",
+        "about": "Esperto di valutazione economico-finanziaria dei progetti, finanziamento degli investimenti e strumenti di finanza agevolata per le imprese in Italia.",
         "photo": "/media/team/mario-ubaldi.jpg"
       },
       {
         "name": "Viktoryia Hubanava",
         "initials": "VH",
-        "role": "Esperta di comunicazione aziendale internazionale",
-        "about": "Da 17 anni costruisco partnership tra Europa e Bielorussia. Fiere, missioni imprenditoriali, trattative con ambasciate e istituzioni pubbliche. Parlo russo e inglese e sto studiando l’italiano.",
+        "role": "Co-fondatrice di VIKUB.",
+        "about": "Specializzata nello sviluppo internazionale delle imprese, nella creazione di reti di partnership, nella comunicazione d’impresa e nel coordinamento di progetti internazionali.",
         "photo": "/media/team/viktoryia-hubanava.jpg"
       },
       {
         "name": "Olga Skrebnevskaya",
         "initials": "OS",
         "role": "Interprete professionista (italiano, russo, inglese)",
-        "about": "20 anni di esperienza. Specializzata nell’interpretazione consecutiva e nella comunicazione giuridica e aziendale. Ha collaborato con l’Ambasciata d’Italia in Bielorussia e con decine di delegazioni italiane.",
+        "about": "20 anni di esperienza. Specializzata nell’interpretazione consecutiva e nella comunicazione giuridica e aziendale. Ha collaborato con l’Ambasciata d’Italia in Bielorussia e con decine di delegazioni italiane. Garantisce un supporto linguistico professionale nelle trattative internazionali e nella comunicazione d’impresa.",
         "photo": "/media/team/olga-skrebnevskaya.jpg"
       }
     ]
@@ -74,17 +74,17 @@
   },
   "partners": {
     "title": "I nostri partner",
-    "eyebrow": "Lavoriamo insieme"
+    "eyebrow": "Collaborazioni"
   },
   "seo": {
-    "title": "Chi siamo — VIKUB",
-    "description": "Aiutiamo i produttori italiani a entrare nel mercato bielorusso. Rappresentanza ufficiale, un team internazionale, esperienza concreta."
+    "title": "Chi siamo | VIKUB",
+    "description": "Mario Ubaldi, Viktoryia Hubanava e il team di VIKUB. Esperienza, competenze e cooperazione internazionale."
   },
   "experts": {
     "eyebrow": "Rete professionale",
-    "title": "Specialisti selezionati per il vostro progetto",
-    "text": "Non abbiamo avvocati e contabili in organico, ma una rete di specialisti affidabili che coinvolgiamo quando serve. Pagate soltanto per ciò di cui avete realmente bisogno.",
+    "title": "Competenze professionali al servizio della vostra impresa",
+    "text": "Quando necessario, coinvolgiamo professionisti indipendenti con le competenze specialistiche richieste per la realizzazione del singolo progetto.",
     "people": []
   },
-  "subtitle": "Aiutiamo i produttori italiani a entrare nel mercato bielorusso. Rappresentanza ufficiale, un team internazionale, esperienza concreta."
+  "subtitle": ""
 }

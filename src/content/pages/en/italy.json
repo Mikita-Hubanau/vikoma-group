@@ -1,0 +1,35 @@
+{
+  "title": "Doing business in Italy",
+  "lead": "Italy offers opportunities for international entrepreneurs through its established industrial infrastructure, manufacturing expertise, technological capabilities and business support instruments. VIKUB helps entrepreneurs assess the economic prospects of specific business initiatives and identify potential ways to implement them in Italy.",
+  "seo": {
+    "title": "Doing business in Italy | VIKUB",
+    "description": "Explore Italian market entry, manufacturing partnerships, business acquisitions and funding opportunities in Italy."
+  },
+  "blocks": [
+    {
+      "title": "Entering the Italian market",
+      "text": "Assessment of commercial opportunities, identification of potential partners and evaluation of business development prospects in Italy.",
+      "icon": "globe"
+    },
+    {
+      "title": "Industrial cooperation",
+      "text": "Identification of Italian manufacturers and assessment of contract manufacturing, technology partnerships and joint industrial initiatives.",
+      "icon": "building"
+    },
+    {
+      "title": "Establishing or acquiring a business",
+      "text": "Preliminary assessment of opportunities to establish a company, acquire an existing business or purchase manufacturing assets, including an evaluation of project economics.",
+      "icon": "chart"
+    },
+    {
+      "title": "Business funding and public incentives",
+      "text": "Assessment of available funding instruments, evaluation of project eligibility under specific schemes and support in preparing projects for funding.",
+      "icon": "network"
+    }
+  ],
+  "contact": {
+    "title": "Professional support",
+    "text": "Depending on the nature of the project, VIKUB can recommend independent legal, tax, accounting and other specialist professionals in Italy. Project feasibility and eligibility for funding are assessed individually, taking into account applicable legislation and the requirements of specific funding schemes.",
+    "label": "Discuss your project"
+  }
+}

@@ -1,11 +1,11 @@
 ---
+archived: true
 title: Investing in Belarus — access to the EAEU market
 order: 1
 anchor: market-research
 icon: chart
 partner: NAIP, officially represented in Italy by VIKUB
 partnerId: naip
-archived: false
 items:
 - Assess the prospects and risks of each project.
 - Find suitable investment opportunities.

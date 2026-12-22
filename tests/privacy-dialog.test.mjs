@@ -32,7 +32,7 @@ for (const locale of ['ru','it','en']) {
     assert.equal(privacy.reviewNote, '');
     assert.equal(privacy.sections.length, 10);
     assert.ok(privacy.sections.every(s=>s.title.trim() && s.paragraphs.length>0 && s.paragraphs.every(p=>p.trim())));
-    assert.equal(form.privacyLink, privacy.title);
+    assert.equal(form.privacyLink, locale === 'it' ? privacy.policyLabel : privacy.title);
     assert.equal(event.registration.privacyLink, privacy.title);
     assert.notEqual(form.consent, event.registration.consent);
     assert.match(JSON.stringify(privacy), /6\(1\)\(a\)/);

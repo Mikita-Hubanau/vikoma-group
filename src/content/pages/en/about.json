@@ -1,32 +1,32 @@
 {
-  "title": "International consulting for market entry in Belarus and the wider EAEU",
-  "lead": "We help Italian businesses understand markets, find partners and assess risks — before making a decision.",
+  "title": "About us",
+  "lead": "VIKUB was founded by Mario Ubaldi and Viktoryia Hubanava, drawing on their extensive professional, entrepreneurial and management experience. The founders combine complementary expertise in economic and financial assessment, business funding, international business development and corporate communications.",
   "mission": {
-    "title": "Why VIKUB",
-    "text": "VIKUB combines our names and reflects our story. We are a family, one Italian and one Belarusian, and we live in both countries. We know these markets through our daily work."
+    "title": "The origins of VIKUB",
+    "text": "VIKUB was founded in 2026 by Mario Ubaldi and Viktoryia Hubanava, building on their extensive professional, entrepreneurial and management experience. Their complementary expertise in economic and financial assessment, business funding, international business development and corporate communications formed the foundation of an independent Italian business and consulting organisation focused on economic cooperation between Italy, Belarus and other Eurasian countries."
   },
   "team": {
-    "title": "Our team",
+    "title": "Our founders and team",
     "people": [
       {
         "name": "Mario Ubaldi",
         "initials": "MU",
-        "role": "Italy · Business consultant",
-        "about": "For 30 years, we have helped companies grow through financing, grants and international expansion. Languages: Italian, English, French and Portuguese.",
+        "role": "Co-founder of VIKUB.",
+        "about": "Specialist in economic and financial project assessment, investment financing and public business funding instruments in Italy.",
         "photo": "/media/team/mario-ubaldi.jpg"
       },
       {
         "name": "Viktoryia Hubanava",
         "initials": "VH",
-        "role": "International business communications expert",
-        "about": "For 17 years, I have built partnerships between Europe and Belarus. Trade fairs, business missions and negotiations with embassies and public authorities. I speak Russian and English and am currently learning Italian.",
+        "role": "Co-founder of VIKUB.",
+        "about": "Specialises in international business development, building partnership networks, corporate communications and international project coordination.",
         "photo": "/media/team/viktoryia-hubanava.jpg"
       },
       {
         "name": "Olga Skrebnevskaya",
         "initials": "OS",
         "role": "Professional interpreter (Italian, Russian, English)",
-        "about": "20 years of experience. Specialises in consecutive interpreting and legal and business communication. Has worked with the Embassy of Italy in Belarus and dozens of Italian delegations.",
+        "about": "20 years of experience. Specialises in consecutive interpreting and legal and business communication. Has worked with the Embassy of Italy in Belarus and dozens of Italian delegations. Provides professional language support for international negotiations and business communications.",
         "photo": "/media/team/olga-skrebnevskaya.jpg"
       }
     ]
@@ -74,17 +74,17 @@
   },
   "partners": {
     "title": "Our partners",
-    "eyebrow": "Working together"
+    "eyebrow": "Partnerships"
   },
   "seo": {
-    "title": "About us — VIKUB",
-    "description": "We help Italian manufacturers enter the Belarusian market. Official status, an international team and real experience."
+    "title": "About us | VIKUB",
+    "description": "Meet Mario Ubaldi, Viktoryia Hubanava and the VIKUB team. Our experience, expertise and approach to international cooperation."
   },
   "experts": {
     "eyebrow": "Professional network",
-    "title": "Trusted specialists for your project",
-    "text": "We do not keep lawyers and accountants on staff, but have a network of reliable specialists whom we bring in as needed. You pay only for what you actually use.",
+    "title": "Professional expertise for your business",
+    "text": "Where necessary, we involve independent specialists with the expertise required for the implementation of a specific project.",
     "people": []
   },
-  "subtitle": "We help Italian manufacturers enter the Belarusian market. Official status, an international team and real experience."
+  "subtitle": ""
 }

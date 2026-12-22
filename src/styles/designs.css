@@ -361,35 +361,35 @@ html#vikub-site[data-design] .hero .map__arc { stroke-dasharray: 3 3; stroke-das
   html#vikub-site[data-design] .btn { transition: none; }
 }
 
-html#vikub-site[lang=ru] :is(.hero__lead,.page-header__lead,.mission > p,.expert-network__text) { white-space: pre-line; }
-html#vikub-site[lang=ru] :is(.service,.service__aside,#contact-form) { scroll-margin-top: 8rem; }
-html#vikub-site[lang=ru] .home-audience .feature { display:flex; flex-direction:column; align-items:flex-start; }
-html#vikub-site[lang=ru] .home-audience .arrow-link { margin-top:auto; padding-top:1.5rem; }
+html#vikub-site[lang] :is(.hero__lead,.page-header__lead,.mission > p,.expert-network__text) { white-space: pre-line; }
+html#vikub-site[lang] :is(.service,.service__aside,#contact-form) { scroll-margin-top: 8rem; }
+html#vikub-site[lang] .home-audience .feature { display:flex; flex-direction:column; align-items:flex-start; }
+html#vikub-site[lang] .home-audience .arrow-link { margin-top:auto; padding-top:1.5rem; }
 .home-audience details { margin-top:1rem; }
 .home-audience summary { color:var(--accent); cursor:pointer; font-size:var(--text-sm); }
 .home-audience details p { margin-top:1rem; }
 .situation-note { margin-top:2rem; max-width:76ch; }
-html#vikub-site[lang=ru] .service__body h3[id] { scroll-margin-top:8rem; }
+html#vikub-site[lang] .service__body h3[id] { scroll-margin-top:8rem; }
 @media (min-width:40rem) {
-  html#vikub-site[lang=ru] .home-audience .feature-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  html#vikub-site[lang] .home-audience .feature-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
-html#vikub-site[lang=ru] .service-card > p { margin-bottom: 1.5rem; }
-html#vikub-site[lang=ru] .service__body h3 { font-size: var(--text-lg); margin-block: 2rem 1rem; }
-html#vikub-site[lang=ru] .service__body h3:first-child { margin-top: 0; }
-html#vikub-site[lang=ru] :is(h1,h2,h3,.btn) { overflow-wrap: anywhere; hyphens: auto; }
+html#vikub-site[lang] .service-card > p { margin-bottom: 1.5rem; }
+html#vikub-site[lang] .service__body h3 { font-size: var(--text-lg); margin-block: 2rem 1rem; }
+html#vikub-site[lang] .service__body h3:first-child { margin-top: 0; }
+html#vikub-site[lang] :is(h1,h2,h3,.btn) { overflow-wrap: anywhere; hyphens: auto; }
 @media (min-width: 64rem) {
 
-  html#vikub-site[lang=ru] .home-audience .feature-grid,
-  html#vikub-site[lang=ru] .home-why .feature-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  html#vikub-site[lang] .home-audience .feature-grid,
+  html#vikub-site[lang] .home-why .feature-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
 
 @media (max-width: 36rem) {
-  html#vikub-site[lang=ru] .nav__list { display: grid; grid-template-columns: repeat(3,auto); }
-  html#vikub-site[lang=ru] .nav__link { width: fit-content; }
+  html#vikub-site[lang] .nav__list { display: grid; grid-template-columns: repeat(3,auto); }
+  html#vikub-site[lang] .nav__link { width: fit-content; }
 }
 @media (max-width: 22rem) {
-  html#vikub-site[lang=ru] .nav__list { grid-template-columns: repeat(2,auto); }
+  html#vikub-site[lang] .nav__list { grid-template-columns: repeat(2,auto); }
 }
 @media (min-width: 66rem) {
-  html#vikub-site[lang=ru] .event-facts { grid-template-columns: 1.1fr .85fr .7fr 1.4fr; }
+  html#vikub-site[lang] .event-facts { grid-template-columns: 1.1fr .85fr .7fr 1.4fr; }
 }

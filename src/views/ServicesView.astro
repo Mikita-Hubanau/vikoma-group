@@ -1,5 +1,6 @@
 ---
 import { render } from 'astro:content';
+import { useUI } from '../i18n/ui';
 import { href } from '../lib/url';
 import ArrowRight from '../components/ArrowRight.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -21,14 +22,13 @@ const items = await Promise.all(services.map(async (entry) => ({ data: entry.dat
  <PageHeader title={page.title} lead={page.lead} />
  <section class="section"><div class="container"><ol class="services">
   {items.map(({data,Content},i) => <li class="service" id={data.anchor}>
-   <div class="service__aside" id={locale === 'ru' ? ({institutional:'market-research','italian-business':'retail'} as Record<string,string>)[data.anchor] : undefined}><span class="service__num" aria-hidden="true">{String(i+1).padStart(2,'0')}</span><Icon name={data.icon} size={30} /><h2 class="service__title">{data.title}</h2></div>
+   <div class="service__aside" id={({institutional:'market-research','italian-business':'retail'} as Record<string,string>)[data.anchor]}><span class="service__num" aria-hidden="true">{String(i+1).padStart(2,'0')}</span><Icon name={data.icon} size={30} /><h2 class="service__title">{data.title}</h2></div>
    <div class="service__body"><div class="prose"><Content /></div>
-    {data.anchor === 'belarusian-business' && <p class="service__partner"><a class="arrow-link" href={href('italy',locale)}>Бизнес в Италии<ArrowRight /></a></p>}{data.partnerId && <p class="service__partner"><PartnerLink locale={locale} id={data.partnerId} label={data.partner} /></p>}</div>
+    {data.anchor === 'belarusian-business' && <p class="service__partner"><a class="arrow-link" href={href('italy',locale)}>{useUI(locale).nav.italy}<ArrowRight /></a></p>}{data.partnerId && <p class="service__partner"><PartnerLink locale={locale} id={data.partnerId} label={data.partner} /></p>}</div>
   </li>)}
  </ol></div></section>
- {locale === 'ru' && <HowWeWork {...page.howWeWork} />}
+ <HowWeWork {...page.howWeWork} />
  <section class="section section--paper2 expert-support"><div class="container expert-support__inner"><Icon name="network" size={38} /><div><p class="eyebrow">{page.expertSupport.eyebrow}</p><h2>{page.expertSupport.title}</h2><div class="expert-support__copy">{page.expertSupport.paragraphs.map((paragraph) => <p>{paragraph}</p>)}</div></div></div></section>
- {locale !== 'ru' && <HowWeWork {...page.howWeWork} />}
  <ContactBlock locale={locale} />
 </BaseLayout>
 <style>

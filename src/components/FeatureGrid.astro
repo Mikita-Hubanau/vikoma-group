@@ -1,8 +1,8 @@
 ---
 import ArrowRight from './ArrowRight.astro';
 import Icon from './Icon.astro';
-interface Props { links?: {url:string; extra:string[]}[]; title: string; subtitle?: string; items: { icon: string; title: string; text: string }[]; }
-const { links, title, subtitle = '', items } = Astro.props;
+interface Props { more?: string; links?: {url:string; summary?:string; extra:string[]}[]; title: string; subtitle?: string; items: { icon: string; title: string; text: string }[]; }
+const { more, links, title, subtitle = '', items } = Astro.props;
 ---
 <div class:list={["feature-section", { "feature-section--with-subtitle": Boolean(subtitle) } ]}>
   <h2>{title}</h2>
@@ -11,10 +11,10 @@ const { links, title, subtitle = '', items } = Astro.props;
     {items.map((item,i) => <li class="feature"><Icon name={item.icon} size={30} /><h3>{item.title}</h3><p>{item.text}</p>
       {links?.[i] && <>
         {links[i].extra.length > 0 && <details>
-          <summary>О сотрудничестве со «Сделки в плюс»</summary>
+          <summary>{links[i].summary ?? 'О сотрудничестве с компанией «Сделки в плюс»'}</summary>
           {links[i].extra.map(text => <p>{text}</p>)}
         </details>}
-        <a class="arrow-link" href={links[i].url} aria-label={'Подробнее — ' + item.title}>Подробнее<ArrowRight /></a>
+        <a class="arrow-link" href={links[i].url} aria-label={more + ' — ' + item.title}>{more}<ArrowRight /></a>
       </>}
     </li>)}
   </ul>

@@ -7,7 +7,7 @@ interface Props { locale: Locale; contact?: {title:string; text:string; label:st
 const { locale } = Astro.props;
 const { data } = await getPage('homePage', locale);
 const contact = Astro.props.contact ?? data.contact;
-const target = href('contacts', locale) + (Astro.props.contact ? '?topic=italy' : '') + (locale === 'ru' ? '#contact-form' : '');
+const target = href('contacts', locale) + (Astro.props.contact ? '?topic=italy' : '') + '#contact-form';
 ---
 <section class="section section--dark grain contact-block">
   <div class="container contact-block__inner">

@@ -1,19 +1,19 @@
 {
-  "title": "Get in touch",
+  "title": "Contact us",
   "lead": "",
   "form": {
-    "title": "Tell us about your project",
-    "lead": "We can help with market entry, finding partners, investment or sourcing in Italy. We will get in touch to discuss the next steps. If the project is outside our expertise, we will say so honestly.",
-    "name": "Name",
-    "email": "Email",
-    "phone": "Phone",
+    "title": "Let’s discuss your business needs",
+    "lead": "Tell us about your company, your project or your international development plans. We will assess your needs and identify potential areas of cooperation.",
+    "name": "Full name",
+    "email": "Email address",
+    "phone": "Phone number",
     "message": "Message",
     "requiredNote": "All fields are required. Consent to data processing is also required.",
     "consent": "I have read the privacy information and consent to processing the data in this form to assess and answer my enquiry.",
     "privacyLink": "Privacy notice",
-    "submit": "Send enquiry",
+    "submit": "Submit enquiry",
     "sending": "Sending…",
-    "success": "Your message has been accepted. We will reply within 24 hours.",
+    "success": "Your message has been received.",
     "error": "We could not send your message. Your text is still in the form. Please try again later.",
     "uncertain": "We could not confirm submission. Your message may have been received; check the available contact channels before trying again.",
     "rateLimited": "Too many attempts. Please try again later.",
@@ -21,20 +21,22 @@
     "unavailable": "The form is not connected yet. Message submission is temporarily unavailable.",
     "followUp": "",
     "company": "Company",
-    "service": "How can we help?",
+    "service": "Enquiry topic",
     "servicePlaceholder": "Select an option",
     "directEmail": "You can also contact us by email:",
     "services": [
-      "Entering the Belarusian market",
-      "Entering markets in Russia and other EAEU countries",
-      "Finding trading partners",
-      "Investments in Belarus / EAEU",
-      "Finding a supplier / manufacturer in Italy",
-      "Finding products / equipment in Italy",
-      "Assessing the prospects of my project",
-      "Other"
+      "Project funding in Italy",
+      "Finding buyers and distributors",
+      "Industrial cooperation",
+      "Italian equipment and technology",
+      "Brand development in the European market",
+      "Establishing or acquiring a business in Italy",
+      "Investment projects",
+      "Business missions and international partnerships",
+      "NAIP representation enquiries",
+      "Other enquiries"
     ],
-    "responseNote": "We usually reply within 24 hours."
+    "responseNote": "We will review your enquiry and get in touch during business hours."
   },
   "privacy": {
     "title": "Privacy notice",
@@ -127,12 +129,12 @@
     ]
   },
   "seo": {
-    "title": "Contact — VIKUB",
-    "description": "Get in touch. Let’s discuss your project and how we can help."
+    "title": "Contact us | VIKUB",
+    "description": "Tell us about your company, your project or your international development plans. We will assess your needs and identify potential areas of cooperation."
   },
   "contactsLabel": "Contacts",
-  "italy": "Italy",
-  "belarus": "Belarus",
+  "italy": "Contact in Italy — Mario Ubaldi",
+  "belarus": "Contact for business cooperation with Belarus — Viktoryia Hubanava",
   "email": "Email",
   "socialTitle": "Social media",
   "socialPending": "Links will be added once confirmed.",

@@ -20,14 +20,14 @@ const home404 = '<!doctype html><html lang="it" data-design="balance"><head><met
 
 async function fixturePage({ locale, kind }) {
   const page = JSON.parse(await readFile(new URL(`../src/content/pages/${locale}/${kind}.json`, import.meta.url), 'utf8'));
-  let body = `<h1>${escape(kind === 'home' ? page.hero.titleLines.join(' ') : page.title)}</h1>`;
+  let body = `<h1>${escape(kind === 'home' ? page.hero.titleLines.join(' ') : kind === 'events' ? {ru:'Мероприятия VIKUB',it:'Eventi VIKUB',en:'VIKUB events'}[locale] : page.title)}</h1>`;
   if (!['home', 'contacts'].includes(kind)) body += `<p class="page-header__lead">${escape(page.lead)}</p>`;
-  body += blocks('contact-block', kind === 'home' && locale !== 'ru' ? 2 : kind === 'contacts' ? 0 : 1);
+  body += blocks('contact-block', kind === 'contacts' ? 0 : 1);
   if (kind === 'home') {
-    body += blocks('service-card', locale === 'ru' ? 4 : 2) + blocks('feature', locale === 'ru' ? 12 : 4) + blocks(locale === 'ru' ? 'home-audience' : 'home-belarus', 1) + blocks('partner-detail', 2);
+    body += blocks('service-card', 4) + blocks('feature', 12) + blocks('home-audience', 1) + blocks('partner-detail', 2);
     body += paragraphs([...page.about.paragraphs, page.hero.lead]);
   }
-  if (kind === 'services') body += blocks('service', locale === 'ru' ? 4 : 2) + blocks('step', locale === 'ru' ? 6 : 5) + paragraphs([page.expertSupport.title]);
+  if (kind === 'services') body += blocks('service', 4) + blocks('step', 6) + paragraphs([page.expertSupport.title]);
   if (kind === 'about') {
     body += blocks('person', 3) + blocks('partner-detail', 2);
     body += paragraphs(page.team.people.flatMap((person) => [person.name, person.about]));
@@ -45,7 +45,7 @@ async function fixturePage({ locale, kind }) {
     } else {
       body += blocks('program-group', 3) + paragraphs(page.program);
     }
-    body += paragraphs([page.durationValue, '10:00']);
+    body += paragraphs([page.title, '10:00']);
   }
   if (kind === 'contacts') body += blocks('contact-detail', 3) + paragraphs([page.form.responseNote, page.form.title]);
   const notice = JSON.parse(await readFile(new URL(`../src/content/pages/${locale}/contacts.json`, import.meta.url), 'utf8')).privacy;
@@ -76,11 +76,11 @@ async function mutate(root, output, change) {
   await writeFile(file, after);
 }
 
-test('the checker lists exactly the 16 real translated page wrappers', async () => {
+test('the checker lists exactly the 18 real translated page wrappers', async () => {
   assert.equal(defaultLocale, 'it');
   assert.deepEqual([...new Set(PUBLIC_PAGES.map((page) => page.locale))], locales);
-  assert.equal(PUBLIC_PAGES.length, 16);
-  assert.equal(new Set(PUBLIC_PAGES.map((page) => page.output)).size, 16);
+  assert.equal(PUBLIC_PAGES.length, 18);
+  assert.equal(new Set(PUBLIC_PAGES.map((page) => page.output)).size, 18);
   const views = { home: 'Home', italy: 'Italy', about: 'About', services: 'Services', events: 'Events', contacts: 'Contacts' };
   for (const { locale, kind, output } of PUBLIC_PAGES) {
     const sourcePath = output === 'index.html' || /^(en|ru)\/index\.html$/.test(output)
@@ -94,7 +94,7 @@ test('the checker lists exactly the 16 real translated page wrappers', async () 
 });
 
 for (const base of ['/', '/vikoma-group/']) {
-  test(`all 16 public pages pass with base ${base}; 404 and system pages are ignored`, async (t) => {
+  test(`all 18 public pages pass with base ${base}; 404 and system pages are ignored`, async (t) => {
     const root = await createFixture(t, base);
     // These share BaseLayout's default home marker but are not public home routes.
     await writeFile(join(root, '404.html'), home404);
@@ -104,8 +104,8 @@ for (const base of ['/', '/vikoma-group/']) {
       await writeFile(file, home404.replace('<h1>404</h1>', '<h1>System page</h1>'));
     }
     const logs = [];
-    assert.equal(await checkFullBuild(root, (line) => logs.push(line)), 16);
-    assert.equal(logs.filter((line) => line.startsWith('PASS ')).length, 16);
+    assert.equal(await checkFullBuild(root, (line) => logs.push(line)), 18);
+    assert.equal(logs.filter((line) => line.startsWith('PASS ')).length, 18);
   });
 }
 
@@ -186,7 +186,7 @@ test('scoped classes, quoted attributes and escaped heading punctuation are supp
       .replace(/class="([^"]+)"/g, "class='$1 extra-class' data-astro-cid-test")
       .replace(/(lang|data-design|data-page)="([^"]+)"/g, "$1 = '$2'"));
   }
-  assert.equal(await checkFullBuild(root, quiet), 16);
+  assert.equal(await checkFullBuild(root, quiet), 18);
 });
 
 test('CLI accepts an explicit dist path and exits successfully with a 404 alongside it', async (t) => {
@@ -195,7 +195,7 @@ test('CLI accepts an explicit dist path and exits successfully with a 404 alongs
   const script = fileURLToPath(new URL('./check-full-build.mjs', import.meta.url));
   const result = spawnSync(process.execPath, [script, resolve(root)], { cwd: tmpdir(), encoding: 'utf8', timeout: 10_000 });
   assert.equal(result.status, 0, result.stderr);
-  assert.match(result.stdout, /Full-site HTML checks passed: 16 pages, Balance only\./);
+  assert.match(result.stdout, /Full-site HTML checks passed: 18 pages, Balance only\./);
 });
 
 test('CLI default dist path fails when the actual homepage is a 404', async (t) => {
@@ -228,5 +228,5 @@ test('privacy checker preserves punctuation next to safe inline email links', as
   for (const {output} of PUBLIC_PAGES) {
     await mutate(root, output, html => html.replaceAll('info@vikub.com', '<a href="mailto:info@vikub.com">info@vikub.com</a>'));
   }
-  assert.equal(await checkFullBuild(root, quiet), 16);
+  assert.equal(await checkFullBuild(root, quiet), 18);
 });

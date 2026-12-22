@@ -1,42 +1,46 @@
 {
   "seo": {
-    "title": "Servizi — VIKUB",
-    "description": "VIKUB accompagna le imprese italiane nei mercati della Bielorussia e dell’Unione economica eurasiatica: analisi, investimenti, distribuzione, assistenza legale e pagamenti."
+    "title": "Servizi | VIKUB",
+    "description": "Finanza agevolata, sviluppo commerciale internazionale, cooperazione industriale e relazioni istituzionali tra Italia e Bielorussia."
   },
-  "title": "Cosa facciamo",
-  "lead": "Aiutiamo le imprese italiane a comprendere i mercati, trovare partner e valutare i rischi — prima di prendere una decisione.",
+  "title": "Servizi",
+  "lead": "VIKUB affianca le imprese interessate allo sviluppo internazionale, alla realizzazione di progetti di investimento e alla ricerca di partner commerciali e produttivi. Il contenuto e le modalità della collaborazione vengono definiti in funzione delle specifiche esigenze dell’impresa.",
   "howWeWork": {
     "eyebrow": "Come lavoriamo",
     "title": "Come lavoriamo",
     "steps": [
       {
-        "title": "Primo incontro",
-        "text": "Discutiamo il vostro obiettivo, il prodotto e le aspettative."
+        "title": "Definizione delle esigenze",
+        "text": "Analizziamo le esigenze dell’impresa, gli obiettivi del progetto e le informazioni disponibili."
       },
       {
-        "title": "Analisi",
-        "text": "Esaminiamo la richiesta, valutiamo tutti i requisiti normativi ed escludiamo gli scenari irrealistici."
+        "title": "Valutazione preliminare",
+        "text": "Esaminiamo le prospettive economiche, le possibili modalità di realizzazione e gli eventuali vincoli."
       },
       {
-        "title": "Ricerca di opportunità",
-        "text": "Individuiamo progetti e partner coerenti con la vostra strategia."
+        "title": "Definizione delle condizioni di collaborazione",
+        "text": "Concordiamo le attività, le modalità di collaborazione, le tempistiche, i risultati attesi e le condizioni economiche."
       },
       {
-        "title": "Contatti",
-        "text": "Organizziamo incontri e vi prepariamo alle trattative."
+        "title": "Elaborazione della soluzione",
+        "text": "Svolgiamo le attività di analisi e organizzazione necessarie e individuiamo potenziali partner e professionisti specializzati."
       },
       {
-        "title": "Realizzazione",
-        "text": "Coinvolgiamo gli esperti e affianchiamo l’operazione fino alla conclusione."
+        "title": "Supporto operativo",
+        "text": "Coordiniamo le attività concordate, i contatti d’affari e le trattative nell’ambito dell’incarico definito."
+      },
+      {
+        "title": "Sviluppo della collaborazione",
+        "text": "Valutiamo i risultati e, in presenza di un interesse economico reciproco, individuiamo ulteriori opportunità di collaborazione."
       }
     ]
   },
   "expertSupport": {
-    "eyebrow": "Supporto specialistico",
-    "title": "Avvocati, fiscalisti e specialisti della logistica — per il vostro progetto",
+    "title": "Condizioni di collaborazione",
+    "eyebrow": "Lavorare con VIKUB",
     "paragraphs": [
-      "Non offriamo consigli generici. Per ogni esigenza formiamo un gruppo di specialisti: avvocati italiani e bielorussi, consulenti fiscali, contabili, esperti di certificazione e logistica.",
-      "Sono tutti professionisti verificati e con molti collaboriamo da anni. Non ricevete soltanto una consulenza, ma un gruppo di progetto pronto a lavorare."
+      "Il contenuto delle attività, l’entità dell’incarico, le tempistiche, i compensi e i risultati attesi vengono definiti individualmente e concordati tra le parti prima dell’avvio delle relative attività.",
+      "Le modalità di collaborazione dipendono dalla natura delle esigenze dell’impresa e dal livello di coinvolgimento richiesto a VIKUB."
     ]
   }
 }

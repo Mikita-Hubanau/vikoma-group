@@ -1,42 +1,46 @@
 {
   "seo": {
-    "title": "Services — VIKUB",
-    "description": "VIKUB helps Italian companies enter Belarus and the Eurasian Economic Union: market research, investment, retail, legal support and payment solutions."
+    "title": "Services | VIKUB",
+    "description": "Business funding in Italy, international sales development, industrial cooperation and institutional relations between Italy and Belarus."
   },
-  "title": "What we do",
-  "lead": "We help Italian businesses understand markets, find partners and assess risks — before making a decision.",
+  "title": "Services",
+  "lead": "VIKUB supports companies seeking international business development, investment opportunities and commercial or manufacturing partnerships. The scope and format of cooperation are defined according to each company’s specific business needs.",
   "howWeWork": {
     "eyebrow": "How we work",
     "title": "How we work",
     "steps": [
       {
-        "title": "Initial discussion",
-        "text": "We discuss your goal, product and expectations."
+        "title": "Understanding your needs",
+        "text": "We assess your company’s needs, project objectives and initial information."
       },
       {
-        "title": "Analysis",
-        "text": "We examine the request, assess all regulatory requirements and rule out unrealistic scenarios."
+        "title": "Preliminary assessment",
+        "text": "We consider the economic prospects, potential implementation options and relevant constraints."
       },
       {
-        "title": "Finding opportunities",
-        "text": "We find projects and partners that match your strategy."
+        "title": "Agreeing the scope and terms",
+        "text": "We agree on the scope of work, cooperation arrangements, timelines, expected outcomes and commercial terms."
       },
       {
-        "title": "Meetings and negotiations",
-        "text": "We arrange meetings and prepare you for negotiations."
+        "title": "Developing the solution",
+        "text": "We carry out the necessary analytical and organisational work and identify potential partners and specialist professionals."
       },
       {
-        "title": "Implementation",
-        "text": "We bring in specialists and support the transaction through to completion."
+        "title": "Practical support",
+        "text": "We coordinate agreed activities, business contacts and negotiations within the defined scope of work."
+      },
+      {
+        "title": "Developing the cooperation",
+        "text": "We assess the outcomes and, where mutual economic interests exist, identify opportunities for further cooperation."
       }
     ]
   },
   "expertSupport": {
-    "eyebrow": "Expert support",
-    "title": "Lawyers, tax advisers and logistics specialists — for your project",
+    "title": "Terms of cooperation",
+    "eyebrow": "Working with VIKUB",
     "paragraphs": [
-      "We do not give generic advice. We assemble a specialist team for each task: Italian and Belarusian lawyers, tax advisers, accountants, and certification and logistics experts.",
-      "All are vetted, and we have worked with many of them for years. You receive more than a consultation: you get a project team ready to work."
+      "The scope of work, timelines, fees and expected outcomes are defined individually and agreed between the parties before the relevant activities begin.",
+      "The format of cooperation depends on the nature of the business requirements and the level of involvement required from VIKUB."
     ]
   }
 }

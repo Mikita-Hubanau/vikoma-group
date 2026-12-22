@@ -1,11 +1,11 @@
 ---
+archived: true
 title: Investimenti in Bielorussia — accesso al mercato UEE
 order: 1
 anchor: market-research
 icon: chart
 partner: NAIP, rappresentata ufficialmente in Italia da VIKUB
 partnerId: naip
-archived: false
 items:
 - Valutiamo le prospettive e i rischi del singolo progetto.
 - Individuiamo opportunità di investimento adatte.

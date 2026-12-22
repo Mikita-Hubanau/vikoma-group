@@ -11,9 +11,9 @@ interface Props { locale: Locale; }
 const { locale } = Astro.props;
 const t = useUI(locale);
 const copy = getContactsCopy(locale);
+const settings = await getSettings(locale);
 const socials = getContactSocials();
 const { data: page } = await getPage('contactsPage', locale);
-const settings = await getSettings(locale);
 ---
 <BaseLayout {...page.seo} locale={locale} page="contacts">
   <PageHeader title={copy.title} lead="" edit={{collection: 'pages', entry: 'contacts', label: 'SEO и конфиденциальность'}} />
@@ -23,14 +23,12 @@ const settings = await getSettings(locale);
       <div class="contact-details">
         <article class="contact-detail">
           <h2>{copy.italy}</h2>
-          {locale === 'ru' && <p>{settings.offices[0].person}</p>}
           <a class="link contact-detail__value" href={`tel:${CONTACT_DETAILS.italy.tel}`}>
             {CONTACT_DETAILS.italy.phone}
           </a>
         </article>
         <article class="contact-detail">
           <h2>{copy.belarus}</h2>
-          {locale === 'ru' && <p>{settings.offices[1].person}</p>}
           <a class="link contact-detail__value" href={`tel:${CONTACT_DETAILS.belarus.tel}`}>
             {CONTACT_DETAILS.belarus.phone}
           </a>
@@ -66,7 +64,7 @@ const settings = await getSettings(locale);
   </section>
 
   <section class="section section--paper2">
-    <div class="container form-section" id={locale === 'ru' ? 'contact-form' : undefined}><ContactForm locale={locale} labels={page.form} /></div>
+    <div class="container form-section" id="contact-form"><ContactForm locale={locale} labels={page.form} /></div>
   </section>
 
   {settings.legal.length > 0 && (

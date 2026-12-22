@@ -13,7 +13,7 @@ const t = useUI(locale);
   <a class="logo" href={href('home', locale)} aria-label={`VIKUB — ${t.nav.home}`}><img class="logo__image" src={asset('/brand/vikub.svg')} alt="VIKUB" width="1705" height="374" decoding="async" fetchpriority="high" /><span class="logo__sub" lang="en">Italy meets Eurasia</span></a>
   <nav class="nav" aria-label={t.primaryNavigation}><ul class="nav__list">{navOrder(locale).map((key) => <li><a class="nav__link" href={href(key, locale)} aria-current={page === key ? 'page' : undefined}>{t.nav[key]}</a></li>)}</ul></nav>
   <div class="site-header__tools"><div class="site-header__lang"><LanguageSwitcher locale={locale} page={page} /></div></div>
-  <a class="btn btn--primary site-header__cta" href={href('contacts', locale) + (locale === 'ru' ? '#contact-form' : '')}>{t.discussProject}</a>
+  <a class="btn btn--primary site-header__cta" href={href('contacts', locale) + '#contact-form'}>{t.discussProject}</a>
  </div>
 </header>
 <style>

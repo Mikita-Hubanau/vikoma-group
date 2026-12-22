@@ -8,11 +8,11 @@ for (const locale of ['ru','it','en']) {
  const page=name=>json(`src/content/pages/${locale}/${name}.json`);
  test(`${locale}: the brief's section counts and shared call to action`,()=>{
   const home=page('home'),services=page('services'),about=page('about'),events=page('events');
-  assert.equal(home.about.paragraphs.length,3);
-  assert.equal(home.whatWeDo.cards.length,locale==='ru'?4:2);
-  assert.ok(home.whatWeDo.cards.every(c=>c.icon && (locale==='ru'?c.anchor:c.items.length===3&&c.partnerId)));
-  assert.equal(home.why.items.length,locale==='ru'?6:4);
-  assert.equal(services.howWeWork.steps.length,locale==='ru'?6:5);
+  assert.equal(home.about.paragraphs.length,locale==='ru'?4:2);
+  assert.equal(home.whatWeDo.cards.length,4);
+  assert.ok(home.whatWeDo.cards.every(c=>c.icon && (c.anchor)));
+  assert.equal(home.why.items.length,6);
+  assert.equal(services.howWeWork.steps.length,6);
   assert.equal(about.team.people.length,3);
   assert.equal(events.benefits.items.length,4);
   if (locale==='en') {
@@ -26,8 +26,8 @@ for (const locale of ['ru','it','en']) {
    assert.equal(events.program,undefined);
    assert.equal(events.programGroups,undefined);
   }
-  if(locale==='ru') assert.equal(home.belarus.items.length,6);
-  else {assert.equal(services.lead,about.lead);assert.equal(services.lead,events.lead);}
+  assert.equal(home.belarus.items.length,6);
+  assert.notEqual(services.lead,events.lead);
   assert.equal(page('contacts').lead,'');
  });
  test(`${locale}: real contact details, correct partner links and Victoria name`,()=>{
@@ -43,17 +43,17 @@ test('exact Russian copy for revised headings and contacts',()=>{
  assert.equal(home.hero.titleLines.join(' '),'Международное развитие бизнеса, инвестиции и финансирование');
  assert.equal(home.hero.lead,"VIKUB — независимая итальянская предпринимательская и консалтинговая структура, ориентированная на развитие экономического сотрудничества между Италией, Беларусью и другими странами Евразии.\n\nМы помогаем предприятиям развивать международные коммерческие связи, находить деловых партнёров, реализовывать инвестиционные и производственные проекты, определять возможности финансирования.");
  const form=json('src/content/pages/ru/contacts.json').form;
- assert.equal(form.title,'Расскажите о вашей бизнес-задаче');
+ assert.equal(form.title,'Обсудим вашу бизнес-задачу');
  assert.equal(form.service,'Тема обращения');
  assert.equal(form.services[6],'Инвестиционные проекты');
  assert.equal(form.responseNote,'Мы рассмотрим ваше обращение и свяжемся с вами в ближайшее рабочее время.');
 });
-test('home CTA appears immediately after Who and at the bottom',()=>{
+test('home CTA appears once at the bottom',()=>{
  const source=read('src/views/HomeView.astro');
- assert.equal((source.match(/<ContactBlock /g)||[]).length,2);
- assert.match(source,/about-summary__text[\s\S]*?<\/section>\s*<ContactBlock/);
+ assert.equal((source.match(/<ContactBlock /g)||[]).length,1);
+ assert.match(source,/about-summary__text[\s\S]*?<\/section>\s*<WhatWeDo/);
  assert.match(source,/<ContactBlock locale=\{locale\} \/>\s*<\/BaseLayout>/);
- assert.match(read('src/components/Hero.astro'),/<h2 class="hero__lead enter"/);
+ assert.match(read('src/components/Hero.astro'),/<p class="hero__lead enter"/);
 });
 test('native phone and email constraints are present in real form markup',()=>{
  const form=read('src/components/ContactForm.astro');

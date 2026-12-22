@@ -1,22 +1,22 @@
 {
   "seo": {
-    "title": "VIKUB — Accesso ai mercati della Bielorussia e dell’UEE per le imprese italiane",
-    "description": "Individuiamo per voi mercati di sbocco, partner e opportunità di investimento in Bielorussia e negli altri Paesi dell’UEE."
+    "title": "Sviluppo internazionale delle imprese, investimenti e finanza agevolata | VIKUB",
+    "description": "VIKUB è una realtà imprenditoriale e di consulenza italiana indipendente, orientata allo sviluppo della cooperazione economica tra Italia, Bielorussia e altri Paesi dell’Eurasia."
   },
   "hero": {
-    "eyebrow": "Italia · Bielorussia · UEE",
+    "eyebrow": "Italia · Bielorussia · Eurasia",
     "titleLines": [
-      "L’ingresso delle imprese italiane",
-      "nei mercati della Bielorussia, della Russia e degli altri Paesi dell’UEE"
+      "Sviluppo internazionale delle imprese,",
+      "investimenti e finanza agevolata"
     ],
-    "lead": "Individuiamo per voi mercati di sbocco, partner e opportunità di investimento in Bielorussia e negli altri Paesi dell’UEE.",
+    "lead": "VIKUB è una realtà imprenditoriale e di consulenza italiana indipendente, orientata allo sviluppo della cooperazione economica tra Italia, Bielorussia e altri Paesi dell’Eurasia.\n\nAffianchiamo le imprese nello sviluppo di relazioni commerciali internazionali, nella ricerca di partner, nella realizzazione di progetti industriali e di investimento e nell’individuazione di opportunità di finanziamento.",
     "cta": {
-      "label": "Scoprite di più",
-      "page": "services"
+      "label": "Parliamo del vostro progetto",
+      "page": "contacts"
     },
     "secondaryCta": {
-      "label": "Iscrivetevi al seminario",
-      "page": "events"
+      "label": "Servizi",
+      "page": "services"
     },
     "map": {
       "countries": [
@@ -36,56 +36,53 @@
     }
   },
   "whatWeDo": {
-    "eyebrow": "Assistenza in ogni fase",
-    "title": "Cosa facciamo",
+    "eyebrow": "Cosa facciamo",
+    "title": "Aree di attività",
     "cards": [
       {
+        "title": "Valutazione economico-finanziaria e finanza agevolata in Italia",
+        "text": "Analisi dei progetti di investimento, individuazione delle opportunità di agevolazione e supporto nella preparazione dei progetti per l’accesso agli strumenti di finanziamento disponibili in Italia.",
         "icon": "chart",
-        "title": "Investimenti in Bielorussia — accesso all’UEE",
-        "text": "Aiutiamo le imprese italiane a investire in Bielorussia e a raggiungere il mercato dell’Unione economica eurasiatica, che conta circa 186 milioni di abitanti secondo i dati della Commissione economica eurasiatica al 1° gennaio 2025.",
-        "anchor": "market-research",
-        "items": [
-          "Valutiamo le prospettive e i rischi del singolo progetto.",
-          "Individuiamo opportunità di investimento adatte.",
-          "Organizziamo contatti diretti con gli interlocutori chiave."
-        ],
-        "partnerId": "naip",
-        "partnerLabel": "NAIP"
+        "anchor": "economics"
       },
       {
+        "title": "Sviluppo internazionale delle imprese italiane",
+        "text": "Sviluppo commerciale in Bielorussia e negli altri mercati eurasiatici, ricerca di partner commerciali e produttivi e promozione della cooperazione industriale.",
+        "icon": "globe",
+        "anchor": "italian-business"
+      },
+      {
+        "title": "Cooperazione tra imprese bielorusse e italiane",
+        "text": "Ricerca di produttori italiani di macchinari e tecnologie, sviluppo dei marchi aziendali, cooperazione industriale e realizzazione di iniziative imprenditoriali in Italia.",
         "icon": "store",
-        "title": "Retail in Bielorussia e Russia",
-        "text": "Portiamo i prodotti italiani nelle reti commerciali dei due Paesi. Ci occupiamo della ricerca di acquirenti, delle trattative, della logistica e della certificazione — dal primo contatto alla spedizione.",
-        "anchor": "retail",
-        "items": [
-          "Troviamo clienti all’ingrosso e catene commerciali.",
-          "Affianchiamo le operazioni in tutte le fasi.",
-          "Gestiamo certificazioni e documentazione."
-        ],
-        "partnerId": "retail",
-        "partnerLabel": "«СДЕЛКИ В ПЛЮС» (contatti con oltre 20 catene e 60 acquirenti all’ingrosso)"
+        "anchor": "belarusian-business"
+      },
+      {
+        "title": "Relazioni imprenditoriali e istituzionali internazionali",
+        "text": "Sviluppo delle relazioni tra imprese, associazioni di categoria, organismi di promozione degli investimenti e istituzioni impegnate nella cooperazione economica internazionale.",
+        "icon": "network",
+        "anchor": "institutional"
       }
     ],
-    "itemsLabel": "Cosa facciamo:"
+    "itemsLabel": "Scopri di più"
   },
   "about": {
     "eyebrow": "Chi siamo",
     "title": "Chi siamo",
     "paragraphs": [
-      "VIKUB è un hub di consulenza internazionale.",
-      "Siamo marito e moglie, un italiano e una bielorussa. Viviamo e lavoriamo in entrambi i Paesi. Conosciamo dall’interno la cultura imprenditoriale, la legislazione e i mercati di Italia, Bielorussia e UEE.",
-      "VIKUB è il rappresentante ufficiale della NAIP in Italia."
+      "VIKUB nasce dall’esperienza professionale, imprenditoriale e manageriale di Mario Ubaldi e Viktoryia Hubanava. I fondatori uniscono competenze complementari nella valutazione economico-finanziaria, nella finanza agevolata, nello sviluppo internazionale delle imprese e nella comunicazione d’impresa.",
+      "VIKUB è il rappresentante ufficiale in Italia dell’Agenzia Nazionale per gli Investimenti e la Privatizzazione della Repubblica di Bielorussia (NAIP). L’attività di rappresentanza istituzionale è svolta separatamente dalle attività commerciali e di consulenza indipendenti di VIKUB."
     ],
     "cta": {
-      "label": "Scoprite chi siamo",
+      "label": "Scopri chi siamo",
       "page": "about"
     }
   },
   "seminar": {
-    "eyebrow": "Online · Gratuito",
+    "eyebrow": "Eventi",
     "title": "Vi invitiamo al seminario online del {date}",
     "archiveTitle": "Estratti del webinar del {date}",
-    "text": "Un seminario online gratuito per i produttori italiani: esigenze concrete delle imprese bielorusse, clima degli investimenti, rischi sanzionatori e fiscalità, logistica e certificazione.",
+    "text": "Bielorussia: una finestra strategica sull’Eurasia per le imprese italiane",
     "cta": {
       "label": "Dettagli e iscrizione",
       "page": "events"
@@ -94,41 +91,82 @@
   },
   "partners": {
     "title": "I nostri partner",
-    "eyebrow": "Lavoriamo insieme"
+    "eyebrow": "Collaborazioni"
   },
   "contact": {
-    "title": "Pronti a discutere il vostro progetto?",
-    "text": "Raccontateci la vostra idea: ne valuteremo le prospettive e vi diremo se possiamo aiutarvi. In caso contrario, ve lo diremo con sincerità.",
-    "label": "Parliamo del progetto"
+    "title": "Parliamo del vostro progetto",
+    "text": "Raccontateci della vostra impresa, del vostro progetto o dei vostri obiettivi di sviluppo internazionale. Valuteremo le vostre esigenze e individueremo le possibili forme di collaborazione.",
+    "label": "Contattateci"
   },
   "why": {
-    "title": "Perché VIKUB",
+    "title": "Il nostro approccio",
     "items": [
       {
-        "icon": "globe",
-        "title": "Conosciamo entrambi i mercati dall’interno",
-        "text": "Non attraverso i report, ma con il lavoro quotidiano."
+        "title": "Sostenibilità economica",
+        "text": "Valutiamo i progetti in funzione della loro convenienza economica, delle risorse necessarie e delle concrete prospettive di realizzazione.",
+        "icon": "globe"
       },
       {
-        "icon": "network",
-        "title": "Contatti diretti",
-        "text": "Abbiamo accesso agli interlocutori giusti in Bielorussia e in Italia."
+        "title": "Conoscenza dei due contesti imprenditoriali",
+        "text": "Teniamo conto delle caratteristiche dei mercati italiano e bielorusso, delle rispettive culture d’impresa e delle condizioni operative.",
+        "icon": "chart"
       },
       {
-        "icon": "building",
-        "title": "Rappresentanza ufficiale",
-        "text": "VIKUB rappresenta in Italia la NAIP, un’agenzia statale. Questo ci dà accesso a informazioni verificate e contatti diretti."
+        "title": "Rapporti diretti",
+        "text": "Favoriamo relazioni dirette tra produttori, acquirenti, investitori e altri soggetti coinvolti nei progetti.",
+        "icon": "network"
       },
       {
-        "icon": "chart",
-        "title": "Approccio integrato",
-        "text": "Affianchiamo il progetto dall’analisi alla realizzazione, coinvolgendo specialisti in base alle esigenze del progetto."
+        "title": "Valutazione integrata",
+        "text": "Consideriamo gli aspetti commerciali, finanziari, produttivi, organizzativi e logistici dei progetti.",
+        "icon": "building"
+      },
+      {
+        "title": "Cooperazione responsabile",
+        "text": "Teniamo conto della normativa applicabile, delle restrizioni vigenti e degli interessi delle parti coinvolte.",
+        "icon": "scales"
+      },
+      {
+        "title": "Orientamento ai risultati concreti",
+        "text": "Concentriamo il nostro lavoro sulle esigenze effettive delle imprese e sulle opportunità di cooperazione economicamente sostenibili.",
+        "icon": "check"
       }
     ]
   },
   "belarus": {
-    "title": "Per le imprese bielorusse",
-    "text": "VIKUB aiuta le imprese bielorusse a trovare produttori italiani, attrezzature, tecnologie e partner.",
-    "label": "Inviate una richiesta"
+    "title": "In quali situazioni possiamo esservi utili",
+    "label": "La fattibilità di ogni progetto viene valutata individualmente, tenendo conto della sostenibilità economica, della normativa applicabile e delle restrizioni vigenti.",
+    "items": [
+      {
+        "title": "Cercate finanziamenti per sviluppare la vostra impresa",
+        "text": "State pianificando di ammodernare gli impianti, acquistare macchinari, ampliare la capacità produttiva o avviare un nuovo progetto in Italia. Desiderate individuare gli strumenti di finanza agevolata disponibili e preparare il progetto per accedervi.",
+        "icon": "chart"
+      },
+      {
+        "title": "Volete ampliare i mercati di sbocco dei vostri prodotti",
+        "text": "Producete in Italia e siete interessati a sviluppare le vendite in Bielorussia e negli altri mercati eurasiatici. Cercate catene distributive, distributori, grossisti o clienti industriali.",
+        "icon": "store"
+      },
+      {
+        "title": "Valutate opportunità produttive in Bielorussia",
+        "text": "Se siete un’impresa italiana interessata ad aumentare i volumi produttivi, ottimizzare i costi di produzione o sviluppare la vostra presenza sui mercati eurasiatici, potete valutare soluzioni di produzione conto terzi, l’utilizzo di capacità produttive esistenti o la costituzione di una joint venture.",
+        "icon": "building"
+      },
+      {
+        "title": "Cercate macchinari e tecnologie italiane",
+        "text": "State pianificando di ammodernare un’impresa bielorussa, introdurre nuove tecnologie o migliorare l’efficienza produttiva. Cercate produttori italiani di macchinari e partner tecnologici in grado di proporre soluzioni adeguate alle vostre esigenze.",
+        "icon": "network"
+      },
+      {
+        "title": "Volete sviluppare il vostro marchio in Europa",
+        "text": "Se siete un’impresa bielorussa che commercializza prodotti con un proprio marchio e desiderate entrare nel mercato europeo, potete valutare nuovi partner commerciali, canali di vendita o soluzioni di produzione conto terzi in Italia, per ampliare la gamma dei prodotti e rafforzare la competitività del vostro marchio.",
+        "icon": "globe"
+      },
+      {
+        "title": "Volete avviare o acquisire un’impresa in Italia",
+        "text": "State valutando l’avvio di una nuova attività, l’acquisizione di un’impresa esistente o di asset produttivi in Italia. Desiderate analizzare gli investimenti necessari, le prospettive economiche del progetto, individuare partner strategici e conoscere gli strumenti di finanza agevolata disponibili.",
+        "icon": "card"
+      }
+    ]
   }
 }

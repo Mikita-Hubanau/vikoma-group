@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import situations from '../data/situations-ru.json';
+import situationsru from '../data/situations-ru.json';
+import situationsit from '../data/situations-it.json';
+import situationsen from '../data/situations-en.json';
 import Hero from '../components/Hero.astro';
 import WhatWeDo from '../components/WhatWeDo.astro';
 import SectionHead from '../components/SectionHead.astro';
@@ -15,16 +17,16 @@ import { getPage } from '../lib/content';
 import { href } from '../lib/url';
 interface Props { locale: Locale; }
 const { locale } = Astro.props;
+const situations = {ru:situationsru, it:situationsit, en:situationsen}[locale];
 const { data: page } = await getPage('homePage', locale);
 ---
 <BaseLayout {...page.seo} locale={locale} page="home">
  <Hero locale={locale} {...page.hero} />
  <section class="section home-about"><div class="container about-summary"><div><SectionHead title={page.about.title} /><a class="arrow-link" href={href(page.about.cta.page,locale)}>{page.about.cta.label}<ArrowRight /></a></div><div class="about-summary__text">{page.about.paragraphs.map((paragraph) => <p>{paragraph}</p>)}</div></div></section>
- {locale !== 'ru' && <ContactBlock locale={locale} />}
  <WhatWeDo locale={locale} {...page.whatWeDo} />
  {'items' in page.belarus && (
    <section class="section section--paper2 home-audience"><div class="container">
-     <FeatureGrid {...page.belarus} links={situations.map(item => ({
+     <FeatureGrid {...page.belarus} more={page.whatWeDo.itemsLabel} links={situations.map(item => ({
        ...item, url: item.anchor ? href('services',locale) + '#' + item.anchor : href('italy',locale)
      }))} />
      <p class="situation-note">{page.belarus.label}</p>

@@ -29,9 +29,18 @@ const endpoint = registrationFormEndpoint || contactFormEndpoint;
 const state = eventState();
 const r = page.registration;
 const agenda = page.agenda;
+const [heading, archive, date] = {
+ ru:['Мероприятия VIKUB','Архив мероприятий','1 октября 2026 года — вебинар'],
+ it:['Eventi VIKUB','Archivio degli eventi','1 ottobre 2026 —'],
+ en:['VIKUB events','Past events','1 October 2026 —'],
+}[locale];
 ---
 <BaseLayout {...page.seo} locale={locale} page="events">
- <PageHeader title={page.title} lead={page.lead} compact />
+ <PageHeader title={heading} lead={page.lead} compact />
+ <div class="container archive-heading">
+  <h2>{archive}</h2>
+  <h3>{date} {locale === 'ru' ? '«' + page.title + '»' : page.title}</h3>
+ </div>
  {locale !== 'ru' && <div class="container event-register-cta" data-event-status data-deadline={seminar.registrationDeadline} data-end={seminarEnd}>
   <a class="btn btn--primary" href={registrationUrl || '#registration'} target={registrationUrl ? '_blank' : undefined} rel={registrationUrl ? 'noopener noreferrer' : undefined} data-registration-link data-event-open hidden={state !== 'open'}>{r.button}<Icon name="arrow" size={18} /></a>
   <span class="event-free" data-event-open hidden={state !== 'open'}>{page.freeLabel}</span>
@@ -59,7 +68,7 @@ const agenda = page.agenda;
   <div><dt>{page.timeLabel}</dt><dd>{eventTime(locale)}<small>{page.timeNote}</small></dd></div>
   <div><dt>{page.formatLabel}</dt><dd>{page.formatValue}</dd></div>
   <div><dt>{page.languageLabel}</dt><dd>{page.languageValue}<small>{page.languageNote}</small></dd></div>
-   {locale !== 'ru' && <div><dt>{page.durationLabel}</dt><dd>{page.durationValue}</dd></div>}
+
  </dl></div></section>
  {/* The supplied repository has no audience copy. Preserve it verbatim if supplied
      through the CMS; do not invent audience statements to fill an empty section. */}
@@ -123,6 +132,7 @@ const agenda = page.agenda;
  <ContactBlock locale={locale} />
 </BaseLayout>
 <style>
+ .archive-heading h3 { margin-top:1.5rem; font-size:var(--text-xl); }
  .event-register-cta { display:flex; flex-wrap:wrap; align-items:center; gap:1rem 1.5rem; padding-top:1.75rem; }
  .event-free { display:inline-flex; align-items:center; padding:.6rem 1rem; font-size:var(--text-sm); font-weight:500; color:var(--accent); background:var(--accent-soft); border:1px solid var(--accent-light); }
  .event-free--form { margin-top:1.5rem; }

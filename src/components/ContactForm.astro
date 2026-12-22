@@ -50,11 +50,11 @@ const configured = Boolean(contactFormEndpoint);
         </div>
         <div class="form-field form-field--full">
           <label for="contact-service">{t.service} <span aria-hidden="true">*</span></label>
-          <select id="contact-service" name="service" required>
+          <select data-italy={t.services[5]} id="contact-service" name="service" required>
             <option value="" disabled selected>{t.servicePlaceholder}</option>
             {t.services.map((service) => <option value={service}>{service}</option>)}
           </select>
-          {locale === 'ru' && <small id="topic-detail" aria-hidden="true" hidden></small>}
+          <small id="topic-detail" aria-hidden="true" hidden></small>
         </div>
         <div class="form-field form-field--full">
           <label for="contact-message">{t.message} <span aria-hidden="true">*</span></label>
@@ -76,13 +76,13 @@ const configured = Boolean(contactFormEndpoint);
   </form>
   <p class="contact-response-note">{t.responseNote}</p>
 </div>
- {locale === 'ru' && <script is:inline>
+ <script is:inline>
   {
     const field = document.getElementById('contact-service');
     const detail = document.getElementById('topic-detail');
     if (field && detail) {
       if (new URLSearchParams(location.search).get('topic') === 'italy' && !field.value) {
-        field.value = 'Создание или приобретение бизнеса в Италии';
+        field.value = field.dataset.italy;
       }
       // Native selects truncate long topic labels on phones.
       const showTopic = () => {
@@ -95,7 +95,7 @@ const configured = Boolean(contactFormEndpoint);
       showTopic();
     }
   }
- </script>}
+ </script>
 <script is:inline type="module" src={asset('/scripts/contact-form.js')}></script>
 <style>
   .contact-response-note { margin-top:1.5rem; font-size:var(--text-sm); color:var(--muted); }

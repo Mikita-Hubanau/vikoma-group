@@ -17,7 +17,7 @@ const russianServices = [
   "Создание или приобретение бизнеса в Италии",
   "Инвестиционные проекты",
   "Деловые миссии и международное партнёрство",
-  "Вопросы представительства НАИП Республики Беларусь",
+  "Вопросы, связанные с представительством Национального агентства инвестиций и приватизации Республики Беларусь",
   "Другие вопросы"
 ];
 
@@ -35,7 +35,7 @@ test('contacts: exact approved phone numbers, normalized tel targets and email',
 test('contacts: exact Russian heading, project paragraphs and button text', () => {
   const copy = getContactsCopy('ru');
   assert.equal(copy.title, 'Свяжитесь с нами');
-  assert.equal(copy.form.title, 'Расскажите о вашей бизнес-задаче');
+  assert.equal(copy.form.title, 'Обсудим вашу бизнес-задачу');
   assert.equal(copy.form.lead, 'Расскажите нам о вашем предприятии, проекте или планах международного развития. Мы рассмотрим вашу задачу и определим возможные направления сотрудничества.');
   assert.equal(copy.form.followUp, '');
   assert.equal(copy.form.submit, 'Отправить запрос');
@@ -58,8 +58,8 @@ test('contacts: each existing language has a complete matching copy structure', 
     for (const [name, value] of Object.entries(copy.form)) {
       if (!['services','followUp'].includes(name)) assert.ok(typeof value === 'string' && value.trim(), `${locale}.${name}`);
     }
-    assert.equal(copy.form.services.length, locale === 'ru' ? 10 : 8);
-    assert.equal(new Set(copy.form.services).size, locale === 'ru' ? 10 : 8);
+    assert.equal(copy.form.services.length, 10);
+    assert.equal(new Set(copy.form.services).size, 10);
     assert.ok(copy.form.services.every((item) => typeof item === 'string' && item.trim()));
   }
 });

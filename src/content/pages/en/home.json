@@ -1,22 +1,22 @@
 {
   "seo": {
-    "title": "VIKUB — Market entry in Belarus and the EAEU for Italian businesses",
-    "description": "We identify markets, partners and investment opportunities for your business in Belarus and the wider EAEU."
+    "title": "International business development, investment and funding | VIKUB",
+    "description": "VIKUB is an independent Italian business and consulting organisation focused on developing economic cooperation between Italy, Belarus and other Eurasian countries."
   },
   "hero": {
-    "eyebrow": "Italy · Belarus · EAEU",
+    "eyebrow": "Italy · Belarus · Eurasia",
     "titleLines": [
-      "Helping Italian businesses enter markets",
-      "in Belarus, Russia and other EAEU countries"
+      "International business development,",
+      "investment and funding"
     ],
-    "lead": "We identify markets, partners and investment opportunities for your business in Belarus and the wider EAEU.",
+    "lead": "VIKUB is an independent Italian business and consulting organisation focused on developing economic cooperation between Italy, Belarus and other Eurasian countries.\n\nWe support companies in developing international commercial relationships, identifying business partners, pursuing industrial and investment projects, and exploring funding opportunities.",
     "cta": {
-      "label": "Learn more",
-      "page": "services"
+      "label": "Discuss your project",
+      "page": "contacts"
     },
     "secondaryCta": {
-      "label": "Register for the seminar",
-      "page": "events"
+      "label": "Services",
+      "page": "services"
     },
     "map": {
       "countries": [
@@ -36,56 +36,53 @@
     }
   },
   "whatWeDo": {
-    "eyebrow": "Support at every stage",
-    "title": "What we do",
+    "eyebrow": "What we do",
+    "title": "Our areas of work",
     "cards": [
       {
+        "title": "Economic and financial assessment and business funding in Italy",
+        "text": "Assessment of investment projects, identification of public incentive opportunities and support in preparing projects for available funding instruments in Italy.",
         "icon": "chart",
-        "title": "Investing in Belarus — a way into the EAEU",
-        "text": "We help Italian companies invest in Belarus and use it as a base to enter the Eurasian Economic Union market. The EAEU had around 186 million residents on 1 January 2025, according to the Eurasian Economic Commission.",
-        "anchor": "market-research",
-        "items": [
-          "Assess the prospects and risks of each project.",
-          "Find suitable investment opportunities.",
-          "Arrange direct contact with key stakeholders."
-        ],
-        "partnerId": "naip",
-        "partnerLabel": "NAIP"
+        "anchor": "economics"
       },
       {
+        "title": "International development of Italian businesses",
+        "text": "Sales development in Belarus and other Eurasian markets, identification of commercial and manufacturing partners, and facilitation of industrial cooperation.",
+        "icon": "globe",
+        "anchor": "italian-business"
+      },
+      {
+        "title": "Business cooperation between Belarus and Italy",
+        "text": "Identification of Italian equipment and technology suppliers, brand development, manufacturing partnerships and business initiatives in Italy for Belarusian companies.",
         "icon": "store",
-        "title": "Retail in Belarus and Russia",
-        "text": "We bring Italian products into retail networks in both countries. We find buyers and handle negotiations, logistics and certification from initial contact to shipment.",
-        "anchor": "retail",
-        "items": [
-          "Find wholesale customers and retail chains.",
-          "Support transactions at every stage.",
-          "Handle certification and documentation."
-        ],
-        "partnerId": "retail",
-        "partnerLabel": "«СДЕЛКИ В ПЛЮС» (contacts with over 20 retail chains and 60 wholesale buyers)"
+        "anchor": "belarusian-business"
+      },
+      {
+        "title": "International business and institutional relations",
+        "text": "Development of relationships between companies, business associations, investment promotion agencies and organisations supporting international economic cooperation.",
+        "icon": "network",
+        "anchor": "institutional"
       }
     ],
-    "itemsLabel": "What we do:"
+    "itemsLabel": "Learn more"
   },
   "about": {
-    "eyebrow": "Who we are",
-    "title": "Who we are",
+    "eyebrow": "About us",
+    "title": "About us",
     "paragraphs": [
-      "VIKUB is an international consulting hub.",
-      "We are husband and wife, an Italian and a Belarusian. We live and work in both countries. We know the business cultures, legislation and markets of Italy, Belarus and the EAEU from the inside.",
-      "VIKUB is NAIP’s official representative in Italy."
+      "VIKUB was founded by Mario Ubaldi and Viktoryia Hubanava, drawing on their extensive professional, entrepreneurial and management experience. The founders combine complementary expertise in economic and financial assessment, business funding, international business development and corporate communications.",
+      "VIKUB is the official representative in Italy of the National Agency of Investment and Privatization of the Republic of Belarus (NAIP). Its institutional representation activities are conducted separately from VIKUB’s independent commercial and consulting activities."
     ],
     "cta": {
-      "label": "More about us",
+      "label": "Learn more about us",
       "page": "about"
     }
   },
   "seminar": {
-    "eyebrow": "Online · Free",
+    "eyebrow": "Events",
     "title": "Join our online seminar on {date}",
     "archiveTitle": "Webinar on {date}",
-    "text": "A free online seminar for Italian manufacturers on the current needs of Belarusian businesses, the investment climate, sanctions and tax issues, logistics and certification.",
+    "text": "Belarus: a strategic gateway to Eurasia for Italian businesses",
     "cta": {
       "label": "Details and registration",
       "page": "events"
@@ -94,41 +91,82 @@
   },
   "partners": {
     "title": "Our partners",
-    "eyebrow": "Working together"
+    "eyebrow": "Partnerships"
   },
   "contact": {
-    "title": "Ready to discuss your project?",
-    "text": "Tell us about your idea. We will assess its prospects and tell you whether we can help. If not, we will say so honestly.",
-    "label": "Discuss your project"
+    "title": "Let’s discuss your business needs",
+    "text": "Tell us about your company, your project or your international development plans. We will assess your needs and identify potential areas of cooperation.",
+    "label": "Contact us"
   },
   "why": {
-    "title": "Why VIKUB",
+    "title": "Our approach",
     "items": [
       {
-        "icon": "globe",
-        "title": "We know both markets from the inside",
-        "text": "Through day-to-day work, not just reports."
+        "title": "Economic viability",
+        "text": "We assess projects based on their commercial viability, resource requirements and implementation prospects.",
+        "icon": "globe"
       },
       {
-        "icon": "network",
-        "title": "Direct contacts",
-        "text": "We have access to the right people in Belarus and Italy."
+        "title": "Understanding both business environments",
+        "text": "We take into account the characteristics of the Italian and Belarusian markets, their business cultures and operating conditions.",
+        "icon": "chart"
       },
       {
-        "icon": "building",
-        "title": "Official status",
-        "text": "VIKUB represents NAIP, a state agency, in Italy. This gives us access to verified information and direct contacts."
+        "title": "Direct business relationships",
+        "text": "We encourage direct relationships between manufacturers, buyers, investors and other project stakeholders.",
+        "icon": "network"
       },
       {
-        "icon": "chart",
-        "title": "An integrated approach",
-        "text": "We support projects from analysis to implementation, bringing in specialists for each task."
+        "title": "Comprehensive assessment",
+        "text": "We consider the commercial, financial, manufacturing, organisational and logistical aspects of each project.",
+        "icon": "building"
+      },
+      {
+        "title": "Responsible cooperation",
+        "text": "We take into account applicable legislation, current restrictions and the interests of the parties involved.",
+        "icon": "scales"
+      },
+      {
+        "title": "Practical focus",
+        "text": "We focus on specific business needs and economically viable cooperation opportunities.",
+        "icon": "check"
       }
     ]
   },
   "belarus": {
-    "title": "For Belarusian companies",
-    "text": "VIKUB helps Belarusian businesses find Italian manufacturers, equipment, technologies and partners.",
-    "label": "Send an enquiry"
+    "title": "How we can support your business",
+    "label": "The feasibility of each project is assessed individually, taking into account its economic viability, applicable legislation and current restrictions.",
+    "items": [
+      {
+        "title": "You are looking for funding to grow your business",
+        "text": "You are planning to modernise your facilities, purchase equipment, expand production capacity or launch a new project in Italy. You want to identify available funding opportunities and prepare your project accordingly.",
+        "icon": "chart"
+      },
+      {
+        "title": "You want to expand into new sales markets",
+        "text": "You manufacture products in Italy and are interested in developing sales in Belarus and other Eurasian markets. You are looking for retail chains, distributors, wholesale buyers or industrial customers.",
+        "icon": "store"
+      },
+      {
+        "title": "You are exploring manufacturing opportunities in Belarus",
+        "text": "Your company is based in Italy and you want to increase production volumes, optimise manufacturing costs or develop your presence in Eurasian markets. You are considering contract manufacturing, the use of existing production facilities or the establishment of a joint venture.",
+        "icon": "building"
+      },
+      {
+        "title": "You need Italian equipment and technology",
+        "text": "You are planning to modernise a Belarusian enterprise, introduce new technologies or improve production efficiency. You are looking for Italian equipment manufacturers and technology partners capable of meeting your specific requirements.",
+        "icon": "network"
+      },
+      {
+        "title": "You want to develop your brand in Europe",
+        "text": "Your company is based in Belarus, produces goods under its own brand and is interested in entering the European market. You are looking for commercial partners, new sales channels or contract manufacturing opportunities in Italy to expand your product range and strengthen your brand’s competitiveness.",
+        "icon": "globe"
+      },
+      {
+        "title": "You are planning to establish or acquire a business in Italy",
+        "text": "You are considering establishing a new company, acquiring an existing business or purchasing manufacturing assets in Italy. You want to assess investment requirements and commercial prospects, identify strategic partners and explore available funding opportunities.",
+        "icon": "card"
+      }
+    ]
   }
 }

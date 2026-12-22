@@ -7,13 +7,13 @@ const json = (path) => JSON.parse(readFileSync(path, 'utf8'));
 const problems = [];
 const missing = [];
 const assert = (ok, text) => { if (!ok) problems.push(text); };
-const pageNames = ['home','about','services','events','contacts'];
+const pageNames = ['home','about','services','events','contacts','italy'];
 const requiredPartners = ['naip','retail'];
 
 const routes = {
- ru:['ru/index','ru/o-kompanii','ru/uslugi','ru/meropriyatiya','ru/kontakty'],
- it:['index','azienda','servizi','eventi','contatti'],
- en:['en/index','en/about','en/services','en/events','en/contacts'],
+ ru:['ru/index','ru/o-kompanii','ru/uslugi','ru/meropriyatiya','ru/kontakty','ru/biznes-v-italii'],
+ it:['index','azienda','servizi','eventi','contatti','fare-impresa-in-italia'],
+ en:['en/index','en/about','en/services','en/events','en/contacts','en/doing-business-in-italy'],
 };
 const keys = (value, prefix='') => Object.entries(value).flatMap(([key,v]) => {
   if (key === 'ogImage') return [];
@@ -39,14 +39,13 @@ try {
  assert(design.showSwitcher===false,'Переключатель макетов должен быть отключён');
 } catch(error) { problems.push(error.message); }
 for (const locale of locales) {
- const ru = locale === 'ru';
- const requiredServices = ru ? ['economics','italian-business','belarusian-business','institutional'] : ['market-research','retail'];
+ const requiredServices = ['economics','italian-business','belarusian-business','institutional'];
  for (let i=0;i<pageNames.length;i++) {
   const name=pageNames[i], file=`src/content/pages/${locale}/${name}.json`;
   assert(existsSync(file),`Нет файла: ${file}`);
   assert(existsSync(`src/pages/${routes[locale][i]}.astro`),`Нет маршрута: ${routes[locale][i]}`);
   if (!existsSync(file)) continue;
-  const data=json(file), reference=json(`src/content/pages/${name==='home' && !ru ? 'it' : 'ru'}/${name}.json`);
+  const data=json(file), reference=json(`src/content/pages/${'ru'}/${name}.json`);
   const sharedData=name==='events'?eventSharedFields(data):data;
   const sharedReference=name==='events'?eventSharedFields(reference):reference;
   assert(keys(sharedData)===keys(sharedReference),`Структура перевода расходится: ${file}`);
@@ -55,8 +54,8 @@ for (const locale of locales) {
   if (name==='home') {
    assert(!/под ключ|chiavi in mano|turnkey|from start to finish/i.test(data.hero.titleLines.join(' ')),`${locale}: в hero осталось старое обещание`);
    assert(data.whatWeDo.cards.length===requiredServices.length,`${locale}: на главной неверное число услуг`);
-   assert(data.why.items.length===(ru?6:4),`${locale}: неверное число преимуществ`);
-   assert(data.hero.cta.page===(ru?'contacts':'services') && data.hero.secondaryCta.page===(ru?'services':'events'),`${locale}: неверные кнопки первого экрана`);
+   assert(data.why.items.length===6,`${locale}: неверное число преимуществ`);
+   assert(data.hero.cta.page==='contacts' && data.hero.secondaryCta.page==='services',`${locale}: неверные кнопки первого экрана`);
    assert(data.whatWeDo.cards.every((card,i)=>requiredServices[i]===card.anchor),`${locale}: неизвестные ссылки на услуги`);
   }
   if (name==='about') assert(data.team.people.length===3,`${locale}: в ТЗ 3 участника команды`);
@@ -64,7 +63,7 @@ for (const locale of locales) {
    assert(Boolean(data.registration.unavailable),`${locale}: статус регистрации пуст`);
    for (const issue of eventContentIssues(data)) problems.push(`${locale}: ${issue}`);
   }
-  if (name==='services') assert(data.howWeWork.steps.length===(ru?6:5),`${locale}: неверное число шагов`);
+  if (name==='services') assert(data.howWeWork.steps.length===6,`${locale}: неверное число шагов`);
  }
  const settings=json(`src/content/settings/${locale}.json`);
  assert(settings.company.name==='VIKUB',`${locale}: неправильное название компании`);
@@ -104,7 +103,7 @@ if (problems.length) {
  console.error('Ошибки сайта:\n'+problems.map(p=>`  • ${p}`).join('\n'));
  process.exit(1);
 }
-console.log(`✓ Структура сайта: ${pageNames.length * locales.length + 1} языковых страниц, 8 активных услуг, ссылки и настройки согласованы.`);
+console.log(`✓ Структура сайта: ${pageNames.length * locales.length} языковых страниц, 12 активных услуг, ссылки и настройки согласованы.`);
 if (missing.length) {
  const text=[...new Set(missing)].map(p=>`  · ${p}`).join('\n');
  if (process.argv.includes('--launch')) { console.error('Перед публичным запуском заполните:\n'+text);process.exit(1); }

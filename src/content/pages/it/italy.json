@@ -1,0 +1,35 @@
+{
+  "title": "Fare impresa in Italia",
+  "lead": "L’Italia offre interessanti opportunità agli imprenditori stranieri grazie al suo tessuto industriale, alle competenze produttive, alle capacità tecnologiche e agli strumenti di sostegno alle attività imprenditoriali. VIKUB affianca gli imprenditori nella valutazione delle prospettive economiche delle singole iniziative e nell’individuazione delle possibili modalità di realizzazione in Italia.",
+  "seo": {
+    "title": "Fare impresa in Italia | VIKUB",
+    "description": "Accesso al mercato italiano, cooperazione industriale, avvio o acquisizione di imprese e strumenti di finanza agevolata."
+  },
+  "blocks": [
+    {
+      "title": "Accesso al mercato italiano",
+      "text": "Analisi delle opportunità commerciali, ricerca di potenziali partner e valutazione delle prospettive di sviluppo dell’attività in Italia.",
+      "icon": "globe"
+    },
+    {
+      "title": "Cooperazione industriale",
+      "text": "Ricerca di produttori italiani, valutazione delle opportunità di produzione conto terzi, collaborazione tecnologica e realizzazione di iniziative produttive congiunte.",
+      "icon": "building"
+    },
+    {
+      "title": "Avvio o acquisizione di un’impresa",
+      "text": "Valutazione preliminare delle opportunità di avvio di una nuova attività, acquisizione di un’impresa esistente o di asset produttivi e analisi dei parametri economici del progetto.",
+      "icon": "chart"
+    },
+    {
+      "title": "Finanza agevolata e sostegno alle imprese",
+      "text": "Analisi degli strumenti di agevolazione disponibili, valutazione della rispondenza del progetto ai requisiti delle singole misure e supporto nella preparazione del progetto.",
+      "icon": "network"
+    }
+  ],
+  "contact": {
+    "title": "Supporto professionale",
+    "text": "In funzione della natura del progetto, VIKUB può segnalare professionisti indipendenti in Italia in ambito legale, fiscale, contabile e in altre aree specialistiche. La fattibilità del progetto e la possibilità di accedere agli strumenti di finanza agevolata vengono valutate individualmente, tenendo conto della normativa vigente e dei requisiti delle singole misure.",
+    "label": "Parliamo del vostro progetto"
+  }
+}

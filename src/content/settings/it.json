@@ -19,7 +19,7 @@
   "offices": [
     {
       "id": "italy",
-      "title": "Sede in Italia",
+      "title": "Referente in Italia",
       "city": "Fano",
       "person": "Mario Ubaldi",
       "address": "",
@@ -30,7 +30,7 @@
     },
     {
       "id": "belarus",
-      "title": "Sede in Bielorussia",
+      "title": "Referente per la cooperazione con la Bielorussia",
       "city": "Minsk",
       "person": "Viktoryia Hubanava",
       "address": "",
@@ -57,18 +57,18 @@
     {
       "id": "naip",
       "shortName": "NAIP",
-      "name": "NAIP",
+      "name": "Agenzia Nazionale per gli Investimenti e la Privatizzazione della Repubblica di Bielorussia",
       "icon": "building",
-      "description": "Agenzia statale per l’attrazione degli investimenti in Bielorussia. VIKUB è il suo rappresentante ufficiale in Italia.",
+      "description": "VIKUB è il rappresentante ufficiale in Italia dell’Agenzia e contribuisce allo sviluppo delle relazioni istituzionali e di investimento tra i due Paesi.",
       "logo": "",
       "href": "https://investinbelarus.by"
     },
     {
       "id": "retail",
-      "shortName": "СДЕЛКИ В ПЛЮС",
-      "name": "«СДЕЛКИ В ПЛЮС»",
+      "shortName": "Sdelki v Plus",
+      "name": "Sdelki v Plus",
       "icon": "store",
-      "description": "Partner di VIKUB per l’ingresso dei produttori nelle catene commerciali della Bielorussia e della Russia. Lavora con le reti di vendita al dettaglio e i canali all’ingrosso, affiancando le trattative, la stipula dei contratti e i rapporti post-vendita.",
+      "description": "Partner commerciale bielorusso di VIKUB nell’ambito di progetti concordati per la promozione dei prodotti italiani e lo sviluppo della vendita al dettaglio e della distribuzione sul mercato bielorusso.",
       "logo": "",
       "href": "https://zdzelki.b24site.online"
     }

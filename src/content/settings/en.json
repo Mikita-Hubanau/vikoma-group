@@ -19,7 +19,7 @@
   "offices": [
     {
       "id": "italy",
-      "title": "Office in Italy",
+      "title": "Contact in Italy",
       "city": "Fano",
       "person": "Mario Ubaldi",
       "address": "",
@@ -30,7 +30,7 @@
     },
     {
       "id": "belarus",
-      "title": "Office in Belarus",
+      "title": "Contact for business cooperation with Belarus",
       "city": "Minsk",
       "person": "Viktoryia Hubanava",
       "address": "",
@@ -57,18 +57,18 @@
     {
       "id": "naip",
       "shortName": "NAIP",
-      "name": "NAIP",
+      "name": "National Agency of Investment and Privatization of the Republic of Belarus",
       "icon": "building",
-      "description": "The state agency for attracting investment to Belarus. VIKUB is its official representative in Italy.",
+      "description": "VIKUB is the Agency’s official representative in Italy and supports the development of institutional and investment relationships between the two countries.",
       "logo": "",
       "href": "https://investinbelarus.by"
     },
     {
       "id": "retail",
-      "shortName": "СДЕЛКИ В ПЛЮС",
-      "name": "«СДЕЛКИ В ПЛЮС»",
+      "shortName": "Sdelki v Plus",
+      "name": "Sdelki v Plus",
       "icon": "store",
-      "description": "VIKUB’s partner for helping manufacturers enter retail chains in Belarus and Russia. It works with retail networks and wholesale channels, supporting negotiations, contract signing and ongoing relationships after the sale.",
+      "description": "VIKUB’s Belarusian commercial partner for agreed projects involving the promotion of Italian products and the development of retail and distribution in the Belarusian market.",
       "logo": "",
       "href": "https://zdzelki.b24site.online"
     }
