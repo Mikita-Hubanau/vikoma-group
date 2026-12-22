@@ -37,12 +37,12 @@ test('a missing timezone cannot silently use the build server timezone',()=>{
 test('Russian Italy landing page and independent founder profiles', () => {
   const page = json('../src/content/pages/ru/italy.json');
   assert.equal(page.blocks.length, 4);
-  assert.ok(page.blocks.every(block => block.title && block.items.length === 4));
+  assert.ok(page.blocks.every(block => block.title && block.text.length > 60));
   assert.equal(page.title, 'Развитие бизнеса в Италии');
-  assert.ok(json('../src/content/pages/ru/contacts.json').form.services.includes('Бизнес в Италии'));
+  assert.ok(json('../src/content/pages/ru/contacts.json').form.services.includes('Создание или приобретение бизнеса в Италии'));
   const { profiles } = json('../src/data/about-ru.json');
   assert.equal(profiles.length, 2);
   assert.match(profiles[0].paragraphs.join(' '), /С 1999 года/);
   assert.match(profiles[1].name, /Виктория Губанова/);
-  assert.ok(profiles.every(profile => profile.paragraphs.at(-1).startsWith('Языки:')));
+  assert.ok(profiles.every(profile => profile.paragraphs.at(-1).startsWith('Владеет ')));
 });

@@ -108,7 +108,7 @@ export async function checkFullBuild(directory = 'dist', log = console.log) {
 
     if (kind === 'home') {
       expectClass('service-card', locale === 'ru' ? 4 : 2);
-      expectClass('feature', locale === 'ru' ? 10 : 4);
+      expectClass('feature', locale === 'ru' ? 12 : 4);
       expectClass(locale === 'ru' ? 'home-audience' : 'home-belarus', 1);
       for (const paragraph of page.about.paragraphs) expectText(paragraph);
       expectClass('partner-detail', 2);

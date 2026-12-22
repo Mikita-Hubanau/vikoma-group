@@ -82,7 +82,7 @@ const configured = Boolean(contactFormEndpoint);
     const detail = document.getElementById('topic-detail');
     if (field && detail) {
       if (new URLSearchParams(location.search).get('topic') === 'italy' && !field.value) {
-        field.value = 'Бизнес в Италии';
+        field.value = 'Создание или приобретение бизнеса в Италии';
       }
       // Native selects truncate long topic labels on phones.
       const showTopic = () => {

@@ -24,7 +24,7 @@ async function fixturePage({ locale, kind }) {
   if (!['home', 'contacts'].includes(kind)) body += `<p class="page-header__lead">${escape(page.lead)}</p>`;
   body += blocks('contact-block', kind === 'home' && locale !== 'ru' ? 2 : kind === 'contacts' ? 0 : 1);
   if (kind === 'home') {
-    body += blocks('service-card', locale === 'ru' ? 4 : 2) + blocks('feature', locale === 'ru' ? 10 : 4) + blocks(locale === 'ru' ? 'home-audience' : 'home-belarus', 1) + blocks('partner-detail', 2);
+    body += blocks('service-card', locale === 'ru' ? 4 : 2) + blocks('feature', locale === 'ru' ? 12 : 4) + blocks(locale === 'ru' ? 'home-audience' : 'home-belarus', 1) + blocks('partner-detail', 2);
     body += paragraphs([...page.about.paragraphs, page.hero.lead]);
   }
   if (kind === 'services') body += blocks('service', locale === 'ru' ? 4 : 2) + blocks('step', locale === 'ru' ? 6 : 5) + paragraphs([page.expertSupport.title]);

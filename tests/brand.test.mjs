@@ -15,7 +15,7 @@ for(const locale of locales){
   assert.equal(h.hero.titleLines.join(' '),expectedHeadings[locale]);
   assert.equal(h.hero.titleLines.length,2);
   assert.ok(h.contact.label);
-  if(locale==='ru') assert.equal(h.contact.label,'Обсудить проект');
+  if(locale==='ru') assert.equal(h.contact.label,'Связаться с нами');
  });
  test(`${locale}: shared partner descriptions and city-only contacts`,()=>{
   const s=json(`src/content/settings/${locale}.json`);
@@ -26,13 +26,13 @@ for(const locale of locales){
   assert.ok(s.offices.every(o=>o.city && o.note && !o.address));
   assert.doesNotMatch(JSON.stringify(s),/Gozzi|61032/);
   if(locale==='ru'){
-   assert.equal(s.partners[0].description,'Национальное агентство инвестиций и приватизации Республики Беларусь. VIKUB является официальным представителем агентства в Италии и содействует развитию инвестиционных и деловых контактов.');
-   assert.equal(s.partners[1].description,'Партнёр VIKUB по развитию коммерческих проектов и взаимодействию с розничными сетями и оптовыми каналами продаж в Беларуси и России в рамках согласованных направлений сотрудничества.');
+   assert.equal(s.partners[0].description,'VIKUB является официальным представителем Национального агентства инвестиций и приватизации Республики Беларусь в Италии и содействует развитию инвестиционных и институциональных связей между двумя странами.');
+   assert.equal(s.partners[1].description,'Белорусский коммерческий партнёр VIKUB в рамках согласованных проектов по продвижению итальянской продукции, развитию розничной торговли и дистрибуции на белорусском рынке.');
   }
  });
  test(`${locale}: shortened team and generic expert network`,()=>{
   const a=json(`src/content/pages/${locale}/about.json`);
-  assert.equal(a.team.people.length,3);assert.match(a.team.people[0].about,locale==='ru'?/Более 25 лет/:/30/);
+  assert.equal(a.team.people.length,3);assert.match(a.team.people[0].about,locale==='ru'?/инвестиционного финансирования/:/30/);
   assert.deepEqual(a.experts.people,[]);assert.ok(a.experts.text.length>100);
   assert.equal(a.status.items.length,4);assert.equal(a.status.retail,'');
   assert.doesNotMatch(JSON.stringify(a),/Planix|клиентскую базу|client base/);

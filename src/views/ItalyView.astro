@@ -14,15 +14,13 @@ const { locale } = Astro.props;
       {page.blocks.map((block, i) => <li class="service-card">
         <div class="service-card__top"><Icon name={block.icon} size={32} /><span aria-hidden="true">{String(i+1).padStart(2,'0')}</span></div>
         <h2>{block.title}</h2>
-        <ul class="dash-list">{block.items.map(text => <li>{text}</li>)}</ul>
-        {block.note && <p class="funding-note">{block.note}</p>}
+        <p>{block.text}</p>
       </li>)}
     </ol>
   </div></section>
   <ContactBlock locale={locale} contact={page.contact} />
 </BaseLayout>
 <style>
-  .funding-note { margin-top:1.5rem; font-size:var(--text-sm); }
   .service-cards { display:grid; list-style:none; margin:0; padding:0; }
   .service-card h2 { font-size:var(--text-xl); margin-bottom:1.5rem; }
 </style>

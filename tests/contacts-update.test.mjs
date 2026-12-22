@@ -9,13 +9,16 @@ const form = read('../src/components/ContactForm.astro');
 const requiredNames = ['name', 'email', 'phone', 'company', 'service', 'message', 'consent'];
 
 const russianServices = [
-  "Экономическая экспертиза и финансирование",
-  "Международное развитие итальянского бизнеса",
-  "Международное развитие белорусского бизнеса",
-  "Международные деловые и институциональные связи",
-  "Бизнес в Италии",
-  "Инвестиционное сотрудничество",
-  "Другое"
+  "Финансирование проекта в Италии",
+  "Поиск покупателей и дистрибьюторов",
+  "Производственное сотрудничество",
+  "Итальянское оборудование и технологии",
+  "Развитие бренда на европейском рынке",
+  "Создание или приобретение бизнеса в Италии",
+  "Инвестиционные проекты",
+  "Деловые миссии и международное партнёрство",
+  "Вопросы представительства НАИП Республики Беларусь",
+  "Другие вопросы"
 ];
 
 test('contacts: exact approved phone numbers, normalized tel targets and email', () => {
@@ -33,13 +36,13 @@ test('contacts: exact Russian heading, project paragraphs and button text', () =
   const copy = getContactsCopy('ru');
   assert.equal(copy.title, 'Свяжитесь с нами');
   assert.equal(copy.form.title, 'Расскажите о вашей бизнес-задаче');
-  assert.equal(copy.form.lead, 'Опишите вашу идею, коммерческую потребность или инвестиционную инициативу. Мы рассмотрим ваше обращение и предложим подходящий формат дальнейшего сотрудничества.');
+  assert.equal(copy.form.lead, 'Расскажите нам о вашем предприятии, проекте или планах международного развития. Мы рассмотрим вашу задачу и определим возможные направления сотрудничества.');
   assert.equal(copy.form.followUp, '');
   assert.equal(copy.form.submit, 'Отправить запрос');
   assert.equal(copy.form.service, 'Тема обращения');
 });
 
-test('contacts: the seven Russian request topics match the brief and its ordering', () => {
+test('contacts: the ten Russian request topics match the brief and its ordering', () => {
   assert.deepEqual(getContactsCopy('ru').form.services, russianServices);
 });
 
@@ -55,8 +58,8 @@ test('contacts: each existing language has a complete matching copy structure', 
     for (const [name, value] of Object.entries(copy.form)) {
       if (!['services','followUp'].includes(name)) assert.ok(typeof value === 'string' && value.trim(), `${locale}.${name}`);
     }
-    assert.equal(copy.form.services.length, locale === 'ru' ? 7 : 8);
-    assert.equal(new Set(copy.form.services).size, locale === 'ru' ? 7 : 8);
+    assert.equal(copy.form.services.length, locale === 'ru' ? 10 : 8);
+    assert.equal(new Set(copy.form.services).size, locale === 'ru' ? 10 : 8);
     assert.ok(copy.form.services.every((item) => typeof item === 'string' && item.trim()));
   }
 });

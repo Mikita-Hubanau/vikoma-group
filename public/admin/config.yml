@@ -534,7 +534,7 @@ collections:
           widget: text
           i18n: true
     - name: belarus
-      label: Аудитория
+      label: Ситуации и аудитория
       widget: object
       i18n: true
       fields:
@@ -552,8 +552,8 @@ collections:
         label: Карточки
         widget: list
         i18n: true
-        min: 4
-        max: 4
+        min: 6
+        max: 6
         fields:
         - name: icon
           label: Иконка
@@ -576,7 +576,7 @@ collections:
           widget: text
           i18n: true
       - name: label
-        label: Кнопка
+        label: Подпись под карточками или текст кнопки
         widget: string
         i18n: true
   - name: about

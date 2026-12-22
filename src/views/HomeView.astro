@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import situations from '../data/situations-ru.json';
 import Hero from '../components/Hero.astro';
 import WhatWeDo from '../components/WhatWeDo.astro';
 import SectionHead from '../components/SectionHead.astro';
@@ -23,8 +24,10 @@ const { data: page } = await getPage('homePage', locale);
  <WhatWeDo locale={locale} {...page.whatWeDo} />
  {'items' in page.belarus && (
    <section class="section section--paper2 home-audience"><div class="container">
-     <FeatureGrid {...page.belarus} />
-     <a class="arrow-link" href={href('contacts',locale) + '#contact-form'}>{page.belarus.label}<ArrowRight /></a>
+     <FeatureGrid {...page.belarus} links={situations.map(item => ({
+       ...item, url: item.anchor ? href('services',locale) + '#' + item.anchor : href('italy',locale)
+     }))} />
+     <p class="situation-note">{page.belarus.label}</p>
    </div></section>
  )}
  <section class="section home-why"><div class="container"><FeatureGrid {...page.why} /></div></section>
